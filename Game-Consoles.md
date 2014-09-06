@@ -1,1 +1,0 @@
-The Game Console Homebrew scene is rich with mods, thanks to the attraction of their bedevilish difficulty and incredible security measures. Their homebrew will unlock the full power of your simple game console.
