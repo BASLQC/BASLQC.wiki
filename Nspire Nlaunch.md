@@ -25,7 +25,7 @@ nTNOC is a tool that deletes the calculator's onboard Boot2 update package (as w
 4. Type **Esc** once complete.
 5. Remove the `ntnoc` file in the `ndless` folder.
 
-## Install Boot2 v31.4
+## Install Boot2 v1.4
 
 Boot2 v1.4 needs to be intsalled, since it contains the exploit that Nlaunch uses.
 
