@@ -1,0 +1,3 @@
+Despite the rapid advances in color tablet technology, a good eInk screen remains the best way to consume your literature. 
+
+Unfortunately, the month-long battery life of most eReaders is a double-edged sword, giving them underpowered processors and lackluster operating systems that restrict the amazing opportunities of an eInk screen. But we can extend it's capabilities with a little modification.
