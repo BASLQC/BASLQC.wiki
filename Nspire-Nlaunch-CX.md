@@ -25,5 +25,6 @@ nTNOC frees up space, and deletes the integrated Boot2 update package to keep it
 ## Sources
 
 * [Github: Excale - nLaunchy](https://github.com/Excale/nLaunchy)
+* [Omnimaga - Installing CAS on TI-Nspire CX non-CAS](http://www.omnimaga.org/general-calculator-help/installing-cas-on-ti-nspire-cx-non-cas/60/)
 * [TI-Planet (fr) - 
 Ndless et l'OS 3.2 enfin ensemble dans ta TI-Nspire CX!](http://tiplanet.org/forum/viewtopic.php?t=11569)
