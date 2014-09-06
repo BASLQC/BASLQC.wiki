@@ -16,9 +16,10 @@ To send files to the TI-Nspire, use the **TI-Nspire Computer Link** program or s
 
 nTNOC frees up space, and deletes the integrated Boot2 update package to keep it from interfering with the downgrade.
 
-1. Send the `ndless` folder to the root of the calculator. Overwrite existing files/folders if necessary.
-2. In the `ndless` folder launch `ntnoc`. If the calculator does reboot try again.
-3. Type {{Key|Esc}} once complete.
+1. Download and extract [nTNOC from TI-Planet.](http://tiplanet.org/forum/archives_voir.php?id=6566)
+1. Send the `ntnoc.tns` file to the `ndless` folder in your calculator. Overwrite existing files/folders if necessary.
+2. In the `ndless` folder launch `ntnoc`. If the calculator reboots, try again.
+3. Type **Esc** once complete.
 4. Remove the `ntnoc` file in the `ndless` folder.
 
 ## Install Boot2 v1.4 
