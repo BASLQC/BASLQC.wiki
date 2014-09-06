@@ -22,7 +22,7 @@ nTNOC is a tool that deletes the calculator's onboard Boot2 update package (as w
 
 ## Install Boot2 v3.1.0.16
 
-Boot2 v3.1.0.16 has an exploit that Nlaunch uses, so we need to install it.
+Boot2 v3.1.0.16 needs to be intsalled, since it contains the exploit that Nlaunch uses.
 
 1. [Download and extract the nLauncher archive](http://tiplanet.org/forum/archives_voir.php?id=12547).
 2. From the `TI-Nspire CX` folder, send the entire `ndless` folder to your calculator. (Overwrite existing files/folders as necessary.)
