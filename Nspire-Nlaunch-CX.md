@@ -1,0 +1,28 @@
+> **Note:** This guide is only for TI-Nspire CX models with Ndless 3.1 installed.
+
+Nlaunch is a Boot2 exploit that allows users to run any kind of OS on the Nspire without regard for version, model, or source checking. This also makes it possible to dual-boot OS versions.
+
+It replaces the OSLauncher of old, which was patched over by TI's update protections in OS 2.0.
+
+## Preparations
+
+Make sure that you have [[Ndless 3.1 installed|Nspire Ndless]] before proceeding.
+
+[Download the nLauncher files](http://tiplanet.org/forum/archives_voir.php?id=12547) and extract them someplace accessible.
+
+To send files to the TI-Nspire, use the **TI-Nspire Computer Link** program or some equivalent.
+
+## nTNOC
+
+nTNOC frees up space, and deletes the integrated Boot2 update package to keep it from interfering with the downgrade.
+
+1. Send the `ndless` folder to the root of the calculator. Overwrite existing files/folders if necessary.
+2. In the `ndless` folder launch `ntnoc`. If the calculator does reboot try again.
+3. Type **Esc** once complete.
+4. Remove the `ntnoc` file in the `ndless` folder.
+
+## Sources
+
+* [Github: Excale - nLaunchy](https://github.com/Excale/nLaunchy)
+* [TI-Planet (fr) - 
+Ndless et l'OS 3.2 enfin ensemble dans ta TI-Nspire CX!](http://tiplanet.org/forum/viewtopic.php?t=11569)
