@@ -27,12 +27,12 @@ nTNOC is a tool that deletes the integrated Boot2 update package (as well as an 
 Boot2 v1.4 has an exploit that Nlaunch uses, so we need to install it.
 
 1. In the `ndless` folder launch `nsNandMgr`.
-2. Type **2** then **2** to flash Boot2 1.4.
-3. Press **0** to return to the main menu once complete.
-4. Check the **Boot order** line on the screen:
+2. Type `2` then `2` to flash Boot2 1.4.
+3. Press `0` to return to the main menu once complete.
+4. Check the `Boot order` line on the screen:
   * If it shows **Boot2 Diags**, leave it alone.
-  * If it shows **Diags Boot2**, press **4** and then **6** to switch and **0**.
-5. Press **0** to quit.
+  * If it shows **Diags Boot2**, press `4` and then `6` to switch and `0`.
+5. Press `0` to quit.
 6. To save space, remove the `boot2.img` and `nsnandmgr` files in the 'ndless' folder.
 
 ## Free Up Space 
