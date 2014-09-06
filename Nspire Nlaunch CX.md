@@ -6,9 +6,10 @@ It replaces the OSLauncher of old, which was patched over by TI's update protect
 
 ## Preparations
 
-Make sure that you have [[Ndless 3.1 installed|Nspire Ndless]] before proceeding.
+> **Note:** This guide uses Critor's premade 3.1/3.2 nLaunch OS files, so you don't need to create them. (should make a guide on how to do so... though I guess that will be for OS 3.6)
 
-To send files to the TI-Nspire, use the **TI-Nspire Computer Link** program or some equivalent.
+1. Make sure that you have [[Ndless 3.1 installed|Nspire Ndless]] before proceeding.
+2. To send files to the TI-Nspire, use the **TI-Nspire Computer Link** program or some equivalent.
 
 ### Download NLaunch
 
@@ -50,6 +51,29 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
 4. Check all unneeded items by clicking down the Touchpad (or clicking the center button on the Clickpad), and validate with `Enter`.
 5. Press `Esc` once complete.
 4. To save space, remove the `ncleaner` file in the `ndless` folder.
+
+## Install nLaunch
+
+> **Note:** Critor's original guide does not work for the Touchpad (which is not helped by the incorrect key combination). Therefore, I wrote a new method for the Touchpad to get nLaunch working.  
+
+---
+
+> **Warning:** Installing nLaunch will format all data in your calculator. Make sure that all data on the calculator is backed up.
+
+1. Unplug the USB cord and remove a battery for 5 seconds.
+2. Put the battery back in but don't turn on the calculator.
+3. Press and hold the 3 following keys: {{Key|Doc}} + {{Key|Enter}} + {{Key|EE}}
+4. Without releasing those keys, press {{Key|On}} to turn on.
+5. Around 60% of the loading bar, you should enter the maintenance menu.
+  * If not, remove a battery and go back to step 2.
+6. Type {{Key|4}} then {{Key|1}} to delete the OS and all data.
+7. Once it's done, press any key to restart. You will get an **Operating system not found** message.
+8. Plug in the calculator to the PC.
+9. Send the `ndless_resources.tns` file to the `ndless` folder.
+10. Send the entire `nlaunch` folder to the root of the calculator.
+10. Send the 'nlaunch.tno' file for a non-CAS TI-Nspire or 'nlaunch.tnc' for a TI-Nspire CAS. Ignore any error messages.
+11. If the calculator moves to the "Loading Operating System" message and boots into v3.1, nLaunch was successfully installed.
+  * If it's still stuck at the **Operating system not found** message, try again from step 10.
 
 ## Sources
 
