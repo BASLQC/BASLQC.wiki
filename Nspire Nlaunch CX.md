@@ -32,11 +32,11 @@ Boot2 v3.1.0.16 needs to be intsalled, since it contains the exploit that Nlaunc
 1. Download and extract [nsNandMgr from TI-Calc.](http://www.ticalc.org/archives/files/fileinfo/457/45717.html)
 2. Send the `nsNandMgr.tns` file to the `ndless` folder in your calculator. Overwrite existing files/folders if necessary.
 3. In the `ndless` folder launch `nsNandMgr`.
-4. Type **2** then **2** to flash Boot2 1.4.
-5. Press **0** to return to the main menu once complete.
+4. Type `2` then `2` to flash Boot2 3.1.
+5. Press `0` to return to the main menu once complete.
 6. Check the **Boot order** line on the screen:
   * If it shows **Boot2 Diags**, leave it alone.
-  * If it shows **Diags Boot2**, press **4** and then **6** to switch and **0**.
+  * If it shows **Diags Boot2**, press `4` and then `6` to switch and `0`.
 7. Press **0** to quit.
 8. To save space, remove the `boot2.img` and `nsnandmgr` files in the 'ndless' folder.
 
