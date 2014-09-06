@@ -8,7 +8,7 @@
 
 * [[Introduction]] - A quick intro to the rationale and ideals of this guide, and smartphone modding in general.
 * [[General Setup]] - Learn how to install and run the tools you need to succeed.
-* [[Device Guides]] - Customized, fully decked out guides for rooting each and every device we could find.
+* [[Android Rooting Tutorials|Device Guides]] - Customized, fully decked out guides for rooting each and every device we could find.
 * [[General OS Customizations|Customizations]] - General customizations that work on all devices of a specific OS.
 
 ### Content Guidelines
