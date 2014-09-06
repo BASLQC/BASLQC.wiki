@@ -16,3 +16,5 @@ These laptops are built for Serious Business. They're the ThinkPad, the HP Elite
 * [[HP EliteBook]]
 * [[Dell Precision]]
   * [[Dell Latitude]] - A mid range series of laptops that are far lighter than the Precision, and comparable to the ThinkPad.
+* [[Fujitsu Lifebook]]
+* [[Panasonic Toughbook]]
