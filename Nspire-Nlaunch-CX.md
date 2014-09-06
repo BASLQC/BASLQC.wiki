@@ -14,7 +14,7 @@ To send files to the TI-Nspire, use the **TI-Nspire Computer Link** program or s
 
 ## nTNOC
 
-nTNOC is a tool that deletes the integrated Boot2 update package (as well as an unused `samples.zip` archive) to keep it from interfering with the downgrade.
+nTNOC is a tool that deletes the calculator's onboard Boot2 update package (as well as an unused `samples.zip` archive) to keep it from interfering with the downgrade.
 
 1. Download and extract [nTNOC from TI-Planet.](http://tiplanet.org/forum/archives_voir.php?id=6566)
 1. Send the `ntnoc.tns` file to the `ndless` folder in your calculator. Overwrite existing files/folders if necessary.
