@@ -8,8 +8,6 @@ It replaces the OSLauncher of old, which was patched over by TI's update protect
 
 Make sure that you have [[Ndless 3.1 installed|Nspire Ndless]] before proceeding.
 
-[Download the nLauncher files](http://tiplanet.org/forum/archives_voir.php?id=12547) and extract them someplace accessible.
-
 To send files to the TI-Nspire, use the **TI-Nspire Computer Link** program or some equivalent.
 
 ## nTNOC
@@ -21,6 +19,21 @@ nTNOC is a tool that deletes the calculator's onboard Boot2 update package (as w
 2. In the `ndless` folder launch `ntnoc`. If the calculator reboots, try again.
 3. Type **Esc** once complete.
 4. Remove the `ntnoc` file in the `ndless` folder.
+
+## Install Boot2 v3.1.0.16
+
+Boot2 v1.4 has an exploit that Nlaunch uses, so we need to install it.
+
+1. [Download and extract the nLauncher archive](http://tiplanet.org/forum/archives_voir.php?id=12547).
+2. From the `TI-Nspire CX` folder, send the entire `ndless` folder to your calculator. (Overwrite existing files/folders as necessary.)
+1. In the `ndless` folder launch `nsNandMgr`.
+2. Type **2** then **2** to flash Boot2 1.4.
+3. Press **0** to return to the main menu once complete.
+4. Check the **Boot order** line on the screen:
+  * If it shows **Boot2 Diags**, leave it alone.
+  * If it shows **Diags Boot2**, press **4** and then **6** to switch and **0**.
+5. Press **0** to quit.
+6. To save space, remove the `boot2.img` and `nsnandmgr` files in the 'ndless' folder.
 
 ## Sources
 
