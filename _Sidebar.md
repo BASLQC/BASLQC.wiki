@@ -2,7 +2,7 @@
 
 [**Bibliotheca Anonoma**](https://github.com/bibanon/bibanon/wiki)
 
-## Android Development Codex
+## BASLQC Wiki
 
 ### Introduction
 
