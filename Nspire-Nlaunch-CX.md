@@ -10,7 +10,7 @@ Make sure that you have [[Ndless 3.1 installed|Nspire Ndless]] before proceeding
 
 To send files to the TI-Nspire, use the **TI-Nspire Computer Link** program or some equivalent.
 
-### Send NLaunch installation files
+### Download NLaunch
 
 1. [Download and extract the nLauncher archive](http://tiplanet.org/forum/archives_voir.php?id=12547).
 2. From the `TI-Nspire CX` folder, send the entire `ndless` folder to your calculator. (Overwrite existing files/folders as necessary.)
@@ -39,6 +39,17 @@ Boot2 v3.1.0.16 needs to be intsalled, since it contains the exploit that Nlaunc
   * If it shows **Diags Boot2**, press `4` and then `6` to switch and `0`.
 7. Press **0** to quit.
 8. To save space, remove the `boot2.img` and `nsnandmgr` files in the 'ndless' folder.
+
+## Free Up Space with nCleaner
+
+The TI-Nspire has some hidden system files that you probably don't need. Use nCleaner to delete them and free up space.
+
+1. Download and extract [nCleaner from TI-Calc.](http://tiplanet.org/forum/archives_voir.php?id=6656)
+2. Send the `nCleaner.tns` file to the `ndless` folder in your calculator. Overwrite existing files/folders if necessary.
+3. In the `ndless` folder, launch `ncleaner`.
+4. Check all unneeded items by clicking down the Touchpad (or clicking the center button on the Clickpad), and validate with `Enter`.
+5. Press `Esc` once complete.
+4. To save space, remove the `ncleaner` file in the `ndless` folder.
 
 ## Sources
 
