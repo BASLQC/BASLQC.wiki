@@ -11,7 +11,7 @@ This is a computing community locked in time (due to security demands of test pr
 The same old Z80 processors used in the Home Computers of the 80's. 
 
 * TI-83/[[TI-84]]/TI-84+/TI-89 - The most famous series of programmable graphing calculators out there. It's had a continuous development community for over two decades; operating just the same as it had in the beginning.
-  * [[TI-84+ C|TI-84 Color]] Unable to dislodge the popularity of it's own product line with the TI-Nspire, Texas Instruments resorted to slapping on a color screen and a graphical UI onto the tired ol' processor.
+  * [[TI-84+ C|TI-84 Color]] - Unable to dislodge the popularity of it's own product line with the [[TI-Nspire]], Texas Instruments resorted to slapping on a color screen and a graphical UI onto the tired ol' processor.
 
 ### ARM Processor
 
