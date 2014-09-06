@@ -8,10 +8,10 @@
 
 ### General Guides
 
-* [[Business Class Laptops]] - The famous Serious Business laptops: The ThinkPad, the HP EliteBook, the Dell Precision/Latitude.
-* [[Game Consoles]] - The Game Console Homebrew scene is rich with mods, thanks to the challenges of bedevilish difficulty and incredible security measures.
-* [[Graphing Calculators]] - This is the last vestige of the age of 80's Home Computers, using the exact same Z80 processors; where programs were simple and graphics were minimal.
-* [[EBook Readers]] - Despite the rapid advances in color tablet technology, a good eInk screen remains the best way to consume your literature. Unfortunately, the month-long battery life of most eReaders is a double-edged sword, giving them underpowered processors and lackluster operating systems that restrict the amazing opportunities of an eInk screen. But we can extend it's capabilities with a little modification.
+* [[Business Class Laptops]] - The Serious Business laptops: The ThinkPad, the HP EliteBook, the Dell Precision/Latitude.
+* [[Game Consoles]] - Unlock the full power of you console's computer chip that powers today's graphics intensive games. 
+* [[Graphing Calculators]] - This is the last vestige of the age of 80's Home Computers; where programs were simple and graphics were minimal.
+* [[EBook Readers]] - A good eInk screen remains the best way to consume your literature.
 
 ### Android
 
