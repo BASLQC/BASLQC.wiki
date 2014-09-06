@@ -40,18 +40,18 @@ Boot2 v1.4 needs to be intsalled, since it contains the exploit that Nlaunch use
 7. Press **0** to quit.
 8. To save space, remove the `boot2.img` and `nsnandmgr` files in the 'ndless' folder.
 
-## Free Up Space 
+## Free Up Space with nCleaner
 
-{{Note|If you already have 16.2MB free space on non-CAS TI-Nspire or 14.8MB on TI-Nspire CAS}}
+The TI-Nspire has some hidden system files that you probably don't need. Use nCleaner to delete them and free up space.
 
 1. In the `ndless` folder, launch `ncleaner`.
-2. Check all unneeded items with the {{Key|Click}} key and validate with {{Key|Enter}}.
-3. Press {{Key|Esc}} once complete.
+2. Check all unneeded items by clicking down the Touchpad (or clicking the center button on the Clickpad), and validate with `Enter`.
+3. Press `Esc` once complete.
 4. To save space, remove the `ncleaner` file in the `ndless` folder.
 
 ## Install nLaunch
 
-Critor's original guide does not work for the Touchpad (which is not helped by the incorrect key combination). Therefore, I made a new method for the Touchpad to get nLaunch working.
+> **Note:** Critor's original guide does not work for the Touchpad (which is not helped by the incorrect key combination). Therefore, I wrote a new method for the Touchpad to get nLaunch working.
 
 ### Touchpad Method
 
