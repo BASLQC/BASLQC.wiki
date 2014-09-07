@@ -44,51 +44,35 @@ Boot2 v1.4 needs to be intsalled, since it contains the exploit that Nlaunch use
 
 The TI-Nspire has some hidden system files that you probably don't need. Use nCleaner to delete them and free up space.
 
-1. In the `ndless` folder, launch `ncleaner`.
-2. Check all unneeded items by clicking down the Touchpad (or clicking the center button on the Clickpad), and validate with `Enter`.
-3. Press `Esc` once complete.
-4. To save space, remove the `ncleaner` file in the `ndless` folder.
+1. Download and extract [nCleaner from TI-Calc.](http://tiplanet.org/forum/archives_voir.php?id=6656)
+2. Send the `nCleaner.tns` file to the `ndless` folder in your calculator. Overwrite existing files/folders if necessary.
+3. In the `ndless` folder, launch `ncleaner`.
+4. Check all unneeded items by clicking down the Touchpad (or clicking the center button on the Clickpad), and validate with `Enter`.
+5. Press `Esc` once complete.
 
 ## Install nLaunch
 
-> **Note:** Critor's original guide does not work for the Touchpad (which is not helped by the incorrect key combination). Therefore, I wrote a new method for the Touchpad to get nLaunch working.
-
-### Touchpad Method
-
-{{Warning|This method will format all data in the process. Make sure that all data on the calculator is backed up.}}
+> **Warning:** Installing nLaunch will format all data in your calculator. Make sure all data on the calculator has been backed up.
 
 1. Unplug the USB cord and remove a battery for 5 seconds.
 2. Put the battery back in but don't turn on the calculator.
-3. Press and hold the 3 following keys: {{Key|Doc}} + {{Key|Enter}} + {{Key|EE}}
-4. Without releasing those keys, press {{Key|On}} to turn on.
+3. Press and hold the 3 following keys:
+  * Touchpad: `Doc` + `Enter` + `EE`
+  * Clickpad: `Home` + `Enter` + `P`
+4. Without releasing those keys, press `On` to turn on the calculator.
 5. Around 60% of the loading bar, you should enter the maintenance menu.
   * If not, remove a battery and go back to step 2.
-6. Type {{Key|4}} then {{Key|1}} to delete the OS and all data.
+6. Type `4` then `1` to delete the OS and all data.
 7. Once it's done, press any key to restart. You will get an **Operating system not found** message.
 8. Plug in the calculator to the PC.
-9. Send the `ndless_resources.tns` file to the `ndless` folder.
+9. Create an `ndless` folder in the root of the calculator, and send the `ndless_resources.tns` file into it.
+  * `ndless_resources.tns` can be found under `NL_3.1-3.2_switchpack/TI-Nspire/ndless/` 
 10. Send the entire `nlaunch` folder to the root of the calculator.
-10. Send the 'nlaunch.tno' file for a non-CAS TI-Nspire or 'nlaunch.tnc' for a TI-Nspire CAS. Ignore any error messages.
-11. If the calculator moves to the "Loading Operating System" message and boots into v3.1, nLaunch was successfully installed.
-  * If it's still stuck at the **Operating system not found** message, try again from step 10.
-
-### Clickpad Method
-
-1. Send the `nlaunch` folder to the root of the calculator.
-  * Overwrite existing files/folders if necessary.
-  * If it doesn't fit, remove files in other folders. Just don't delete `ndless_resources.tns` in the `ndless` folder.
-2. Unplug the USB cord and remove a battery for 5 seconds.
-3. Put the battery back in but don't turn on the calculator.
-4. Press and hold the 3 following keys: {{Key|Home}} + {{Key|Enter}} + {{Key|P}}
-5. Without releasing those keys, press {{Key|On}} to turn on.
-6. Around 60% of the loading bar, you should get the maintenance menu.
-  * If not, remove a battery and go back to step 2.
-7. Once it's done, press any key to restart. You will get an **Operating system not found** message.
-8. Plug in the calculator to the PC.
-9. Send the `ndless_resources.tns` file to the `ndless` folder.
-10. Send the 'nlaunch.tno' file for a non-CAS TI-Nspire or 'nlaunch.tnc' for a TI-Nspire CAS. Ignore any error messages.
-11. If the calculator moves to the "Loading Operating System" message and boots into v3.1, nLaunch was successfully installed.
-  * If it's still stuck at the **Operating system not found** message, try again from step 10.
+  * If your calculator is a non-CAS model, send the folder `NL_3.1-3.2_switchpack/TI-Nspire/non-CAS/nlaunch` .
+  * If your calculator is a CAS model, send the folder `NL_3.1-3.2_switchpack/TI-Nspire/CAS/nlaunch` .
+11. Send either 'nlaunch.tno' (TI-Nspire non-CAS) or 'nlaunch.tnc' (TI-Nspire CAS) to the calculator. Ignore any error messages.
+12. If the calculator moves to the "Loading Operating System" message and boots into OS 3.1, nLaunch was successfully installed.
+  * If it's still stuck at the **Operating system not found** message, try again from step 11.
 
 ## Using nLaunch Dual-boot
 
