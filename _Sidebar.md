@@ -9,9 +9,9 @@
 ### General Guides
 
 * [[Business Class Laptops]] - Computers that last: The ThinkPad, the HP EliteBook, the Dell Precision/Latitude.
+* [[EBook Readers]] - A good eInk screen remains the best way to read literature comfortably.
 * [[Game Consoles]] - Homebrew development scenes have made it possible to unlock the full power of your game console's computer chip.
 * [[Graphing Calculators]] - This is the last vestige of the age of 80's Home Computers; where programs were simple and graphics were minimal.
-* [[EBook Readers]] - A good eInk screen remains the best way to consume your literature.
 
 ### Android
 
