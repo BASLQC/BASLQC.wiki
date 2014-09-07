@@ -82,11 +82,11 @@ To switch to OS v3.2:
 
 1. Enter the `nlaunch` folder in the Nspire.
 2. Rename the `phoenix.back` file to `phoenix` .
-3. Press the {{Key|Reset}} button on the back of the calculator or remove a battery for 5 seconds and turn back on
+3. Press the `Reset` button on the back of the calculator.
 
 The calculator will restart into OS v3.2.
 
-To go back to OS v3.1 + Ndless, just repeat the same steps.
+To return to OS v3.1 + Ndless, just repeat the same steps.
 
 ## Creating your own images
 
