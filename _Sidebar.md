@@ -8,8 +8,8 @@
 
 ### General Guides
 
-* [[Business Class Laptops]] - The Serious Business laptops: The ThinkPad, the HP EliteBook, the Dell Precision/Latitude.
-* [[Game Consoles]] - Unlock the full power of you console's computer chip that powers today's graphics intensive games. 
+* [[Business Class Laptops]] - Computers that last: The ThinkPad, the HP EliteBook, the Dell Precision/Latitude.
+* [[Game Consoles]] - Homebrew development scenes have made it possible to unlock the full power of your game console's computer chip.
 * [[Graphing Calculators]] - This is the last vestige of the age of 80's Home Computers; where programs were simple and graphics were minimal.
 * [[EBook Readers]] - A good eInk screen remains the best way to consume your literature.
 
