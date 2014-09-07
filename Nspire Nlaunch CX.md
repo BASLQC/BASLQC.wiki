@@ -90,6 +90,29 @@ The calculator will restart into OS v3.2.
 
 To return to OS v3.1 + Ndless, just repeat the same steps.
 
+### CAS Firmware on Non-CAS Calculators
+
+> **Warning:** We do not sanction nor recommend the abuse of nLaunch to bypass test restrictions on CAS calculators. We warn you that some testing organizations will check for and reprimand violators, [such as in Portugal.](http://tiplanet.org/forum/viewtopic.php?t=12227)  
+> If you are an educator concerned about students using CAS on your tests, simply plug their calculator into the Nspire crib, and update them all to 3.2.4 or higher. This will disable Ndless and NLaunch entirely.
+
+Since CAS calculators are physically the same as non-CAS calculators, nLaunch can be used to bypass model checking and install CAS firmware on the cheaper, non-CAS calculators. 
+
+It was an unintended and undocumented side effect of the power of nLaunch, and took quite a bit of innovation and risk-taking to produce, putting it far beyond the layman's ability. Nevertheless, in response, TI was forced to release OS 3.2.4, which disables both Ndless and nLaunch.
+
+1. Backup the original `phoenix.back.tns` file (under the `nlaunch` folder) from the TI-Nspire to your computer; you might need it later.
+2. Send the `NL_3.1-3.2_switchpack/TI-Nspire/CAS/phoenix.tns` file to your calculator.
+3. Press the `Reset` button on the back of the calculator.
+
+Your TI-Nspire will boot into a CAS variant of OS 3.1. To switch back to a non-CAS firmware, follow these steps:
+
+1. Enter the `nlaunch` folder in the Nspire.
+2. Rename the `phoenix.back` file to `phoenix` .
+3. Press the `Reset` button on the back of the calculator.
+
+Repeat these steps to return to CAS when necessary.
+
+> **Notice:** Your TI-Nspire will still identify as a non-CAS calculator to *TI-Nspire Computer Link*. Make sure to dual-boot back into the non-CAS firmware when necessary.
+
 ## Sources
 
 * [Github: Excale - nLaunchy](https://github.com/Excale/nLaunchy)
