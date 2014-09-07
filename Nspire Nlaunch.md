@@ -107,19 +107,23 @@ Since CAS calculators are physically the same as non-CAS calculators, nLaunch ca
 
 It was an unintended and undocumented side effect of the power of nLaunch, and took quite a bit of innovation and risk-taking to produce, putting it far beyond the layman's ability. Nevertheless, in response, TI was forced to release OS 3.2.4, which disables both Ndless and nLaunch.
 
-1. Backup the original `phoenix.back.tns` file (under the `nlaunch` folder) from the TI-Nspire to your computer; you might need it later.
-2. Send the `NL_3.1-3.2_switchpack/TI-Nspire/CAS/phoenix.tns` file to your calculator.
-3. Press the `Reset` button on the back of the calculator.
+1. Backup the original `phoenix.old.tns` file (under the `nlaunch` folder in the TI-Nspire) to your computer.
+2. Delete `phoenix.old.tns` from the TI-Nspire.
+3. Send the `NL_3.1-3.2_switchpack/TI-Nspire CX/CAS/nlaunch/phoenix.old.tns` file to the `nlaunch` folder on your calculator.
+4. Rename `phoenix.old.tns` to `phoenix.tns` (on the calculator).
+5. Press the `Reset` button on the back of the calculator.
 
-Your TI-Nspire will boot into a CAS variant of OS 3.1. To switch back to a non-CAS firmware, follow these steps:
+Your TI-Nspire will boot into a CAS variant of OS 3.1. 
+
+> **Notice:** Your TI-Nspire will still identify as a non-CAS calculator to *TI-Nspire Computer Link*, so you still need to use `.tco` files. In the future, don't forget to dual-boot back into the non-CAS firmware before you make any firmware updates.
+
+To switch back to a non-CAS firmware, follow these steps:
 
 1. Enter the `nlaunch` folder in the Nspire.
-2. Rename the `phoenix.back` file to `phoenix` .
+2. Rename the `phoenix.old` file to `phoenix` .
 3. Press the `Reset` button on the back of the calculator.
 
-Repeat these steps to return to CAS when necessary.
-
-> **Notice:** Your TI-Nspire will still identify as a non-CAS calculator to *TI-Nspire Computer Link*. Make sure to dual-boot back into the non-CAS firmware when necessary.
+And just repeat these steps to switch back to CAS anytime.
 
 ## Sources
 
