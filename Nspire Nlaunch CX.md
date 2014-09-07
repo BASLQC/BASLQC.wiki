@@ -28,7 +28,9 @@ nTNOC is a tool that deletes the calculator's onboard Boot2 update package (as w
 
 ## Install Boot2 v3.1.0.16
 
-Boot2 v3.1.0.16 needs to be intsalled, since it contains the exploit that Nlaunch uses.
+> **Note:** Skip this guide if you are currently running OS 3.1.0.392, 3.2.0.1212, 3.2.0.1219 or 3.2.3.1233. These versions already have Boot2 3.1.0.16 installed.
+
+Boot2 v3.1.0.16 needs to be installed, since it contains the exploit that Nlaunch uses.
 
 1. Download and extract [nsNandMgr from TI-Calc.](http://www.ticalc.org/archives/files/fileinfo/457/45717.html)
 2. Send the `nsNandMgr.tns` file to the `ndless` folder in your calculator. Overwrite existing files/folders if necessary.
@@ -68,11 +70,25 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
 9. Create an `ndless` folder in the root of the calculator, and send the `ndless_resources.tns` file into it.
   * `ndless_resources.tns` can be found under `NL_3.1-3.2_switchpack/TI-Nspire/ndless/` 
 10. Send the entire `nlaunch` folder to the root of the calculator.
-  * If your calculator is a non-CAS model, send the folder `NL_3.1-3.2_switchpack/TI-Nspire CX/non-CAS/nlaunch` .
-  * If your calculator is a CAS model, send the folder `NL_3.1-3.2_switchpack/TI-Nspire CX/CAS/nlaunch` .
+  * If your calculator is a non-CAS model, send the folder `NL_3.1-3.2_switchpack/TI-Nspire CX/non-CAS/nlaunch/` .
+  * If your calculator is a CAS model, send the folder `NL_3.1-3.2_switchpack/TI-Nspire CX/CAS/nlaunch/` .
 11. Send either `nlaunch.tco` (TI-Nspire CX non-CAS) or `nlaunch.tcc` (TI-Nspire CX CAS) to the calculator. Ignore any error messages.
 12. If the calculator moves to the "Loading Operating System" message and boots into OS 3.1, nLaunch was successfully installed.
   * If it's still stuck at the **Operating system not found** message, try again from step 11.
+
+## Using nLaunch Dual-boot
+
+In this example, we are currently using OS v3.1 + Ndless.
+
+To switch to OS v3.2:
+
+1. Enter the `nlaunch` folder in the Nspire.
+2. Rename the `phoenix.back` file to `phoenix` .
+3. Press the `Reset` button on the back of the calculator.
+
+The calculator will restart into OS v3.2.
+
+To return to OS v3.1 + Ndless, just repeat the same steps.
 
 ## Sources
 
