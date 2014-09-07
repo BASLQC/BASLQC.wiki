@@ -79,17 +79,17 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
 
 ## Using nLaunch Dual-boot
 
-In this example, we are currently using OS v3.2.3 + Ndless.
+Once nLaunch is installed, it runs OS v3.2.3 out of the box.
 
-To switch to OS v3.2:
+To switch to OS v3.1 + Ndless:
 
 1. Enter the `nlaunch` folder in the Nspire.
 2. Rename the `phoenix.back` file to `phoenix` .
 3. Press the `Reset` button on the back of the calculator.
 
-The calculator will restart into OS v3.2.
+The calculator will restart into OS v3.1 + Ndless.
 
-To return to OS v3.1 + Ndless, just repeat the same steps.
+To return to OS v3.2.3, just repeat the same steps.
 
 ## CAS Firmware on Non-CAS Calculators
 
