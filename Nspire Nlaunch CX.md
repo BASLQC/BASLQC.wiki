@@ -108,8 +108,7 @@ It was an unintended and undocumented side effect of the power of nLaunch, and t
 
 Your TI-Nspire will boot into a CAS variant of OS 3.1. 
 
-> **Notice:** Your TI-Nspire will still identify as a non-CAS calculator to *TI-Nspire Computer Link*, so you still need to use `.tco` files.  
-> Remember sure to dual-boot back into the non-CAS firmware before you make any firmware updates.
+> **Notice:** Your TI-Nspire will still identify as a non-CAS calculator to *TI-Nspire Computer Link*, so you still need to use `.tco` files. In the future, don't forget to dual-boot back into the non-CAS firmware before you make any firmware updates.
 
 To switch back to a non-CAS firmware, follow these steps:
 
@@ -117,7 +116,7 @@ To switch back to a non-CAS firmware, follow these steps:
 2. Rename the `phoenix.back` file to `phoenix` .
 3. Press the `Reset` button on the back of the calculator.
 
-Repeat these steps to return to CAS when necessary.
+And just repeat these steps to switch back to CAS anytime.
 
 ## Sources
 
