@@ -79,7 +79,7 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
 
 ## Using nLaunch Dual-boot
 
-In this example, we are currently using OS v3.1 + Ndless.
+In this example, we are currently using OS v3.2.3 + Ndless.
 
 To switch to OS v3.2:
 
@@ -100,8 +100,9 @@ Since CAS calculators are physically the same as non-CAS calculators, nLaunch ca
 
 It was an unintended and undocumented side effect of the power of nLaunch, and took quite a bit of innovation and risk-taking to produce, putting it far beyond the layman's ability. Nevertheless, in response, TI was forced to release OS 3.2.4, which disables both Ndless and nLaunch.
 
-1. Backup the original `phoenix.back.tns` file (under the `nlaunch` folder) from the TI-Nspire to your computer; you might need it later.
-2. Send the `NL_3.1-3.2_switchpack/TI-Nspire/CAS/phoenix.tns` file to your calculator.
+1. Backup the original `phoenix.old.tns` file (under the `nlaunch` folder) from the TI-Nspire to your computer; you might need it later.
+2. Copy the `NL_3.1-3.2_switchpack/TI-Nspire/CAS/phoenix.old.tns` to some other folder, and rename it to `phoenix.tns`. 
+2. Send the `phoenix.tns` file to the `nlaunch` folder on your calculator.
 3. Press the `Reset` button on the back of the calculator.
 
 Your TI-Nspire will boot into a CAS variant of OS 3.1. To switch back to a non-CAS firmware, follow these steps:
