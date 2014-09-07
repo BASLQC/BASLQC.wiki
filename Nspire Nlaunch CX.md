@@ -59,7 +59,7 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
 > **Warning:** Installing nLaunch will format all data in your calculator. Make sure that all data on the calculator has been backed up to your computer.
 
 1. Unplug your calculator from the computer.
-2. Unscrew the battery cover on the back of the calculator, and unplug the battery. Then plug it back in.
+2. Unscrew the battery cover on the back of the calculator, and unplug the battery. Then plug it back in, and put the cover back on.
 3. Press and hold the 3 following keys: `Doc` + `Enter` + `EE`
 4. Without releasing those keys, press `On` .
 5. Around 60% of the loading bar, you should enter the maintenance menu.
