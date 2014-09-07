@@ -66,7 +66,7 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
   * If not, remove a battery and go back to step 2.
 6. Type `4` then `1` to delete the OS and all data.
 7. Once it's done, press any key to restart. You will get an **Operating system not found** message.
-8. Plug in the calculator to the PC.
+8. Plug the calculator into the PC (with a USB cable).
 9. Create an `ndless` folder in the root of the calculator, and send the `ndless_resources.tns` file into it.
   * `ndless_resources.tns` can be found under `NL_3.1-3.2_switchpack/TI-Nspire/ndless/` 
 10. Send the entire `nlaunch` folder to the root of the calculator.
