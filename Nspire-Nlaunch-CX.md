@@ -102,8 +102,8 @@ It was an unintended and undocumented side effect of the power of nLaunch, and t
 
 1. Backup the original `phoenix.old.tns` file (under the `nlaunch` folder in the TI-Nspire) to your computer.
 2. Delete `phoenix.old.tns` from the TI-Nspire.
-3. Copy the `NL_3.1-3.2_switchpack/TI-Nspire CX/CAS/nlaunch/phoenix.old.tns` to some other folder, and rename it to `phoenix.tns`. 
-4. Send the `phoenix.tns` file to the `nlaunch` folder on your calculator.
+3. Send the `NL_3.1-3.2_switchpack/TI-Nspire CX/CAS/nlaunch/phoenix.old.tns` file to the `nlaunch` folder on your calculator.
+4. Rename `phoenix.old.tns` to `phoenix.tns` (on the calculator).
 5. Press the `Reset` button on the back of the calculator.
 
 Your TI-Nspire will boot into a CAS variant of OS 3.1. 
