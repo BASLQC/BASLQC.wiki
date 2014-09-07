@@ -113,7 +113,7 @@ Your TI-Nspire will boot into a CAS variant of OS 3.1.
 To switch back to a non-CAS firmware, follow these steps:
 
 1. Enter the `nlaunch` folder in the Nspire.
-2. Rename the `phoenix.back` file to `phoenix` .
+2. Rename the `phoenix.old` file to `phoenix` .
 3. Press the `Reset` button on the back of the calculator.
 
 And just repeat these steps to switch back to CAS anytime.
