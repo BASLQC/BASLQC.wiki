@@ -56,7 +56,7 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
 
 ## Install nLaunch
 
-> **Warning:** Installing nLaunch will format all data in your calculator. Make sure that all data on the calculator is backed up.
+> **Warning:** Installing nLaunch will format all data in your calculator. Make sure that all data on the calculator has been backed up to your computer.
 
 1. Unplug the USB cord and remove a battery for 5 seconds.
 2. Put the battery back in but don't turn on the calculator.
