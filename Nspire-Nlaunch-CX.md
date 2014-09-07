@@ -74,7 +74,8 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
   * If your calculator is a CAS model, send the folder `NL_3.1-3.2_switchpack/TI-Nspire CX/CAS/nlaunch/` .
 11. Send either `nlaunch.tco` (TI-Nspire CX non-CAS) or `nlaunch.tcc` (TI-Nspire CX CAS) to the calculator. Ignore any error messages.
 12. If the calculator moves to the "Loading Operating System" message and boots into OS 3.1, nLaunch was successfully installed.
-  * If it's still stuck at the **Operating system not found** message, try again from step 11. Keep trying until you get it working.
+  * If it's still stuck at the **Operating system not found** message, try again from step 11.
+  * If it's still stuck after multiple tries, you'll have to send [the official OS 3.1](http://tiplanet.org/forum/archives_list.php?id=OS+Nspire) instead of `nlaunch.tco/tcc` and start over.
 
 ## Using nLaunch Dual-boot
 
