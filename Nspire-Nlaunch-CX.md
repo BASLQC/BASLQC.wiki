@@ -9,7 +9,7 @@ It replaces the OSLauncher of old, which was patched over by TI's update protect
 > **Note:** This guide uses Critor's premade 3.1/3.2 nLaunch OS files, so you don't need to create them. (should make a guide on how to do so... though I guess that will be for OS 3.6)
 
 1. Make sure that you have [[Ndless 3.1 installed|Nspire Ndless]] before proceeding.
-2. To send files to the TI-Nspire, use the **TI-Nspire Computer Link** program or some equivalent.
+2. To send files and firmware installers to the TI-Nspire, use the **TI-Nspire Computer Link** program or some equivalent. Just drag and drop into the calculator.
 
 ### Download NLaunch
 
@@ -66,7 +66,7 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
   * If not, remove a battery and go back to step 2.
 6. Type `4` then `1` to delete the OS and all data.
 7. Once it's done, press any key to restart. You will get an **Operating system not found** message.
-8. Plug the calculator into the PC (with a USB cable).
+8. Plug the calculator into the PC (with a USB cable), and open TI-Nspire Computer Link.
 9. Create an `ndless` folder in the root of the calculator, and send the `ndless_resources.tns` file into it.
   * `ndless_resources.tns` can be found under `NL_3.1-3.2_switchpack/TI-Nspire/ndless/` 
 10. Send the entire `nlaunch` folder to the root of the calculator.
