@@ -58,10 +58,10 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
 
 > **Warning:** Installing nLaunch will format all data in your calculator. Make sure that all data on the calculator has been backed up to your computer.
 
-1. Unplug the USB cord and remove a battery for 5 seconds.
-2. Put the battery back in but don't turn on the calculator.
+1. Unplug your calculator from the computer.
+2. Unscrew the battery cover on the back of the calculator, and unplug the battery. Then plug it back in.
 3. Press and hold the 3 following keys: `Doc` + `Enter` + `EE`
-4. Without releasing those keys, press `On` to turn on the calculator.
+4. Without releasing those keys, press `On` .
 5. Around 60% of the loading bar, you should enter the maintenance menu.
   * If not, remove a battery and go back to step 2.
 6. Type `4` then `1` to delete the OS and all data.
@@ -90,7 +90,7 @@ The calculator will restart into OS v3.2.
 
 To return to OS v3.1 + Ndless, just repeat the same steps.
 
-### CAS Firmware on Non-CAS Calculators
+## CAS Firmware on Non-CAS Calculators
 
 > **Warning:** We do not sanction nor recommend the abuse of nLaunch to bypass test restrictions on CAS calculators. We warn you that some testing organizations will check for and reprimand violators, [such as in Portugal.](http://tiplanet.org/forum/viewtopic.php?t=12227)  
 > If you are an educator concerned about students using CAS on your tests, simply plug their calculator into the Nspire crib, and update them all to 3.2.4 or higher. This will disable Ndless and NLaunch entirely.
