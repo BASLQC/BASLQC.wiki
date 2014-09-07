@@ -10,7 +10,8 @@ The Game Console Homebrew scene is rich with mods, thanks to the attraction of t
 * [[PlayStation 4]] - Now an Intel-based game console.
 * [[PS Vita]] - Currently, the homebrew scene is entirely devoted to the PSP emulator inside the Vita, only able to exploit the few open windows that spring up from time to time. It's probably better just to buy a PSP instead.
 * [[PlayStation 3]] - The game console with the largest and most notorious homebrew development scene. This is the famously locked-down game console that made and breaked Geohot.
-* [PSP](http://en.wikibooks.org/wiki/PSP) - The PSP was the first handheld Pocket PC that was sold for $250; in 2004! The PSP's incredible homebrew developer scene created amazing programs that almost seem to foreshadow modern smartphone apps; all while fending off Sony's attempts to patch them out of existence. 
+* [PSP](http://en.wikibooks.org/wiki/PSP) - The PSP was the first handheld Pocket PC that was sold for $250; in 2004! The PSP's incredible homebrew developer scene created amazing programs that almost seem to foreshadow modern smartphone apps; all while fending off Sony's attempts to patch them out of existence.
+  * [[PSP]] - There are a few leftover wikipages here that need to be moved to the wikibook.
 
 ## Nintendo
 
