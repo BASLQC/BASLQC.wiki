@@ -60,20 +60,24 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
 
 > **Warning:** Installing nLaunch will format all data in your calculator. Make sure that all data on the calculator is backed up.
 
+
 1. Unplug the USB cord and remove a battery for 5 seconds.
 2. Put the battery back in but don't turn on the calculator.
-3. Press and hold the 3 following keys: {{Key|Doc}} + {{Key|Enter}} + {{Key|EE}}
-4. Without releasing those keys, press {{Key|On}} to turn on.
+3. Press and hold the 3 following keys: `Doc` + `Enter` + `EE`
+4. Without releasing those keys, press `On` to turn on the calculator.
 5. Around 60% of the loading bar, you should enter the maintenance menu.
   * If not, remove a battery and go back to step 2.
-6. Type {{Key|4}} then {{Key|1}} to delete the OS and all data.
+6. Type `4` then `1` to delete the OS and all data.
 7. Once it's done, press any key to restart. You will get an **Operating system not found** message.
 8. Plug in the calculator to the PC.
-9. Send the `ndless_resources.tns` file to the `ndless` folder.
+9. Create an `ndless` folder in the root of the calculator, and send the `ndless_resources.tns` file into it.
+  * `ndless_resources.tns` can be found under `NL_3.1-3.2_switchpack/TI-Nspire/ndless/` 
 10. Send the entire `nlaunch` folder to the root of the calculator.
-10. Send the 'nlaunch.tno' file for a non-CAS TI-Nspire or 'nlaunch.tnc' for a TI-Nspire CAS. Ignore any error messages.
-11. If the calculator moves to the "Loading Operating System" message and boots into v3.1, nLaunch was successfully installed.
-  * If it's still stuck at the **Operating system not found** message, try again from step 10.
+  * If your calculator is a non-CAS model, send the folder `NL_3.1-3.2_switchpack/TI-Nspire CX/non-CAS/nlaunch` .
+  * If your calculator is a CAS model, send the folder `NL_3.1-3.2_switchpack/TI-Nspire CX/CAS/nlaunch` .
+11. Send either 'nlaunch.tco' (TI-Nspire CX non-CAS) or 'nlaunch.tcc' (TI-Nspire CX CAS) to the calculator. Ignore any error messages.
+12. If the calculator moves to the "Loading Operating System" message and boots into OS 3.1, nLaunch was successfully installed.
+  * If it's still stuck at the **Operating system not found** message, try again from step 11.
 
 ## Sources
 
