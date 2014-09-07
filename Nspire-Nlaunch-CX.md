@@ -54,12 +54,7 @@ The TI-Nspire has some hidden system files that you probably don't need. Use nCl
 
 ## Install nLaunch
 
-> **Note:** Critor's original guide does not work for the Touchpad (which is not helped by the incorrect key combination). Therefore, I wrote a new method for the Touchpad to get nLaunch working.  
-
----
-
 > **Warning:** Installing nLaunch will format all data in your calculator. Make sure that all data on the calculator is backed up.
-
 
 1. Unplug the USB cord and remove a battery for 5 seconds.
 2. Put the battery back in but don't turn on the calculator.
