@@ -14,6 +14,12 @@ DD-WRT and OpenWRT are based on source code from this very router.
 
 ## ASUS RT-N66U
 
-* Type: bg, Wireless N100
+* Type: bg, Wireless-N 100
 
 The spiritual successor to the WRT54GS series. After Linksys began to lock down it's newer Wireless-N routers, ASUS simply partnered up with DD-WRT to make their router firmware. Not only did this save ASUS tons of money on development costs, it created a router that was open-source by design.
+
+## ASUS RT-AC66U
+
+* Type: bgn, Wireless-AC
+
+An old dog with new tricks. This router supports Wireless-AC, a faster WiFi standard. However, it will take a while for the market to bring in Wireless-AC devices to market, so hold off on this one for a while.
