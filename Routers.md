@@ -12,7 +12,7 @@ DD-WRT and OpenWRT are based on source code from this very router.
 
 1. First, update your router to the latest Linksys firmware, [v4.71.4](http://db.tt/r70dlc9D) .
 2. Next, [follow this wiki guide](http://www.dd-wrt.com/wiki/index.php/Linksys_WRT54GS_v1.1) to install the Mini version of DD-WRT.
-  * You will need to use a hex editor to [patch the router firmware,](http://www.dd-wrt.com/phpBB2/viewtopic.php?t=143775) so that it doesn't get inadvertently bricked upon pressing the reset button!
+  * You will need to use a hex editor to [patch the router firmware,](http://www.dd-wrt.com/phpBB2/viewtopic.php?t=143775), and flash it with Telnet, so that it doesn't get inadvertently bricked upon pressing the reset button!
   * If your router gets bricked, you will need [a JTAG tool to fix it.](http://www.tiaowiki.com/w/Debrick_Routers_Using_JTAG_Cable)
 3. After the Mini version of DD-WRT has been installed, you can install the full featured version, VINT-Mega.
 
