@@ -12,6 +12,7 @@
 * [[EBook Readers]] - A good eInk screen remains the best way to read literature comfortably.
 * [[Game Consoles]] - Homebrew development scenes have made it possible to unlock the full power of your game console's computer chip.
 * [[Graphing Calculators]] - This is the last vestige of the age of 80's Home Computers; where programs were simple and graphics were minimal.
+* [[Routers]] - Amazingly, your ordinary router probably runs Linux on it's little embedded CPU. Install custom firmware such as Tomato, DD-WRT, or OpenWRT to increase it's abilities.
 
 ### Android
 
