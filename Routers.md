@@ -8,7 +8,7 @@ DD-WRT and OpenWRT are based on source code from this very router.
 
 ### WRT54GS v1.1
 
-> **Note:** You may need to [apply a CFE.bin patch](http://www.dd-wrt.com/phpBB2/viewtopic.php?p=230155#230155), or else the router will brick upon hard reset (and a hard reset is necessary!). See [this thread](http://www.dd-wrt.com/phpBB2/viewtopic.php?t=45024) for more info.
+> **Note:** You may need to [apply a CFE.bin patch](http://www.dd-wrt.com/phpBB2/viewtopic.php?p=230155#230155), or else the router will brick upon hard reset. See [this thread](http://www.dd-wrt.com/phpBB2/viewtopic.php?t=45024) for more info.
 
 1. First, update your router to the latest Linksys firmware, [v4.71.4](http://db.tt/r70dlc9D) .
 2. Next, [follow this wiki guide](http://www.dd-wrt.com/wiki/index.php/Linksys_WRT54GS_v1.1) to install the Mini version of DD-WRT. Whatever the guide says; DO NOT PRESS THE RESET BUTTON.
