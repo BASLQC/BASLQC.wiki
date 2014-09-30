@@ -14,7 +14,7 @@ DD-WRT and OpenWRT are based on source code from this very router.
 2. Next, [follow this wiki guide](http://www.dd-wrt.com/wiki/index.php/Linksys_WRT54GS_v1.1) to install the Mini version of DD-WRT. Whatever the guide says; DO NOT PRESS THE RESET BUTTON.
 3. After installing the Mini version, you will need to use a hex editor to [patch the router firmware,](http://www.dd-wrt.com/phpBB2/viewtopic.php?t=143775), so that it doesn't get inadvertently bricked upon pressing the reset button!
   * If your router gets bricked, you will need [a JTAG tool to fix it.](http://www.tiaowiki.com/w/Debrick_Routers_Using_JTAG_Cable)
-3. After the Mini version of DD-WRT has been installed and patched, you can install the full featured version, VINT-Mega.
+3. After the Mini version of DD-WRT has been installed and patched, you can install the full featured version, `dd-wrt.v24-14853_NEWD_big.bin` .
 
 ## ASUS RT-N66U
 
