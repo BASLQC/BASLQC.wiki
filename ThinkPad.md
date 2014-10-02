@@ -2,7 +2,7 @@
 
 ### Ultralight Laptops
 
-These top-of-the-line, 13-14 inch laptops are designed to weigh only 3-3.5 pounds, but retain the full featureset that the ThinkPad is famous for.
+These top-of-the-line laptops are designed to weigh only 3-3.5 pounds, but retain the full featureset that the ThinkPad is famous for. They all come by default with 13-14 inch high resolution screens (1440x900 or 1600x900)
 
 * X240/T440s
 * X1/X1 Carbon
