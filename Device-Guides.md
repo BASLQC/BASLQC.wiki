@@ -45,6 +45,10 @@ Motorola Mobility is an old company that manages to create fleeting best sellers
 * [[Verizon Galaxy S3|SCH-I535]] (Verizon Galaxy S3) -
 * [[Galaxy 5|i5500]] - Made before the Galaxy S, started with Eclair.
 
+### Sony
+
+* [[Sony Xperia Z2]]
+
 ### Other
 
 * [[Amazon Kindle Fire]] (KF) - **Status:** Under Construction
