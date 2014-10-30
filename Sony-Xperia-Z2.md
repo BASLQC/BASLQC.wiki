@@ -1,0 +1,7 @@
+### Rooting
+
+[Follow this guide to root.](http://www.xperiablog.net/2014/06/15/root-your-xperia-z2-with-locked-bootloader-guide/) You need a Windows computer with ADB set up to run the batch script; though if you have a Batch to Bash script converter, it should work with Linux/Mac Bash (which has ADB installed) as well.
+
+After rebooting, make sure to enter into the SuperSU app to update the `su` binary. Use the **Normal** method.
+
+You might also want use the [SDFix](https://play.google.com/store/apps/details?id=nextapp.sdfix), which allows apps to access the SDCard freely (disabled in 4.4). 
