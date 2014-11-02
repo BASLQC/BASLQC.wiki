@@ -8,6 +8,10 @@ It has these benefits over an X230:
 * **A SATA Drive bay**, where you can insert a second hard drive. Great for RAID setups.
 * **Modern and visually striking HP Industrial Design.** Whatever you might say about HP Laptops, they make same beautiful laptops.
 
-Unfortunately, there's no IPS LCD option, but the current TN screen is not bad. Also it is very heavy for an ultraportable, due to it's metal chassis.
+It has these cons:
+
+* There's no IPS LCD option, (but the current TN screen is not bad.)
+* It is very heavy for an ultraportable, due to it's metal chassis.
+* There's no middle trackpoint button. What gives?
 
 [Techinferno Forums - Nando's Review of three business ultraportables](http://forum.techinferno.com/what-notebook-best-fits-my-needs/2580-12-5-ultraportable-lenovo-x230-dell-e6230-hp-2570p.html#post34610)
