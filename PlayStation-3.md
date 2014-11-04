@@ -82,7 +82,7 @@ An alternative method is to store your games on an external hard drive. MultiMAN
 
 ## PS2 Games
 
-Some PS3 Systems are able t o
+You can play PS2 Games on the PS3, with some restrictions.
 
 ### Fat PS3 Systems with Emotion Engine
 
