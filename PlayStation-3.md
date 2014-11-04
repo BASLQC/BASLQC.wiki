@@ -1,14 +1,27 @@
-[A great source to reference](http://www.psdevwiki.com/ps3/Main_Page)
+The PlayStation 3 held one of the most impressive and notorious homebrew development scenes around, filled with illustrious names like Geohot, who smashed through the PS3's encryption algorithm to bring back Linux and homebrew apps.
+
+There are many things you can do with a modded PS3:
+
+* **Save and play game backups** - Your Blu-rays are starting to go bad, and 1TB 2.5" hard drives are just $60, so why not back up your entire library to your hard drive?
+  * **Play PS2 Game Backups** - On certain PS3 systems with the Emotion Engine, you can back up your good ol' PS2 games and play them yet again.
+* **Emulators** - Using Retroarch, you can emulate every single game console under the 
+* **PowerPC Linux** - The PS3 is able to run Linux, though the official capability was removed by Sony (but restored by modders). While the PS3 isn't as impressive as it used to be, once, it's Cell PowerPC processor were used to create supercomputer clusters for the US Air Force.
+
+[A great source to reference](http://www.psdevwiki.com/ps3/Main_Page). We should contribute to the [Homebrew Enabling guide](http://www.psdevwiki.com/ps3/Enabling_Homebrew), though it's more of a "Getting Started with PS3 Homebrew" guide.
 
 ## Downgrade to 3.55 OFW
 
-The first step to jailbreak the PS3 is to somehow return it to 3.55 OFW, the last PS3 firmware version which can be used with firmware (don't worry, custom firmware will still give you all the features of 4.60). This is not an easy task, so you have several options:
+The first step to jailbreak the PS3 is to somehow return it to 3.55 OFW, the last PS3 firmware version which can be used with homebrew (don't worry, custom firmware will still give you all the features of 4.60). This is not an easy task, so you have several options:
 
 1. **Buy a used 3.55OFW or Custom Firmware PS3 from eBay.** These cost around $150-200. If you're totally new to the PS3, this is what we recommend.
-2. If you have a hackable PS3, you can use a hardware flasher to downgrade to 3.55 OFW. Downside is that this requires soldering.
+2. If you have a hackable PS3, you can use a hardware flasher to downgrade to 3.55 OFW. It's very cheap to do, the only downside is that this requires soldering.
 3. If you happen to have an unhackable Super Slim (4K) or Slim PS3, you can still use a Cobra Optical Drive Emulator (ODE), though it doesn't support 4.65 OFW. You just unscrew the Blu-ray drive, and pop the Cobra ODE in, no soldering required. Costs about $80 though.
 
 ## Install Custom Firmware
+
+After you've downgraded to 3.55 OFW, you're probably going to want the features of 4.60 OFW back.
+
+Not to worry, though. Modders have developed Custom Firmware (CFW) which provides all the features of the latest OFW, and even adds some extra abilities; but still runs homebrew.
 
 ## Install Homebrew Packages
 
