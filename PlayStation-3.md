@@ -14,8 +14,9 @@ There are many things you can do with a modded PS3:
 The first step to jailbreak the PS3 is to somehow return it to 3.55 OFW, the last PS3 firmware version which can be used with homebrew (don't worry, custom firmware will still give you all the features of 4.60). This is not an easy task, so you have several options:
 
 1. **Buy a used 3.55OFW or Custom Firmware PS3 from eBay.** These cost around $150-200. If you're totally new to the PS3, this is what we recommend.
-2. If you have a hackable PS3, you can use a hardware flasher to downgrade to 3.55 OFW. It's very cheap to do, the only downside is that this requires soldering.
-3. If you happen to have an unhackable Super Slim (4K) or Slim PS3, you can still use a Cobra Optical Drive Emulator (ODE), though it doesn't support 4.65 OFW. You just unscrew the Blu-ray drive, and pop the Cobra ODE in, no soldering required. Costs about $80 though.
+2. If you have a hackable PS3, you **can use a hardware flasher** to downgrade to 3.55 OFW. It's very cheap to do, the only downside is that this requires soldering.
+  * [E3 Flasher](http://www.e3-tech.net/e3%20flasher.html)
+3. If you happen to have an unhackable Super Slim (4K) or Slim PS3, you can still use a Cobra Optical Drive Emulator (ODE). You just unscrew the Blu-ray drive, and pop the Cobra ODE in, no soldering required. Costs about $80 though.
 
 ## Install Custom Firmware
 
