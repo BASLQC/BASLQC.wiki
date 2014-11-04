@@ -24,6 +24,28 @@ After you've downgraded to 3.55 OFW, you're probably going to want the features 
 
 Not to worry, though. Modders have developed Custom Firmware (CFW) which provides all the features of the latest OFW, and even adds some extra abilities; but still runs homebrew.
 
+## Avoid PSN Bans
+
+After you've installed custom firmware, DO NOT CONNECT TO PSN. Your console will get permanently banned. Do not even connect to the internet (until you install protection).
+
+There is an easy way around this (so you can still access PSN in the future). Use [PSNinja](http://consolecrunch.com/threads/psninja-v4-0-download.5155/) to keep your PS3 under the radar from PSN checks. 
+
+Also, PSN cannot tell the difference between a game backup and a real PSN downloaded game, so if you take precautions, you should still be able to play multiplayer.
+
+[Source: Se7ensins - How to unban/prevent banning on PSN](http://www.se7ensins.com/forums/threads/how-to-unban-prevent-banning-on-psn.1118179/)
+
+### Avoid PSN Bans while Playing Games
+
+(multiplayer should work, somehow need to figure out guides)
+
+### Install new PSN ID
+
+> **Warning:** If you are a cheater, please don't bother getting a new ID, you'll just get banned again and reduce these supply of these precious numbers.
+
+If you inadvertently got banned, you can install a pristine PSN ID from another PS3. 
+
+Extract it from a broken motherboard, or buy one from these [These guys](http://ps3-console-id.enjin.com/), who sell PSN IDs for around $30-35. 
+
 ## Install Homebrew Packages
 
 PS3 Custom Firmwares have a convenient Homebrew package manager, using the `.PKG` format.
