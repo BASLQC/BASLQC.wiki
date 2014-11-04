@@ -36,7 +36,7 @@ Also, PSN cannot tell the difference between a game backup and a real PSN downlo
 
 ### Avoid PSN Bans while Playing Games
 
-(multiplayer should work, somehow need to figure out guides)
+[GBATemp - Safely Access PSN on the PS3, and change CID](https://gbatemp.net/threads/tutorial-for-safely-psn-access-on-ps3-cfw-unban.350243/)
 
 ### Install new PSN ID
 
