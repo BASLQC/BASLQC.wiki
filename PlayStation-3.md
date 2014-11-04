@@ -79,3 +79,17 @@ When you start
 > **Note:** I didn't manage to get NTFS formatted drives working, and FAT32 sucks. 
 
 An alternative method is to store your games on an external hard drive. MultiMAN is capable of opening NTFS formatted drives, with the games stored under the `GAMES` or `GAMEZ` folder on the root of the drive.
+
+## PS2 Games
+
+Some PS3 Systems are able t o
+
+### Fat PS3 Systems with Emotion Engine
+
+The first few Fat PS3 systems came with the exact same Emotion Engine chip from the PS2, so no emulation is required. Sadly, Sony removed this chip to cut costs early on, so only a few systems are compatible.
+
+### PS2 Classics Emulator
+
+Sony invented a new PS2 Classics Emulator to allow newer PS3s to play PS2 games, without the Emotion Engine. However, emulation has it's issues, and only the most popular PS2 games have full support. Check the list to see if your game is supported.
+
+[Follow this QJ guide](http://www.qj.net/ps3/hacks-and-exploits/qj-how-to-how-to-make-your-own-ps2-classics-on-cfw-ps3.html) to get PS2 games running on your Slim PS3.
