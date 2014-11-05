@@ -9,6 +9,12 @@ There are many things you can do with a modded PS3:
 
 [A great source to reference](http://www.psdevwiki.com/ps3/Main_Page). We should contribute to the [Homebrew Enabling guide](http://www.psdevwiki.com/ps3/Enabling_Homebrew), though it's more of a "Getting Started with PS3 Homebrew" guide.
 
+## Check your PS3 Model Type
+
+The PS3 was released in a bewildering set of differing variants, so make sure you know what you're running.
+
+[PS3 SKU Models](http://www.eurasia.nu/wiki/index.php/PS3_SKU_Models)
+
 ## Downgrade to 3.55 OFW
 
 The first step to jailbreak the PS3 is to somehow return it to 3.55 OFW, the last PS3 firmware version which can be used with homebrew (don't worry, custom firmware will still give you all the features of 4.60). This is not an easy task, so you have several options:
