@@ -82,7 +82,9 @@ An alternative method is to store your games on an external hard drive. MultiMAN
 
 ## PS2 Games
 
-You can play PS2 Games on the PS3, with some restrictions.
+You can play PS2 Games on the PS3, but only the first few PS3s have native support, and the rest have to rely on emulators.
+
+You might as well just buy a PS2 for $20, or use PCSX2 to emulate on your PC.
 
 ### Fat PS3 Systems with Emotion Engine
 
