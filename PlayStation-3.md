@@ -102,4 +102,6 @@ Sony invented a new PS2 Classics Emulator to allow newer PS3s to play PS2 games,
 
 [Follow this QJ guide](http://www.qj.net/ps3/hacks-and-exploits/qj-how-to-how-to-make-your-own-ps2-classics-on-cfw-ps3.html) to get PS2 games running on your Slim PS3.
 
+You need to use [ReactPSN](http://store.brewology.com/ahomebrew.php?brewid=126) to convert your PS2 games to PS2 Classics.
+
 * [Se7enSins Forums - How to play PS2 Games on all PS3 Slim Models](http://www.se7ensins.com/forums/threads/tutorial-how-to-play-ps2-games-on-all-ps3-slim-models.1159103/)
