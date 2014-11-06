@@ -24,6 +24,16 @@ The first step to jailbreak the PS3 is to somehow return it to 3.55 OFW, the las
   * [E3 Flasher](http://www.e3-tech.net/e3%20flasher.html)
 3. If you happen to have an unhackable Super Slim (4K) or Slim PS3, you can still use a Cobra Optical Drive Emulator (ODE). You just unscrew the Blu-ray drive, and pop the Cobra ODE in, no soldering required. Costs about $80 though.
 
+## Upgrade Hard Drive
+
+Before you start experimenting with homebrew, it is strongly recommended that you upgrade the hard drive to a 500GB or 1TB hard drive. These cost just $30-60, and have huge benefits. For an extra performance boost, use a 7500RPM drive.
+
+Make sure that the drive you are going to use has all data backed up. The drive will be reformatted in the process.
+
+* If you are on 3.55 OFW, just swap the drives. u
+* If you are on older custom firmware, downgrade to 3.55 OFW, or upgrade to a newer CFW first.
+* If you are on [ReBug CFW](http://psx-scene.com/forums/f177/tutorial-how-change-your-ps3-hdd-without-losing-any-data-rebug-cfw-108023/), use the Rebug 
+
 ## Install Custom Firmware
 
 After you've downgraded to 3.55 OFW, you're probably going to want the features of 4.60 OFW back.
