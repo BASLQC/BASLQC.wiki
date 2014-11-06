@@ -100,7 +100,8 @@ The first few Fat PS3 systems came with the exact same Emotion Engine chip from 
 
 Sony invented a new PS2 Classics Emulator to allow newer PS3s to play PS2 games, without the Emotion Engine. However, emulation has it's issues, and only the most popular PS2 games have full support. Check the list to see if your game is supported.
 
-[Follow this QJ guide](http://www.qj.net/ps3/hacks-and-exploits/qj-how-to-how-to-make-your-own-ps2-classics-on-cfw-ps3.html) to get PS2 games running on your Slim PS3.
+* If you have PS2 Game discs, [follow this QJ guide](http://www.qj.net/ps3/hacks-and-exploits/qj-how-to-how-to-make-your-own-ps2-classics-on-cfw-ps3.html) to get PS2 games running on your Slim PS3.
+* If you have PS2 Game ISOs, [follow this guide](http://psx-scene.com/forums/content/guide-convert-any-ps2-iso-ps2-classic-captaincps-x-3130/) to convert and digitally sign these PS2 games to run on the PS3.
 
 You need to use [ReactPSN](http://store.brewology.com/ahomebrew.php?brewid=126) to convert your PS2 games to PS2 Classics.
 
