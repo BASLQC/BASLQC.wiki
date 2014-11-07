@@ -116,3 +116,7 @@ Sony invented a new PS2 Classics Emulator to allow newer PS3s to play PS2 games,
 You need to use [ReactPSN](http://store.brewology.com/ahomebrew.php?brewid=126) to convert your PS2 games to PS2 Classics.
 
 * [Se7enSins Forums - How to play PS2 Games on all PS3 Slim Models](http://www.se7ensins.com/forums/threads/tutorial-how-to-play-ps2-games-on-all-ps3-slim-models.1159103/)
+
+## Rip Blu-Ray Movies
+
+Since your PS3 is probably your only Blu-ray player, you might want to copy over the movies to watch on your tablet, computer, or just from your hard drive. [MultiMan can be used to rip and decrypt Blu-ray discs.](http://www.maxconsole.com/maxcon_forums/threads/272649-quot-Special-quot-FRIENDLY-TUTORIAL-Blu-Ray-Movie-Backup-Playback-on-a-CFW-PS3-via-multiMAN)
