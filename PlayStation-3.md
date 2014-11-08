@@ -37,7 +37,7 @@ There are two major custom firmware variants: Rebug, and Rogero. Choose the one 
 
 ## Upgrade Hard Drive
 
-Before you start experimenting with homebrew, it is strongly recommended that you upgrade the hard drive to a 500GB or 1TB hard drive. These cost just $30-60, and have huge benefits. For an extra performance boost, use a 7500RPM drive.
+It is strongly recommended that you upgrade the hard drive to a 500GB or 1TB hard drive early on. These cost just $30-60, and have huge benefits. For an extra performance boost, use a 7500RPM drive.
 
 > **Warning:** Make sure to back up all data on both drives. The new drive will be reformatted in the process.
 
