@@ -45,7 +45,7 @@ It is strongly recommended that you upgrade the hard drive to a 500GB or 1TB har
   * If you have a **NAND PS3**, the PS3 will format the drive and work immediately.
   * If you have a **NOR PS3**, you will be prompted to insert a USB drive with the 3.55 OFW `PSUPDATE.PUP` file on it.
   * This method does not preserve the data on the old drive, which is hard to extract data from, so make sure to use MultiMan FTP to pull your files.
-* If you are on ReBug CFW, [use the Rebug "HDD Change Utility"](http://psx-scene.com/forums/f177/tutorial-how-change-your-ps3-hdd-without-losing-any-data-rebug-cfw-108023/) and [a USB 2.0 SATA Enclosure](amazon.com/dp/B00E362W9O/) to copy data to the drive. Then swap drives and the PS3 should work normally, with all your files copied.
+* If you are on ReBug CFW, [use the Rebug "HDD Exchange Utility"](http://psx-scene.com/forums/f177/tutorial-how-change-your-ps3-hdd-without-losing-any-data-rebug-cfw-108023/) and [a USB 2.0 SATA Enclosure](amazon.com/dp/B00E362W9O/) to copy data to the drive. Then swap drives and the PS3 should work normally, with all your files copied.
 
 ## Avoid PSN Bans
 
