@@ -24,16 +24,6 @@ The first step to jailbreak the PS3 is to somehow return it to 3.55 OFW, the las
   * [E3 Flasher](http://www.e3-tech.net/e3%20flasher.html)
 3. If you happen to have an unhackable Super Slim (4K) or Slim PS3, you can still use a Cobra Optical Drive Emulator (ODE). You just unscrew the Blu-ray drive, and pop the Cobra ODE in, no soldering required. Costs about $80 though.
 
-## Upgrade Hard Drive
-
-Before you start experimenting with homebrew, it is strongly recommended that you upgrade the hard drive to a 500GB or 1TB hard drive. These cost just $30-60, and have huge benefits. For an extra performance boost, use a 7500RPM drive.
-
-Make sure that the drive you are going to use has all data backed up. The drive will be reformatted in the process.
-
-* If you are on 3.55 OFW, just swap the drives. u
-* If you are on older custom firmware, downgrade to 3.55 OFW, or upgrade to a newer CFW first.
-* If you are on [ReBug CFW](http://psx-scene.com/forums/f177/tutorial-how-change-your-ps3-hdd-without-losing-any-data-rebug-cfw-108023/), use the Rebug 
-
 ## Install Custom Firmware
 
 After you've downgraded to 3.55 OFW, you're probably going to want the features of 4.65 OFW back.
@@ -43,7 +33,19 @@ Not to worry, though. Modders have developed Custom Firmware (CFW) which provide
 There are two major custom firmware variants: Rebug, and Rogero. Choose the one you prefer.
 
 * [Rebug](https://gbatemp.net/threads/how-to-install-the-latest-rebug-cfw.347855/) - A solid firmware supported by Cobra. Rebug 4.46 is recommended, though Rebug 4.65 is still under development.
-* [Rogero](http://www.tortuga-cove.com/forums/viewtopic.php?f=127&t=6053) *(discontinued)* - A custom firmware with loads of handy bundled features. Unfortunately, Rogero has retired from the PS3 scene, and Rogero 4.55 is his last release. 
+* [Rogero](http://www.tortuga-cove.com/forums/viewtopic.php?f=127&t=6053) *(discontinued)* - A custom firmware with loads of handy bundled features. Unfortunately, Rogero has retired from the PS3 scene, and Rogero 4.55 is his last release, so you might want to consider switching to Rebug.
+
+## Upgrade Hard Drive
+
+Before you start experimenting with homebrew, it is strongly recommended that you upgrade the hard drive to a 500GB or 1TB hard drive. These cost just $30-60, and have huge benefits. For an extra performance boost, use a 7500RPM drive.
+
+> **Warning:** Make sure to back up all data on both drives. The new drive will be reformatted in the process.
+
+* If you are on 3.55 OFW, you can just swap the drives.
+  * If you have a **NAND PS3**, the PS3 will format the drive and work immediately.
+  * If you have a **NOR PS3**, you will be prompted to insert a USB drive with the 3.55 OFW `PSUPDATE.PUP` file on it.
+  * This method does not preserve the data on the old drive, which is hard to extract data from, so make sure to use MultiMan FTP to pull your files.
+* If you are on [ReBug CFW](http://psx-scene.com/forums/f177/tutorial-how-change-your-ps3-hdd-without-losing-any-data-rebug-cfw-108023/), use the Rebug "HDD Change Utility" and a USB 2.0 SATA Enclosure to copy data to the drive. Then swap drives and the PS3 should work normally, with all your files copied.
 
 ## Avoid PSN Bans
 
