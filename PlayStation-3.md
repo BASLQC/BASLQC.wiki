@@ -52,7 +52,8 @@ It is strongly recommended that you upgrade the hard drive to a 500GB or 1TB har
 
 After you've installed custom firmware, DO NOT CONNECT TO PSN. Your console will get permanently banned. Do not even connect to the internet (until you install protection).
 
-There is an easy way around this (so you can still access PSN in the future). Use [PSNinja](http://consolecrunch.com/threads/psninja-v4-0-download.5155/) to keep your PS3 under the radar from PSN checks. 
+> **Note:** There is no guaranteed method of avoiding bans with custom firmware. On the other hand, $80 [Optical Drive Emulators](http://www.ps3hax.net/2014/02/editorial-banned-ps3-users-most-common-questions-answered/) are the end all and be all for PS3 haxx, since it is indistinguishable from a normal Blu-ray drive.
+There are ways to lay low (so you can still access PSN in the future). Use [PSNinja](http://consolecrunch.com/threads/psninja-v4-0-download.5155/) to keep your PS3 under the radar from PSN checks. 
 
 Also, PSN cannot tell the difference between a game backup and a real PSN downloaded game, so if you take precautions, you should still be able to play multiplayer.
 
