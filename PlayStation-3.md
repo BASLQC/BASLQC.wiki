@@ -36,9 +36,14 @@ Make sure that the drive you are going to use has all data backed up. The drive 
 
 ## Install Custom Firmware
 
-After you've downgraded to 3.55 OFW, you're probably going to want the features of 4.60 OFW back.
+After you've downgraded to 3.55 OFW, you're probably going to want the features of 4.65 OFW back.
 
 Not to worry, though. Modders have developed Custom Firmware (CFW) which provides all the features of the latest OFW, and even adds some extra abilities; but still runs homebrew.
+
+There are two major custom firmware variants: Rebug, and Rogero. Choose the one you prefer.
+
+* [Rebug](https://gbatemp.net/threads/how-to-install-the-latest-rebug-cfw.347855/) - A solid firmware supported by Cobra. Rebug 4.46 is recommended, though Rebug 4.65 is still under development.
+* [Rogero](http://www.tortuga-cove.com/forums/viewtopic.php?f=127&t=6053) *(discontinued)* - A custom firmware with loads of handy bundled features. Unfortunately, Rogero has retired from the PS3 scene, and Rogero 4.55 is his last release. 
 
 ## Avoid PSN Bans
 
