@@ -41,6 +41,7 @@ They are basically the modern equivalent of floppy disks.
 ### Virtualbox
 
 * [VirtualBox - Win95/98](https://forums.virtualbox.org/viewtopic.php?t=9918)
+  * [Third-party USB support Drivers](http://www.technical-assistance.co.uk/kb/usbmsd98.php)
 
 ### List
 
