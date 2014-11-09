@@ -19,7 +19,11 @@ These laptops are built for Serious Business. They're the ThinkPad, the HP Elite
 * [[Fujitsu Lifebook]]
 * [[Panasonic Toughbook]]
 
-## PC Eras
+## Vintage PC
+
+### PCMCIA Boot
+
+http://www.thinkwiki.org/wiki/CompactFlash_boot_drive
 
 ### LiveUSB Windows
 
