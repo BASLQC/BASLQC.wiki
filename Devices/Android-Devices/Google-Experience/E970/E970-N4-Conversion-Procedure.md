@@ -1,3 +1,5 @@
+> **Warning:** This method is no longer necessary, since Nexus 4 ROMs can easily be converted into LGOG ROMs. LGNPST is an extremely dangerous, low-level tool, and the only solution is JTAG if you brick your phone. It is kept for historical purposes.
+
 ## What to Find
 
 This method needs a ton of rewriting, clarification, and documentation, especially with dead links galore.
@@ -47,6 +49,7 @@ This method needs a ton of rewriting, clarification, and documentation, especial
 
 #### Sources
 
+* [XDA-Developers - E970 Nexus 4 Conversion Procedure](http://forum.xda-developers.com/showthread.php?t=2099784)
 * [XDA-Developers - LGNPST Nexus 4 Conversion (.tot file)](http://www.androidfilehost.com/?fid=9390248398092765463)
 
 ### Install External SDCard Support
