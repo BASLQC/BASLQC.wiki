@@ -1,7 +1,8 @@
-> **Warning:** This method is no longer necessary, since Nexus 4 ROMs can easily be converted into LGOG ROMs. LGNPST is an extremely dangerous, low-level tool, and the only solution is JTAG if you brick your phone.  
-> It is preserved for informational purposes only.
+> **Warning:** _This method is no longer necessary, since Nexus 4 ROMs can easily be converted into LGOG ROMs. LGNPST is an extremely dangerous, low-level tool, and the only solution is JTAG if you brick your phone._  
 
 This amazing method converts the AT&T E970 LG Optimus G's partition table into a Nexus 4 partition table. All Nexus 4 ROMs and updates work out of the box.
+
+Notice that it is easier to convert Nexus 4 ROMs, so this method is totally obsolete.
 
 > **Warning:** This mod is NOT compatible with Sprint, or international LGOG models. Those have little to no relation to the Nexus 4, and that phone will be bricked if you use it with this partition table.
 
