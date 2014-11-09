@@ -35,7 +35,8 @@ They are basically the modern equivalent of floppy disks.
   * [TuxTweaks - Create a bootable FreeDOS USB Drive with UNetBootin](http://tuxtweaks.com/2009/09/create-a-bootable-freedos-usb-drive-on-linux-with-unetbootin/)
 * **Windows 98SE**
   * [YouTube - Install Windows 98 SE on USB](https://www.youtube.com/watch?v=5Qd7cDbtwj4)
-  * [win98boot.zip](https://code.google.com/p/fleetcommand/downloads/detail?name=win98boot.zip&can=2&q=)
+  * Use the HP Disk Format Utility to create a DOS boot disk with these files: [win98boot.zip](https://code.google.com/p/fleetcommand/downloads/detail?name=win98boot.zip&can=2&q=)
+  * Alternatively, you can use UNetBootin with FreeDOS, it works basically the same way.
 
 ### List
 
