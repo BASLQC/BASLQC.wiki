@@ -25,6 +25,8 @@ These laptops are built for Serious Business. They're the ThinkPad, the HP Elite
 
 http://www.thinkwiki.org/wiki/CompactFlash_boot_drive
 
+http://www.thinkwiki.org/wiki/Installation_on_ThinkPads_without_CD-ROM_drive#Booting_from_a_PCMCIA_device
+
 ### LiveUSB Windows
 
 > **Note:** Only computers made after the 2000s can boot from USB, so this is only useful for Core Duo 32-bit systems. Also, most modern 64-bit systems won't boot it.
