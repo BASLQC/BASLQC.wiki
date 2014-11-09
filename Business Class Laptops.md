@@ -38,6 +38,10 @@ They are basically the modern equivalent of floppy disks.
   * Use the HP Disk Format Utility to create a DOS boot disk with these files: [win98boot.zip](https://code.google.com/p/fleetcommand/downloads/detail?name=win98boot.zip&can=2&q=)
   * Alternatively, you can use UNetBootin with FreeDOS, it works basically the same way. Note that USB Drive files will show up under the `A:` drive.
 
+### Virtualbox
+
+* [VirtualBox - Win95/98](https://forums.virtualbox.org/viewtopic.php?t=9918)
+
 ### List
 
 * **286** - Used in the first IBM PC computers, and their clones.
