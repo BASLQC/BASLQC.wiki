@@ -18,3 +18,42 @@ These laptops are built for Serious Business. They're the ThinkPad, the HP Elite
   * [[Dell Latitude]] - A mid range series of laptops that are far lighter than the Precision, and comparable to the ThinkPad.
 * [[Fujitsu Lifebook]]
 * [[Panasonic Toughbook]]
+
+## PC Eras
+
+### LiveUSB Windows
+
+> **Note:** Only computers made after the 2000s can boot from USB, so this is only useful for Core Duo 32-bit systems. Also, most modern 64-bit systems won't boot it.
+
+Here are some LiveUSB Windows OS systems. These systems aren't just installers: they are full operating systems that boot right off of USB Drives. 
+
+They are basically the modern equivalent of floppy disks.
+
+* **MS-DOS**
+  * [Logic Supply - Booting DOS from a USB drive](http://www.logicsupply.com/blog/2008/11/03/booting-dos-from-a-usb-drive/)
+* **FreeDOS** - A free, mostly compatible alternative to MS-DOS. Should work fine for most DOS apps.
+  * [TuxTweaks - Create a bootable FreeDOS USB Drive with UNetBootin](http://tuxtweaks.com/2009/09/create-a-bootable-freedos-usb-drive-on-linux-with-unetbootin/)
+* **Windows 98SE**
+  * [YouTube - Install Windows 98 SE on USB](https://www.youtube.com/watch?v=5Qd7cDbtwj4)
+  * [win98boot.zip](https://code.google.com/p/fleetcommand/downloads/detail?name=win98boot.zip&can=2&q=)
+
+### List
+
+* **286** - Used in the first IBM PC computers, and their clones.
+  * MS-DOS
+* **386** - Use
+  * MS-DOS 6.1
+  * Windows 3.1
+  * IBM OS/2 Warp
+* 486/Pentium
+* Pentium II
+* Pentium III
+  * Windows 2000
+  * Windows ME
+* Pentium 4 / Core Duo
+  * Windows XP
+* Core 2 Duo
+  * Windows XP
+  * Windows Vista
+  * Windows 7 - Has great compatibility.
+* 
