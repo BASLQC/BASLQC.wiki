@@ -36,7 +36,7 @@ They are basically the modern equivalent of floppy disks.
 * **Windows 98SE**
   * [YouTube - Install Windows 98 SE on USB](https://www.youtube.com/watch?v=5Qd7cDbtwj4)
   * Use the HP Disk Format Utility to create a DOS boot disk with these files: [win98boot.zip](https://code.google.com/p/fleetcommand/downloads/detail?name=win98boot.zip&can=2&q=)
-  * Alternatively, you can use UNetBootin with FreeDOS, it works basically the same way.
+  * Alternatively, you can use UNetBootin with FreeDOS, it works basically the same way. Note that USB Drive files will show up under the `A:` drive.
 
 ### List
 
