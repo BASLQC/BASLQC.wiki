@@ -129,3 +129,7 @@ You need to use [ReactPSN](http://store.brewology.com/ahomebrew.php?brewid=126) 
 ## Rip Blu-Ray Movies
 
 Since your PS3 is probably your only Blu-ray player, you might want to copy over the movies to watch on your tablet, computer, or just from your hard drive. [MultiMan can be used to rip and decrypt Blu-ray discs.](http://www.maxconsole.com/maxcon_forums/threads/272649-quot-Special-quot-FRIENDLY-TUTORIAL-Blu-Ray-Movie-Backup-Playback-on-a-CFW-PS3-via-multiMAN)
+
+## Sources
+
+* [PSDevWiki - Playstation 3](http://www.psdevwiki.com/ps3/Main_Page)
