@@ -4,7 +4,7 @@
 
 ## BASLQC Wiki
 
-* [[Introduction]] - A quick intro to the rationale and ideals of this guide, and smartphone modding in general.
+* [[Introduction]] - A quick intro to the rationale and ideals of this guide, and modding in general.
 
 ### General Guides
 
