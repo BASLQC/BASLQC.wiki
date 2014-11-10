@@ -5,6 +5,7 @@
 ## BASLQC Wiki
 
 * [[Introduction]] - A quick intro to the rationale and ideals of this guide, and modding in general.
+* [[Essential Maker Skills]] - Essential Skills that every maker should have.
 
 ### General Guides
 
