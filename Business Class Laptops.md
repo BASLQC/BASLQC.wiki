@@ -21,6 +21,14 @@ These laptops are built for Serious Business. They're the ThinkPad, the HP Elite
 
 ## Vintage PC
 
+### IDE to Compact flash
+
+By far the easiest and most effective way of replacing and speeding up the hard drive is a CF to IDE adapter. These cost just $5 on eBay.
+
+In fact, you can do some further future proofing by using a CF to SDCard adapter. Just buy one from here (the iPod ones are set up for full IDE compatibility, unlike most crappy adapters).
+
+http://www.tarkan.info/store
+
 ### PCMCIA Boot
 
 http://www.thinkwiki.org/wiki/CompactFlash_boot_drive
