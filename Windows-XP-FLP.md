@@ -1,16 +1,21 @@
 [quick list of features](http://www-pc.uni-regensburg.de/systemsw/info/SAB_WindowsFundamentals_for_Legacy_PCs.pdf)
 
-A leaner, significantly improved version of Windows XP designed to run on computers made for Win 95/98. It is fully compatible with all Windows XP applications, giving your old PCs new life.
+A leaner, significantly improved version of Windows XP designed to run on computers made for Win 95/98. It only requires 700MB of storage for the system, and at least 64MB of RAM.
 
-It even works with 16-bit applications from Windows 3.11.
+Unlike other hacked lightweight version of Windows, WinFLP is fully compatible with all Windows XP applications, giving your old PCs new life. It even works with 16-bit applications from Windows 3.11.
 
-##
+## Installation
 
+* [Zeblog.co - Choosing the right Virtual OS: Windows XP vs. Windows FLP](http://zeblog.co/?p=258)
+* [MicroPCTalk - Set up Sony VGN-UX with WinFLP SP3](http://micropctalk.com/forums/showthread.php?p=61667)
 
-## Additional Extensions
+### Service Pack 3
+
+[Service Pack 3 for WinFLP](http://support.microsoft.com/kb/958255)
 
 ## Multilingual User Interface
 
+Needed for CJK and German UI.
 
 ## Sources
 
