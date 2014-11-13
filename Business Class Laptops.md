@@ -19,6 +19,14 @@ These laptops are built for Serious Business. They're the ThinkPad, the HP Elite
 * [[Fujitsu Lifebook]]
 * [[Panasonic Toughbook]]
 
+## PC Operating System Refurbishment
+
+Here are three operating systems that are designed to run on older machines.
+
+* Windows 7 - Make sure you have at minimum 1GB of RAM.
+* [[Linux with LXDE]] - LXDE is the lightest traditional desktop UI, great for old computers.
+* [[Windows XP FLP]] - A secret version of Windows XP that is fully compatible, significantly improved, and designed to run on Windows 95/98/2000 computers.
+
 ## Vintage PC
 
 ### IDE to Compact flash
