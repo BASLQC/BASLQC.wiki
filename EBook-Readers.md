@@ -10,15 +10,15 @@ The perfect size for good ol' novels. A larger screen would be better for comics
 * Amazon Kindle
   * [[Kindle 3]] - The last Kindle to come with free international 3G internet browsing.
 * Sony Reader
-  * [[Sony Reader PRS-T3]] - Runs Android 2.3, making it the only Gingerbread eReader around. It would have supported a huge amount of apps, but unfortunately, Sony decided to lock it down. The only way to get custom firmware on this thing is to reprogram the flashchip by soldering JTAG headers to the motherboard.
-  * [[Sony Reader PRS-T2]] - Would be the best Android 2.2 eReader, but on later firmware versions, Sony has removed the ability to run custom firmware.
-  * [[Sony Reader PRS-T1]] - The best Android 2.2 eReader.
+  * [[Sony Reader PRS-T3]] (eBay: $80-120) - Runs Android 2.3, making it the only Gingerbread eReader around. It would have supported a huge amount of apps, but unfortunately, Sony decided to lock it down. The only way to get custom firmware on this thing is to reprogram the flashchip by soldering JTAG headers to the motherboard.
+  * [[Sony Reader PRS-T2]] (eBay: $50-80) - Would be the best Android 2.2 eReader, but on later firmware versions, Sony has removed the ability to run custom firmware.
+  * [[Sony Reader PRS-T1]] (eBay: $25-40) - The best Android 2.2 eReader.
 
 ## 10-inch Size
 
 The absolute best way to read textbooks, full-page PDFs, and comics/manga.
 
-* [[Kindle DX]] - Comes with Free 3G internet browsing, worldwide. Unfortunately, it uses the older Kindle 2 hardware instead of the improved Kindle 3 hardware, and Amazon no longer makes new Kindle DX systems. There are ways to get the [Kindle 3 browser](http://www.mobileread.com/forums/showthread.php?t=127969) on it, though.
+* [[Kindle DX]] (ebay: $175) - Comes with Free 3G internet browsing, worldwide. Unfortunately, it uses the older Kindle 2 hardware instead of the improved Kindle 3 hardware, and Amazon no longer makes new Kindle DX systems. There are ways to get the [Kindle 3 browser](http://www.mobileread.com/forums/showthread.php?t=127969) on it, though.
 
 ## 13-inch Size
 
