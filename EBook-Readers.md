@@ -18,7 +18,7 @@ The perfect size for good ol' novels. A larger screen would be better for comics
 
 The absolute best way to read textbooks, full-page PDFs, and comics/manga.
 
-* [[Kindle DX]] - Comes with Free 3G internet browsing, worldwide. Unfortunately, it uses the older Kindle 2 hardware instead of the improved Kindle 3 hardware. There are ways to get the [Kindle 3 browser](http://www.mobileread.com/forums/showthread.php?t=127969) on it, though.
+* [[Kindle DX]] - Comes with Free 3G internet browsing, worldwide. Unfortunately, it uses the older Kindle 2 hardware instead of the improved Kindle 3 hardware, and Amazon no longer makes new Kindle DX systems. There are ways to get the [Kindle 3 browser](http://www.mobileread.com/forums/showthread.php?t=127969) on it, though.
 
 ## 13-inch Size
 
