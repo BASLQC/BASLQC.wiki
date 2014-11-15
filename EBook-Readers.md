@@ -4,7 +4,7 @@ Unfortunately, the month-long battery life of most eReaders is a double-edged sw
 
 ## 6-inch Size
 
-The perfect size for good ol' books.
+The perfect size for good ol' books. Not so great for comics/manga.
 
 * [[Nook Simple Touch Glowlight]] - The best Android 2.1 eReader. Unfortunately, Android 2.1 has very little app support, so look at the PRS-T1 or T2 series.
 * Amazon Kindle
