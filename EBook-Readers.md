@@ -34,7 +34,7 @@ Unfortunately, these are usually only marketed to law firms and large corporatio
 
 If you just want an eInk screen for a project or advanced reading, and want to control it from a Raspberry Pi, Arduino, or even your Smartphone: these bare eInk screens are for you.
 
-* [Visionect](http://www.visionect.com/technology/) - Sells complete eInk screens with built-in driving board (which is the major bottleneck for using the general public using eInk screens). Comes in sizes anywhere from 6" to 13". You can use these as a WiFi picture frame, an alternate computer text display for easier reading, a or even a eReader solution tethered to a smartphone (since your phone is so powerful, why bother putting a computer in the ePaper display?).
+* [Visionect](http://www.visionect.com/technology/) - Sells complete eInk screens with built-in driving board (which is the major bottleneck for using the general public using eInk screens). Comes in sizes anywhere from 6" to 13". You can use these as a WiFi picture frame, an outdoor sign (it's [weatherproof](http://techcrunch.com/2014/02/21/visionect-is-a-low-cost-platform-for-building-e-paper-applications/)) an alternate computer text display for easier reading, a or even a eReader solution tethered to a smartphone (since your phone is so powerful, why bother putting a computer in the ePaper display?).
 * [2.7 inch eInk Display for Raspberry Pi](http://www.embeddedartists.com/products/displays/lcd_27_epaper.php) - Connects to the GPIO port on the Raspberry Pi. Great for little projects.
 
 ## Useful Mods
