@@ -22,6 +22,8 @@ The absolute best way to read textbooks, full-page PDFs, and comics/manga.
 
 ## 13-inch Size
 
-A total paper replacement, with a massive e-Ink touchscreen that outshines any other. Unfortunately, these are usually only marketed to large corporations (through the "paperless office" buzzword), so expect to pay $1,000 for this luxury.
+A total paper replacement, with a massive e-Ink screen that outshines any other. It even functions as an eInk drawing tablet with pressure sensitivity, so it's great for chronic scribblers or artists.
+
+Unfortunately, these are usually only marketed to large corporations (through the "paperless office" buzzword), so expect to pay $1,000 for this luxury.
 
 * [[Sony DPTS1]] - A massive 10-inch E-Ink textbook reader. Unfortunately, it is only marketed towards professionals and costs $1,000.
