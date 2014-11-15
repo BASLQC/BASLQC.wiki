@@ -4,11 +4,19 @@ Unfortunately, the month-long battery life of most eReaders is a double-edged sw
 
 ## 6-inch Size
 
-* [[Nook Simple Touch Glowlight]]
-* [[Sony Reader PRS-T2]]
-* [[Sony Reader PRS-T1]]
+The perfect size for good ol' books.
+
+* [[Nook Simple Touch Glowlight]] - The best Android 2.1 eReader. Unfortunately, Android 2.1 has very little app support, so look at the PRS-T1 or T2 series.
+* Amazon Kindle
+  * [[Kindle 3]] - The last Kindle to come with free international 3G internet browsing.
+* Sony Reader
+  * [[Sony Reader PRS-T3]] - Runs Android 2.3, making it the only Gingerbread eReader around. It would have supported a huge amount of apps, but unfortunately, Sony decided to lock it down. The only way to get custom firmware on this thing is to reprogram the flashchip by soldering JTAG headers to the motherboard.
+  * [[Sony Reader PRS-T2]] - Would be the best Android 2.2 eReader, but on later firmware versions, Sony has removed the ability to run custom firmware.
+  * [[Sony Reader PRS-T1]] - The best Android 2.2 eReader.
 
 ## 10-inch Size
 
-* [[Kindle DX]] - Unfortunately, it uses the older Kindle 2 hardware instead of the improved Kindle 3 hardware. There are ways to get the [Kindle 3 browser](http://www.mobileread.com/forums/showthread.php?t=127969) on it, though.
+The absolute best way to read textbooks, full-page PDFs, and comics/manga.
+
+* [[Kindle DX]] - Comes with Free 3G internet browsing, worldwide. Unfortunately, it uses the older Kindle 2 hardware instead of the improved Kindle 3 hardware. There are ways to get the [Kindle 3 browser](http://www.mobileread.com/forums/showthread.php?t=127969) on it, though.
 * [[Sony DPTS1]] - A massive 10-inch E-Ink textbook reader. Unfortunately, it is only marketed towards professionals and costs $1,000.
