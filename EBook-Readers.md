@@ -19,4 +19,9 @@ The perfect size for good ol' novels. A larger screen would be better for comics
 The absolute best way to read textbooks, full-page PDFs, and comics/manga.
 
 * [[Kindle DX]] - Comes with Free 3G internet browsing, worldwide. Unfortunately, it uses the older Kindle 2 hardware instead of the improved Kindle 3 hardware. There are ways to get the [Kindle 3 browser](http://www.mobileread.com/forums/showthread.php?t=127969) on it, though.
+
+## 13-inch Size
+
+A total paper replacement, with a massive e-Ink touchscreen that outshines any other. Unfortunately, these are usually only marketed to large corporations (through the "paperless office" buzzword), so expect to pay $1,000 for this luxury.
+
 * [[Sony DPTS1]] - A massive 10-inch E-Ink textbook reader. Unfortunately, it is only marketed towards professionals and costs $1,000.
