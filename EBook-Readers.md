@@ -30,6 +30,13 @@ Unfortunately, these are usually only marketed to law firms and large corporatio
 
 * [[Sony DPTS1]] - A massive 10-inch E-Ink textbook reader. It even has a pressure-sensitive Wacom tablet pen.  Strangely, it only supports PDF format, (no worries, you can easily convert EPUBs/AZW to good looking PDF) but at least it reads PDFs very, very well. 
 
-## 
+## Useful Mods
 
 * **e-ink Console Display** - eReaders are great for displaying Linux console output (such as on your server), since they are extremely light (great for Raspberry Pi). The Kindle 3 even has it's own keyboard. For server terminals, e-Ink screens  use a fraction of the energy of normal monitors, so they can be left on with output displayed.
+
+### Android Mods
+
+If you eReader uses Android, there are endless possibilities to what you can do with it. Unfortunately, manufacturers often use outdated versions of Android for their eReaders, restricting the amount of apps you can actually run.
+
+* **Dropsync** - Automatically syncs your entire book collection between all your reading devices with Dropbox.
+* **Comic/Manga Reader** - E-Ink readers are the absolute best way to read comics/manga, which are black and white anyway. Though you might want a larger, higher resolution screen for best results.
