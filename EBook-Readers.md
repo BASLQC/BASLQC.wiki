@@ -2,7 +2,9 @@ Despite the rapid advances in color tablet technology, a good eInk screen remain
 
 Unfortunately, the month-long battery life of most eReaders is a double-edged sword, giving them underpowered processors and lackluster operating systems that restrict the amazing opportunities of an eInk screen. But we can extend it's capabilities with a little modification.
 
-## 6-inch Size
+## Models
+
+### 6-inch Size
 
 The perfect size for good ol' novels. A larger screen would be better for comics/manga, and PDF files, though.
 
@@ -14,16 +16,20 @@ The perfect size for good ol' novels. A larger screen would be better for comics
   * [[Sony Reader PRS-T2]] (eBay: $50-80) - Would be the best Android 2.2 eReader, but on later firmware versions, Sony has removed the ability to run custom firmware.
   * [[Sony Reader PRS-T1]] (eBay: $25-40) - The best Android 2.2 eReader.
 
-## 10-inch Size
+### 10-inch Size
 
 The absolute best way to read textbooks, full-page PDFs, and comics/manga.
 
 * [[Kindle DX]] (ebay: $175) - Comes with Free 3G internet browsing, worldwide. Unfortunately, it uses the older Kindle 2 hardware instead of the improved Kindle 3 hardware, and Amazon no longer makes new Kindle DX systems. There are ways to get the [Kindle 3 browser](http://www.mobileread.com/forums/showthread.php?t=127969) on it, though.
 
-## 13-inch Size
+### 13-inch Size
 
 A total paper replacement, with a massive e-Ink screen that outshines any other. It even functions as an eInk drawing tablet with pressure sensitivity, so it's great for lawyers, chronic scribblers, or artists.
 
 Unfortunately, these are usually only marketed to law firms and large corporations (through the "paperless office" buzzword), so expect to pay $1,000 for this luxury.
 
 * [[Sony DPTS1]] - A massive 10-inch E-Ink textbook reader. It even has a pressure-sensitive Wacom tablet pen.  Strangely, it only supports PDF format, (no worries, you can easily convert EPUBs/AZW to good looking PDF) but at least it reads PDFs very, very well. 
+
+## 
+
+* **e-ink Console Display** - eReaders are great for displaying Linux console output (such as on your server), since they are extremely light (great for Raspberry Pi). The Kindle 3 even has it's own keyboard. For server terminals, e-Ink screens  use a fraction of the energy of normal monitors, so they can be left on with output displayed.
