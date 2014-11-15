@@ -7,6 +7,12 @@
 * [[Introduction]] - A quick intro to the rationale and ideals of this guide, and modding in general.
 * [[Essential Maker Skills]] - Essential Skills that every maker should have.
 
+### Android
+
+* [[General Setup]] - Learn how to install and run the tools you need to succeed.
+* [[Android Rooting Tutorials|Device Guides]] - Comprehensive guides for rooting each and every Android we could find.
+* [[General OS Customizations|Customizations]] - General customizations that work on all devices of a specific OS.
+
 ### General Guides
 
 * [[Business Class Laptops]] - Computers that last: The ThinkPad, the HP EliteBook, the Dell Precision/Latitude.
@@ -15,12 +21,6 @@
 * [[Graphing Calculators]] - This is the last vestige of the age of 80's Home Computers; where programs were simple and graphics were minimal.
 * [[Routers]] - Amazingly, your ordinary router probably runs Linux on it's little embedded CPU. Install custom firmware such as Tomato, DD-WRT, or OpenWRT to increase it's abilities.
 * [[LEGO Mindstorms]] - The easiest way to build functional robots and machines; using good ol' LEGO and Technic bricks.
-
-### Android
-
-* [[General Setup]] - Learn how to install and run the tools you need to succeed.
-* [[Android Rooting Tutorials|Device Guides]] - Comprehensive guides for rooting each and every Android we could find.
-* [[General OS Customizations|Customizations]] - General customizations that work on all devices of a specific OS.
 
 ### Content Guidelines
 
