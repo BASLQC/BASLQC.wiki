@@ -30,6 +30,13 @@ Unfortunately, these are usually only marketed to law firms and large corporatio
 
 * [[Sony DPTS1]] - A massive 10-inch E-Ink textbook reader. It even has a pressure-sensitive Wacom tablet pen.  Strangely, it only supports PDF format, (no worries, you can easily convert EPUBs/AZW to good looking PDF) but at least it reads PDFs very, very well. 
 
+### Bare e-Ink Screens
+
+If you just want an eInk screen for a project or advanced reading, and want to control it from a Raspberry Pi, Arduino, or even your Smartphone: these bare eInk screens are for you.
+
+* [Visionect](http://www.visionect.com/technology/) - Sells complete eInk screens with built-in driving board (which is the major bottleneck for using the general public using eInk screens). Comes in sizes anywhere from 6" to 13". You can use these as a WiFi picture frame, an alternate computer text display for easier reading, a or even a eReader solution tethered to a smartphone (since your phone is so powerful, why bother putting a computer in the ePaper display?).
+* [2.7 inch eInk Display for Raspberry Pi](http://www.embeddedartists.com/products/displays/lcd_27_epaper.php) - Connects to the GPIO port on the Raspberry Pi. Great for little projects.
+
 ## Useful Mods
 
 * **e-ink Console Display** - eReaders are great for displaying Linux console output (such as on your server), since they are extremely light (great for Raspberry Pi). The Kindle 3 even has it's own keyboard. For server terminals, e-Ink screens  use a fraction of the energy of normal monitors, so they can be left on with output displayed.
