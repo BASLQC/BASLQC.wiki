@@ -1,0 +1,1 @@
+[PRS-T2N Rooting Investigation](http://forum.xda-developers.com/showthread.php?t=2511455)
