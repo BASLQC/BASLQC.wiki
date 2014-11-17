@@ -7,12 +7,6 @@
 * [[Introduction]] - A quick intro to the rationale and ideals of this guide, and modding in general.
 * [[Essential Maker Skills]] - Essential Skills that every maker should have.
 
-### Android
-
-* [[General Setup]] - Learn how to install and run the tools you need to succeed.
-* [[Android Rooting Tutorials|Device Guides]] - Comprehensive guides for rooting each and every Android we could find.
-* [[General OS Customizations|Customizations]] - General customizations that work on all devices of a specific OS.
-
 ### General Guides
 
 * [[Business Class Laptops]] - Computers that last: The ThinkPad, the HP EliteBook, the Dell Precision/Latitude.
@@ -31,4 +25,3 @@
 ### Reference
 
 * [[Glossary]] - Contains all the crazy acronyms and word soup that you'll need to wade through when using this guide.
-* [[Android Buying Guide for Modders|Buying Guide]] - While modding can fix up an outdated device, it will make your life easier to buy the right device from the start.
