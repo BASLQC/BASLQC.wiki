@@ -5,7 +5,3 @@ It aims to consolidate all the information from the forums into one single, easy
 Key to this guide is the heavy use of templates to reduce redundancy, device specific guides for the dirty work of rooting, unlocking, and further development, and general guides for modding the OS itself.
 
 This is a community-created analog to the Official XDA Developers Book, but extended to all devices.
-
-## Why make a monolithic guide?
-
-Unfortunately, as a result of XDA's messy evolution, there are a confusing mess of tutorials, new and outdated all over the forums. The status quo can be unclear at the least and cause many a brick at the worst. The developers of XDA have constantly been battered by noobs who don't know what they're doing. Why not show the new users how, with a nice, clear, organized guide? As such, the BASLQC Wiki aims to make one monolithic guidebook to better educate newcomers, allow the entire community to work on one guide, and keep up with new developments.
