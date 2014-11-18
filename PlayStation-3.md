@@ -89,7 +89,13 @@ There are a variety of different game backup managers, but MultiMAN is what we r
 
 ### Backing up your game with MultiMAN
 
-First, pop in your game disc. 
+First, pop in your game disc...
+
+### BD-Mirror/Black Screen Games
+
+Some games will fail to run with MultiMan, and thus display a "black screen". 
+
+You must use the [BD-Mirror method](http://wiki.gbatemp.net/wiki/Black_screen_games) to run these. You must also run these games off of a FAT32 USB drive, since the BD-Mirror method uses an entire drive to emulate a Blu-ray drivre, and internal HDD cannot be unmounted.
 
 ### MultiMAN FTP
 
