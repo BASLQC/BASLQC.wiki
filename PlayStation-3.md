@@ -136,6 +136,25 @@ You need to use [ReactPSN](http://store.brewology.com/ahomebrew.php?brewid=126) 
 
 Since your PS3 is probably your only Blu-ray player, you might want to copy over the movies to watch on your tablet, computer, or just from your hard drive. [MultiMan can be used to rip and decrypt Blu-ray discs.](http://www.maxconsole.com/maxcon_forums/threads/272649-quot-Special-quot-FRIENDLY-TUTORIAL-Blu-Ray-Movie-Backup-Playback-on-a-CFW-PS3-via-multiMAN)
 
+## PS Vita Remote Play
+
+### Remote Play on 4.xx
+
+> **Warning** - Firmwares above 4.xx require both the PS3 and the PS Vita to use the same PSN account.  
+> This is an extremely dangerous maneuver, since both your PS3 and your PS Vita will be hardware banned if Sony detects that you are running homebrew on the PS3.  
+
+### Remote Play on 3.55
+
+The safest way to use PS Vita Remote Play is to use 3.55 (or some kind of 3.xx custom firmware) on the PS3.
+
+[Instructions here.](http://wololo.net/2014/08/25/how-to-remote-play-ps3-games-to-psvita-using-a-ps3-on-cfw-3-55-by-alexrivera/)
+
+One downside is that 3.55 only has limited support for games that require 3.60 and and up. 
+
+### Remote Play on TN-V PSP eCFW
+
+You might just be able to use 
+
 ## Sources
 
 * [PSDevWiki - Playstation 3](http://www.psdevwiki.com/ps3/Main_Page)
