@@ -142,6 +142,7 @@ Since your PS3 is probably your only Blu-ray player, you might want to copy over
 
 > **Warning** - Firmwares above 4.xx require both the PS3 and the PS Vita to use the same PSN account.  
 > This is an extremely dangerous maneuver, since both your PS3 and your PS Vita will be hardware banned if Sony detects that you are running homebrew on the PS3.  
+> There might be a way to use CFW to run Remote Play without using PSN accounts. I'd be more surprised if it wasn't possible.
 
 ### Remote Play on 3.55
 
