@@ -18,3 +18,9 @@ The Game Console Homebrew scene is rich with mods, thanks to the attraction of t
 * [[Nintendo 3DS]] - 3DS Homebrew has not been well researched yet, given that exploits only work on some older 3DS system versions; and most developers have moved on to iPhone and Android.
 * [[Nintendo DS]] - Homebrew on the Nintendo DS is the exclusive domain of the gamecarts (e.g. R4, Acekard).
 * [[Nintendo Wii]] - Despite being the The Wii had a famously arcane operating system that was chock full of holes to exploit. There's a nice big modding scene devoted to homebrew WiiWare, emulators, and even PowerPC Linux.
+
+## Microsoft
+
+* [[Xbox 360 Kinect]]
+  * Kinect + Oculus Rift - Now you can actually move your hands in Virtual Reality. The best combination since peanut butter and sliced bread.
+  * [Kinect Webcam for Ubuntu](http://csmartonline.com/blog/2014/06/17/the-kinect-as-a-skype-webcam-on-ubuntu/) - The Kinect makes a great webcam and microphone setup, thanks to it's high quality camera.
