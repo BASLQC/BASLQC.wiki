@@ -111,6 +111,16 @@ When you start
 
 An alternative method is to store your games on an external hard drive. MultiMAN is capable of opening NTFS formatted drives, with the games stored under the `GAMES` or `GAMEZ` folder on the root of the drive.
 
+### FAT32 Game
+
+Some games require an external drive to run, requiring the custom firmware to use the BD-Mirror method to access. This mounts the entire drive as a simulated Blu-ray drive; and you cannot unmount the internal hard drive.
+
+Since FAT32 has a filesize restriction of 4GB, you will have to split up any large files.
+
+1. First, extract the game out of `.rar`, `.7z`, or even `.iso` if that's what it uses. 
+2. Run the [Minisplit](http://psx-scene.com/forums/content/release-minisplit-cross-platform-ps3-file-splitter-joiner-3586/), cross-platform (Java) app.
+3. Select the folder of the extracted game folder, which has a filename that usually begins with `B`.
+
 ## PS2 Games
 
 You can play PS2 Games on the PS3, but only the first few PS3s have native support, and the rest have to rely on emulators.
