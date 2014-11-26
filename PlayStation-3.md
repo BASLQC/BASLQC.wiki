@@ -118,8 +118,12 @@ Some games require an external drive to run, requiring the custom firmware to us
 Since FAT32 has a filesize restriction of 4GB, you will have to split up any large files.
 
 1. First, extract the game out of `.rar`, `.7z`, or even `.iso` if that's what it uses. 
-2. Run the [Minisplit](http://psx-scene.com/forums/content/release-minisplit-cross-platform-ps3-file-splitter-joiner-3586/), cross-platform (Java) app.
+2. Run the [Minisplit](http://psx-scene.com/forums/content/release-minisplit-cross-platform-ps3-file-splitter-joiner-3586/), cross-platform (Java) app. Set it to **Split**.
 3. Select the folder of the extracted game folder, which has a filename that usually begins with `B`.
+4. Click **Search for Files**. The app will automatically split any files in the folder that are larger than 4GB.
+5. Copy the folder to the `usb0://GAMES/` folder on the root of your USB drive.
+6. If you ever need to merge the files together again, copy the entire game folder back to your computer, set the option to **Join**, choose the game's folder, and press **Search for Files** to automatically find and join the split files.
+  * Do not merge the files on the FAT32 USB drive. Data loss will occur.
 
 ## PS2 Games
 
