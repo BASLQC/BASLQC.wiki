@@ -1,3 +1,5 @@
+[Follow this guide](http://wololo.net/talk/viewtopic.php?f=52&t=40544) if you have recently purchased a PS Vita with 3.18. Since this PS Vita can no longer safely connect to PSN, you will have to use a PS3 to transfer games to it.
+
 ## Loading an Exploited Game
 
 The hard part is to install an exploited PSP game. Unfortunately, this means you will have to purchase and download it through PSN, and use a very specific method to prevent your PS Vita from being updated.
