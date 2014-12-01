@@ -1,4 +1,6 @@
-[Follow this guide](http://wololo.net/talk/viewtopic.php?f=52&t=40544) if you have recently purchased a PS Vita with 3.18. Since this PS Vita can no longer safely connect to PSN, you will have to use a PS3 to transfer games to it. If you are on a lower firmware, weigh your options, it might be better or worse to [update to a different firmware.](http://wololo.net/talk/viewtopic.php?f=65&t=23013)
+[Follow this guide](http://wololo.net/talk/viewtopic.php?f=52&t=40544) if you have recently purchased a PS Vita with 3.18. Since 3.18 PS Vita can no longer safely connect to PSN on it's own, you will have to use [a PS3 to transfer games to it.](http://wololo.net/talk/viewtopic.php?f=23&t=40113) If you are on a lower firmware, weigh your options, it might be [update to 3.18.](http://wololo.net/talk/viewtopic.php?f=65&t=23013) Unless it is a very early firmware, of course.
+
+On the other hand, you can always put your PS Vita away in a drawer, and wait until more exploits have arrived. The Webkit exploit is very promising...
 
 ## Loading an Exploited Game
 
