@@ -2,6 +2,8 @@
 
 The hard part is to install an exploited PSP game. Unfortunately, this means you will have to purchase and download it through PSN, and use a very specific method to prevent your PS Vita from being updated.
 
+You will need a PS3 to transfer encrypted data (PS Vita games, PSP games) to the PS Vita, if it is using a lower version (3.18 or such). Currently, there is no alternative. (Custom Firmware PS3s won't work, since they cannot connect to PSN safely)
+
 ### PS Vita TV: Activating with PSN and Downloading Games
 
 Activating the PS Vita TV can be difficult, so here's a method:
