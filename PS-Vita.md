@@ -6,7 +6,7 @@ On the other hand, you can always put your PS Vita away in a drawer, and wait un
 
 The hard part is to install an exploited PSP game. Unfortunately, this means you will have to purchase and download it through PSN, and use a very specific method to prevent your PS Vita from being updated.
 
-You will need a PS3 to transfer encrypted data (PS Vita games, PSP games) to the PS Vita, if it is using a lower version (3.18 or such). Currently, there is no alternative. (Custom Firmware PS3s won't work, since they cannot connect to PSN safely)
+You will need a PS3 to transfer encrypted data (PS Vita games, PSP games) to the PS Vita, if it is using a lower version (3.18 or such). Currently, there is no alternative. (Custom Firmware PS3s are very unsafe to use with PSN. If you get banned for using homebrew, your PS Vita will be hardware banned as well... But if you want to continue, use [PSNPatch...](http://www.ps3news.com/ps3-hacks-jailbreak/psnpatch-v4-66-01-ps3-app-by-kw-via-kokotonix-for-cfw-is-updated/))
 
 ### PS Vita TV: Activating with PSN and Downloading Games
 
