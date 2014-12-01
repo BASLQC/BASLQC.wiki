@@ -15,8 +15,14 @@ After you have the PSP game installed, [the installation process is easy street 
 
 ## Native Exploits
 
+### Bubble Exploit
+
+The "Bubble" exploit allows the PSP XMB and PSP/PS1 games to be directly loaded from the storage (instead of within a PSP savegame), using native webkit exploits. It is the most exciting development of recent times, and is still under heavy development. Watch out for a release soon.
+
+* [Wololo](http://wololo.net/2014/11/25/latest-update-and-status-of-the-vita-bubble-hack/)
+
 ### Webkit Exploit
 
-No more purchasing and loading PSP games. The Webkit native exploit has the ability to put special bubbles on the PS Vita. Unfortunately, you must be on a firmware lower than 3.30.
+The Webkit native exploit has the ability to put special bubbles on the PS Vita. Unfortunately, no complete method has been released as of yet, and you must be on a firmware lower than 3.30.
 
 * [Native PS Vita hack Proof-of-Concept](http://www.1998adam8991.com/blog/2014/native-ps-vita-hack-proof-of-concept)
