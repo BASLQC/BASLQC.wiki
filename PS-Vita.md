@@ -41,9 +41,11 @@ Here's [a long list of demos](http://wololo.net/talk/viewtopic.php?f=50&t=38342)
 
 If you haven't signed into a PSN account on the PS Vita, you will need to do it in a special way that prevents the Vita from being updated. A PS3 is required for this method.
 
-1. Reset your Vita (special key combo?).
-2. The Vita will prompt you to enter your login information.
-3. 
+1. Reset your Vita. Go to `Settings -> Format`, and tap `Restore the PS Vita System`.
+2. The Vita will format all data, and upon restart, will prompt you to enter your login information.
+3. Before submitting your login information, connect the Vita to a PS3 (with your PSN account logged in). This will allow the Vita to activate without updating.
+
+[Wololo Forums: The Zett - Activating a PS Vita on lower firmware](http://wololo.net/talk/viewtopic.php?p=369879)
 
 ## Loading an Exploited Game
 
