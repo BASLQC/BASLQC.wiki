@@ -74,6 +74,7 @@ This method connects the PS Vita to a PC using OpenCMA, and then tricks it into 
 ---
 
 * [Reddit /r/vitahacks - PS3 PS Vita Game Transfer Method](http://www.reddit.com/r/vitahacks/comments/2nvn6g/ps3_transfer/cmht00x)
+* [Wololo Forums - PS Vita OpenCMA Trick](http://wololo.net/talk/viewtopic.php?f=64&t=36947#p332107)
 * [Wololo](http://wololo.net/talk/viewtopic.php?f=52&t=40544)
 * [Wololo - PS Vita 3.18 PS3 Transfer](http://wololo.net/talk/viewtopic.php?f=23&t=40113) 
 
