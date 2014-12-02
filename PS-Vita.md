@@ -21,6 +21,14 @@ Using a PS Vita on a lower firmware is an exercise in frustration. For one, the 
 * You must use OpenCMA or QCMA to transfer data to your PS Vita. Do not use the unpatched Sony CMA with the Vita.
 * If you must let your PS Vita access the internet, make sure to enable the [VitaUpdateBlocker.](https://github.com/iAmGhost/VitaUpdateBlocker/) This is a proxy for your computer that prevents the Vita from accessing PSN update servers.
 
+### Activating the PS Vita
+
+If you haven't signed into a PSN account on the PS Vita, you will need to do it.
+
+### Using the 3.18 Package Installer
+
+Apparently, in 3.18 there is a [secret `.PKG` installer](http://wololo.net/2014/09/12/skfu-releases-%E2%98%85-package-installer-unlock-on-the-retail-ps-vita/) hidden in the email to install unencrypted PS Vita demos and apps, such as Hatsune Miku Project Diva. However, this will not work for PSP demos or full PS Vita or PSP games.
+
 ## Loading an Exploited Game
 
 > **Note:** PS Vita systems on Firmware 3.18 can no longer download content from PSN. Do not connect it to the internet, unless you have the [VitaUpdateBlocker](https://github.com/iAmGhost/VitaUpdateBlocker/) set up.
