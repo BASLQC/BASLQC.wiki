@@ -12,6 +12,17 @@ The best method of finding a PS Vita with firmware 3.18 is to go on eBay or Crai
 
 Alternatively, you could try and purchase a PS Vita TV box. It's not portable, but it costs only $100. The PS Vita TV shipped with an exploitable firmware, 3.20, though newer production releases are probably updated.
 
+### Linking the PS Vita to a PSN account
+
+If you haven't signed into a PSN account on the PS Vita, you will need to do it in a special way that prevents the Vita from being updated.
+
+1. Reset your Vita. Go to `Settings -> Format`, and tap `Restore the PS Vita System`.
+2. The Vita will format all data, and upon restart, will prompt you to enter your login information.
+3. Once setup is complete, your PS Vita has been *linked* to your account. However, it has not been *activated* yet, so do not sign in *yet.*
+4. To complete the activation process, you will need to use a PS3 to load a game onto the Vita. Go to the **Loading PSN Content** section to purchase an exploited PSP Game, and use the OpenCMA trick to load it. 
+
+[Wololo Forums: The Zett - Activating a PS Vita on lower firmware](http://wololo.net/talk/viewtopic.php?p=369879)
+
 ### Anti-Update Protection
 
 Using a PS Vita on a lower firmware is an exercise in frustration. For one, the PS Vita will no longer be able to connect to PSN, so a PS3 is required to transfer PSP and PS Vita games. Also, PS Vita games that require newer firmware will no longer work.
@@ -36,16 +47,6 @@ You can even use it to transfer and install [unencrypted PS Vita Demo Games](htt
 Apparently, in 3.18 there is a [secret `.PKG` installer](http://wololo.net/2014/09/12/skfu-releases-%E2%98%85-package-installer-unlock-on-the-retail-ps-vita/) hidden in the email to install [unencrypted PS Vita demos and apps.](http://hackinformer.com/forum/showthread.php?tid=142) However, this will not work for PSP demos or full PS Vita or PSP games, since those are encrypted.
 
 Here's [a long list of demos](http://wololo.net/talk/viewtopic.php?f=50&t=38342) (mostly rare exclusives to the Japanese PSN Store) that you can install. Just use QCMA to transfer them.
-
-### Activating the PS Vita
-
-If you haven't signed into a PSN account on the PS Vita, you will need to do it in a special way that prevents the Vita from being updated. A PS3 is required for this method.
-
-1. Reset your Vita. Go to `Settings -> Format`, and tap `Restore the PS Vita System`.
-2. The Vita will format all data, and upon restart, will prompt you to enter your login information.
-3. Before submitting your login information, connect the Vita to a PS3 (with your PSN account logged in). This will allow the Vita to activate without updating.
-
-[Wololo Forums: The Zett - Activating a PS Vita on lower firmware](http://wololo.net/talk/viewtopic.php?p=369879)
 
 ## Loading an Exploited Game
 
