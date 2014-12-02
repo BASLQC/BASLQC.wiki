@@ -39,7 +39,11 @@ Here's [a long list of demos](http://wololo.net/talk/viewtopic.php?f=50&t=38342)
 
 ### Activating the PS Vita
 
-If you haven't signed into a PSN account on the PS Vita, you will need to do it.
+If you haven't signed into a PSN account on the PS Vita, you will need to do it in a special way that prevents the Vita from being updated. A PS3 is required for this method.
+
+1. Reset your Vita (special key combo?).
+2. The Vita will prompt you to enter your login information.
+3. 
 
 ## Loading an Exploited Game
 
