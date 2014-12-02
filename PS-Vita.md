@@ -1,4 +1,25 @@
+[Reddit /r/VitaHacks - Full Explanation about how Vita Hacking works](http://www.reddit.com/r/vitahacks/comments/2mxtzq/new_to_vita_hacking_just_got_a_2nd_hand_vita_with/cm8nbfn)
+
 If you are on a lower firmware, weigh your options, you might want to [update to 3.18.](http://wololo.net/talk/viewtopic.php?f=65&t=23013) Unless it is a very early firmware, of course.
+
+## Buying a PS Vita with 3.18
+
+> **Note:** If you're only using the PS Vita for eCFW, you've got a difficult road ahead of you. You might as well buy a PSP: all PSP units can run custom firmware, are compatible with the majority of PSP games and homebrew, and have significantly longer battery life.
+
+Unfortunately, there is no known method of downgrading a PS Vita. Once it's upgraded, there's no turning back. This means that PS Vita systems on a lower firmware are a precious and dwindling commodity. 
+
+The best method of finding a PS Vita with firmware 3.18 is to go on eBay or Craigslist and ask sellers about it. Generally, if the PS Vita is on sale, you can probably bet that they haven't been touched in a while.
+
+Alternatively, you could try and purchase a PS Vita TV box. It's not portable, but it costs only $100. The PS Vita TV shipped with an exploitable firmware, 3.20, though newer production releases are probably updated.
+
+### Anti-Update Protection
+
+Using a PS Vita on a lower firmware is an exercise in frustration. For one, the PS Vita will no longer be able to connect to PSN, so a PS3 is required to transfer PSP and PS Vita games. Also, PS Vita games that require newer firmware will no longer work.
+
+* Enable `Settings -> Airplane Mode` on your PS Vita. This prevents it from unexpectedly accessing the internet.
+* Go to `Settings -> Auto-Start Settings` and disable `Download Update File for System Software` and `Update Online Status for PSN`.
+* You must use OpenCMA or QCMA to transfer data to your PS Vita. Do not use the unpatched Sony CMA with the Vita.
+* If you must let your PS Vita access the internet, make sure to enable the [VitaUpdateBlocker.](https://github.com/iAmGhost/VitaUpdateBlocker/) This is a proxy for your computer that prevents the Vita from accessing PSN update servers.
 
 ## Loading an Exploited Game
 
@@ -8,7 +29,7 @@ The hard part is to install an exploited PSP game. Unfortunately, this means you
 
 You will need a PS3 to transfer encrypted data (PS Vita games, PSP games) to the PS Vita, if it is using a lower version (3.18 or such). If you don't have one, borrow one from a friend, and create a new user for it. **No modifications to the PS3 are necessary**, just do the OpenCMA trick on a PC and you're ready to go.
 
-> Do not attempt to use a custom firmware PS3 with PSN. If you get banned for using homebrew, your entire account and your PS Vita will be hardware banned as well... But if you really want to take the risk, install [PSNPatch to spoof your version](http://www.ps3news.com/ps3-hacks-jailbreak/psnpatch-v4-66-01-ps3-app-by-kw-via-kokotonix-for-cfw-is-updated/))
+> **Note:** Do not attempt to use a **custom firmware PS3** with PSN. If you get banned for using homebrew, your entire account will be forfeited without appeal. Even your PS Vita will get hardware banned. But if you really want to take the risk, install [PSNPatch to spoof your version](http://www.ps3news.com/ps3-hacks-jailbreak/psnpatch-v4-66-01-ps3-app-by-kw-via-kokotonix-for-cfw-is-updated/))
 
 ### PS Vita + PS3 + OpenCMA Trick
 
