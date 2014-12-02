@@ -166,9 +166,15 @@ The safest way to use PS Vita Remote Play is to use 3.55 (or some kind of 3.xx c
 
 One downside is that 3.55 only has limited support for games that require 3.60 and and up. 
 
-### Remote Play on TN-V PSP eCFW
+### Remote Play on PS Vita TN-V PSP eCFW
 
-You might just be able to use 
+## Translating PS3 Games
+
+It's difficult, but since the DRM is decryptable, it is absolutely possible. Create a translation script, and edit a few files I guess.
+
+[Musou Orichi English Patch](http://psx-scene.com/forums/content/english-patch-musou-orochi-2-ultimate-ps3-dev-white-lord-datehacks-3847/)
+
+I would try and create a translation myself for Steins;Gate Phenogram (which is already translated in [a subbed playthrough](https://www.youtube.com/playlist?list=PLMjWrtftxMTyi8jmrL7Es5Mf-DuZ_XTZa), just needs to be transformed into PS3 version). At least a basic one for the menus. I would also want to attempt a preliminary patch for the PS Vita version (can only be installed using the Package Manager in 3.18 or under), since it is an installable unencrypted package. Though I wonder if the package manager does MD5SUM checking...
 
 ## Sources
 
