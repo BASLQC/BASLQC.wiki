@@ -37,8 +37,6 @@ You will need a PS3 to transfer encrypted data (PS Vita games, PSP games) to the
 
 This method connects the PS Vita to a PC using OpenCMA, and then tricks it into connecting to a PS3 without asking for updates.
 
-Then, you 
-
 1. Install OpenCMA or QCMA.
 2. Turn on Airplane Mode on your Vita and reboot it.
 3. Connect your Vita to PC using the CMA app on the Vita.
@@ -62,6 +60,8 @@ Activating the PS Vita TV can be difficult, so here's a method:
 ## Installing PS Vita hacks on 3.18
 
 After you have the PSP game installed, [the installation process is easy street from here.](http://www.1998adam8991.com/blog/2014/tn-v10writteninstallation)
+
+* [Reddit /r/VitaHacks - How to install 3.18 TN-V](http://www.reddit.com/r/vitahacks/comments/2it11z/damn_totally_overwhelmed_by_the_process_of/cl5j547)
 
 ## Native Exploits
 
