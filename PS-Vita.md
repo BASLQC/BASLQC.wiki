@@ -38,6 +38,8 @@ Using a PS Vita on a lower firmware is an exercise in frustration. For one, the 
 
 ### QCMA
 
+> **Warning:** Do not install QCMA and OpenCMA at the same time! Stick to one. We recommend QCMA.
+
 Open Source CMA for Vita on lower firmwares. Works with Windows, Linux, and Mac OS X.
 
 You can even use it to transfer and install [unencrypted PS Vita Demo Games](http://hackinformer.com/forum/showthread.php?tid=142) and apps (3.18 only).
@@ -64,7 +66,7 @@ You will need a PS3 to transfer encrypted data (PS Vita games, PSP games) to the
 
 > **Note:** Make sure to make a new user on the PS3 with your PSN account registered to it, and your PS Vita/PSP game downloaded before proceeding.
 
-This method connects the PS Vita to a PC using OpenCMA, and then tricks it into connecting to a PS3 without asking for updates.
+This method connects the PS Vita to a PC using the modded OpenCMA/QCMA, and then tricks it into connecting to a PS3 without asking for updates.
 
 1. Install OpenCMA or QCMA.
 2. Turn on Airplane Mode on your Vita and reboot it.
