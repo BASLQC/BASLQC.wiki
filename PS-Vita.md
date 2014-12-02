@@ -35,7 +35,7 @@ You can even use it to transfer and install [unencrypted PS Vita Demo Games](htt
 
 Apparently, in 3.18 there is a [secret `.PKG` installer](http://wololo.net/2014/09/12/skfu-releases-%E2%98%85-package-installer-unlock-on-the-retail-ps-vita/) hidden in the email to install [unencrypted PS Vita demos and apps.](http://hackinformer.com/forum/showthread.php?tid=142) However, this will not work for PSP demos or full PS Vita or PSP games, since those are encrypted.
 
-Just use QCMA to transfer them.
+Here's [a long list of demos](http://wololo.net/talk/viewtopic.php?f=50&t=38342) (mostly rare exclusives to the Japanese PSN Store) that you can install. Just use QCMA to transfer them.
 
 ### Activating the PS Vita
 
