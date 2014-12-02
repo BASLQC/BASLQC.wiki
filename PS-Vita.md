@@ -27,15 +27,19 @@ Using a PS Vita on a lower firmware is an exercise in frustration. For one, the 
 
 Open Source CMA for Vita on lower firmwares. Works with Windows, Linux, and Mac OS X.
 
+You can even use it to transfer and install [unencrypted PS Vita Demo Games](http://hackinformer.com/forum/showthread.php?tid=142) and apps (3.18 only).
+
 * [Wololo Forums - QCMA Thread](http://wololo.net/talk/viewtopic.php?f=54&t=34677)
+
+### Using the 3.18 Package Installer
+
+Apparently, in 3.18 there is a [secret `.PKG` installer](http://wololo.net/2014/09/12/skfu-releases-%E2%98%85-package-installer-unlock-on-the-retail-ps-vita/) hidden in the email to install [unencrypted PS Vita demos and apps.](http://hackinformer.com/forum/showthread.php?tid=142) However, this will not work for PSP demos or full PS Vita or PSP games, since those are encrypted.
+
+Just use QCMA to transfer them.
 
 ### Activating the PS Vita
 
 If you haven't signed into a PSN account on the PS Vita, you will need to do it.
-
-### Using the 3.18 Package Installer
-
-Apparently, in 3.18 there is a [secret `.PKG` installer](http://wololo.net/2014/09/12/skfu-releases-%E2%98%85-package-installer-unlock-on-the-retail-ps-vita/) hidden in the email to install unencrypted PS Vita demos and apps, such as Hatsune Miku Project Diva. However, this will not work for PSP demos or full PS Vita or PSP games.
 
 ## Loading an Exploited Game
 
