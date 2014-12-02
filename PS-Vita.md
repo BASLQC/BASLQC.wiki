@@ -21,6 +21,14 @@ Using a PS Vita on a lower firmware is an exercise in frustration. For one, the 
 * You must use OpenCMA or QCMA to transfer data to your PS Vita. Do not use the unpatched Sony CMA with the Vita.
 * If you must let your PS Vita access the internet, make sure to enable the [VitaUpdateBlocker.](https://github.com/iAmGhost/VitaUpdateBlocker/) This is a proxy for your computer that prevents the Vita from accessing PSN update servers.
 
+## Using the PS Vita
+
+### QCMA
+
+Open Source CMA for Vita on lower firmwares. Works with Windows, Linux, and Mac OS X.
+
+* [Wololo Forums - QCMA Thread](http://wololo.net/talk/viewtopic.php?f=54&t=34677)
+
 ### Activating the PS Vita
 
 If you haven't signed into a PSN account on the PS Vita, you will need to do it.
