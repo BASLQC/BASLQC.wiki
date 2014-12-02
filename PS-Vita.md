@@ -1,6 +1,6 @@
 [Reddit /r/VitaHacks - Full Explanation about how Vita Hacking works](http://www.reddit.com/r/vitahacks/comments/2mxtzq/new_to_vita_hacking_just_got_a_2nd_hand_vita_with/cm8nbfn)
 
-If you are on a lower firmware, weigh your options, you might want to [update to 3.18.](http://wololo.net/talk/viewtopic.php?f=65&t=23013) Unless it is a very early firmware, of course.
+If you are on a lower firmware, weigh your options, you might want to [update](http://wololo.net/talk/viewtopic.php?t=23013) to [3.18.](http://wololo.net/talk/viewtopic.php?f=65&t=23013) Unless it is a very early firmware, of course.
 
 ## Buying a PS Vita with 3.18
 
