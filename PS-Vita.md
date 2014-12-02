@@ -1,12 +1,35 @@
-[Follow this guide](http://wololo.net/talk/viewtopic.php?f=52&t=40544) if you have recently purchased a PS Vita with 3.18. Since 3.18 PS Vita can no longer safely connect to PSN on it's own, you will have to use [a PS3 to transfer games to it.](http://wololo.net/talk/viewtopic.php?f=23&t=40113) If you are on a lower firmware, weigh your options, it might be [update to 3.18.](http://wololo.net/talk/viewtopic.php?f=65&t=23013) Unless it is a very early firmware, of course.
-
-On the other hand, you can always put your PS Vita away in a drawer, and wait until more exploits have arrived. The Webkit exploit is very promising...
+If you are on a lower firmware, weigh your options, you might want to [update to 3.18.](http://wololo.net/talk/viewtopic.php?f=65&t=23013) Unless it is a very early firmware, of course.
 
 ## Loading an Exploited Game
 
+> **Note:** PS Vita systems on Firmware 3.18 can no longer download content from PSN. Do not connect it to the internet, unless you have the [VitaUpdateBlocker](https://github.com/iAmGhost/VitaUpdateBlocker/) set up.
+
 The hard part is to install an exploited PSP game. Unfortunately, this means you will have to purchase and download it through PSN, and use a very specific method to prevent your PS Vita from being updated.
 
-You will need a PS3 to transfer encrypted data (PS Vita games, PSP games) to the PS Vita, if it is using a lower version (3.18 or such). Currently, there is no alternative. (Custom Firmware PS3s are very unsafe to use with PSN. If you get banned for using homebrew, your PS Vita will be hardware banned as well... But if you want to continue, use [PSNPatch...](http://www.ps3news.com/ps3-hacks-jailbreak/psnpatch-v4-66-01-ps3-app-by-kw-via-kokotonix-for-cfw-is-updated/))
+You will need a PS3 to transfer encrypted data (PS Vita games, PSP games) to the PS Vita, if it is using a lower version (3.18 or such). If you don't have one, borrow one from a friend, and create a new user for it. **No modifications to the PS3 are necessary**, just do the OpenCMA trick on a PC and you're ready to go.
+
+> Do not attempt to use a custom firmware PS3 with PSN. If you get banned for using homebrew, your entire account and your PS Vita will be hardware banned as well... But if you really want to take the risk, install [PSNPatch to spoof your version](http://www.ps3news.com/ps3-hacks-jailbreak/psnpatch-v4-66-01-ps3-app-by-kw-via-kokotonix-for-cfw-is-updated/))
+
+### PS Vita + PS3 + OpenCMA Trick
+
+> **Note:** Make sure to make a new user on the PS3 with your PSN account registered to it, and your PS Vita/PSP game downloaded before proceeding.
+
+This method connects the PS Vita to a PC using OpenCMA, and then tricks it into connecting to a PS3 without asking for updates.
+
+Then, you 
+
+1. Install OpenCMA or QCMA.
+2. Turn on Airplane Mode on your Vita and reboot it.
+3. Connect your Vita to PC using the CMA app on the Vita.
+4. Once it's connected, remove the USB cable from the PC. The Vita will show an error. DO NOT press OK. 
+5. Connect the Vita to the PS3 (while no apps are running) and THEN hit OK on the Vita's error. 
+6. Hit 'connect to PS3' -> 'via USB' on the Vita's CMA screen.
+
+---
+
+* [Reddit /r/vitahacks - PS3 PS Vita Game Transfer Method](http://www.reddit.com/r/vitahacks/comments/2nvn6g/ps3_transfer/cmht00x)
+* [Wololo](http://wololo.net/talk/viewtopic.php?f=52&t=40544)
+* [Wololo - PS Vita 3.18 PS3 Transfer](http://wololo.net/talk/viewtopic.php?f=23&t=40113) 
 
 ### PS Vita TV: Activating with PSN and Downloading Games
 
