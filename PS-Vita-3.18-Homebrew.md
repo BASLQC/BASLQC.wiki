@@ -1,4 +1,5 @@
-> **Note:** If you're only using the PS Vita for eCFW, you might as well buy a PSP: it's just $50 and all PSP units can run custom firmware, are compatible with the majority of PSP games and homebrew, and have significantly longer battery life. The PS Vita's PSP emulator only gives 32MB of RAM anyway, perhaps to deter modders (unlike the PSP-2000, which has 64MB).
+> **Note:** If you're only using the PS Vita for eCFW, you might as well buy a PSP: it's just $50 and all PSP units can run custom firmware, are compatible with the majority of PSP games and homebrew, and have significantly longer battery life.  
+> The PS Vita's PSP emulator only gives 32MB of RAM anyway, perhaps to deter modders (unlike the PSP-2000, which has 64MB).
 
 ## Buying a PS Vita with 3.18
 
