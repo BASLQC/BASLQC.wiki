@@ -2,6 +2,13 @@
 
 If you are on a lower firmware, weigh your options, you might want to [update](http://wololo.net/talk/viewtopic.php?t=23013) to [3.18.](http://wololo.net/talk/viewtopic.php?f=65&t=23013) Unless it is a very early firmware, of course.
 
+## Sections
+
+> **Note:** An official firmware PS3 is *required* to install encrypted content from PSN (such as PS Vita Games, PSP games, etc.). You can find a used one for around $100 on eBay.
+
+* [[PS Vita 3.18 Homebrew]] - Once you've obtained a PS Vita with FW 3.18, you can unlock the full power of the PSP Emulator with TN-V custom firmware. This version will even support PS Vita Native Exploits, such as the Webkit usermode exploit and the "Custom Bubbles".
+* [[PS Vita TV 3.20 Homebrew]] - The PS Vita TV shipped with 3.20, it is just as exploitable as 3.18 and has a great firmware selection.
+
 ## Buying a PS Vita with 3.18
 
 > **Note:** If you're only using the PS Vita for eCFW, you've got a difficult road ahead of you. You might as well buy a PSP: all PSP units can run custom firmware, are compatible with the majority of PSP games and homebrew, and have significantly longer battery life.
