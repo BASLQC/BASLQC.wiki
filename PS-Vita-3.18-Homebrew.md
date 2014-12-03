@@ -115,3 +115,7 @@ The "Bubble" exploit allows the PSP XMB and PSP/PS1 games to be directly loaded 
 The Webkit native exploit has the ability to put special bubbles on the PS Vita. Unfortunately, no complete method has been released as of yet, and you must be on a firmware lower than 3.30.
 
 * [Native PS Vita hack Proof-of-Concept](http://www.1998adam8991.com/blog/2014/native-ps-vita-hack-proof-of-concept)
+
+## Sources
+
+* [Wololo - Lower PS Vita Firmwares for Dummies](http://wololo.net/2013/04/17/lower-ps-vita-firmwares-for-dummies/)
