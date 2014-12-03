@@ -88,9 +88,19 @@ After you have the PSP game installed, [follow these instructions to install TN-
 
 ## eCFW Usage
 
+### Installing Homebrew
+
+Homebrew on the PS Vita must be installed through a very special method, by sideloading it from the CMA through the exploit savedata.
+
+[Follow these instructions](http://wololo.net/2013/12/18/tn-v4-how-to-install-homebrews-installment-1-of-3/) from Wololo to install Homebrew.
+
+This is because the PS Vita no longer allows direct access to the memory card. Also, the PSP homebrew has to be converted into FBOOT format by the eCFW to run correctly.
+
 ### Vita FTP
 
-One of the most useful mods for the eCFW is the FTP Transfer app. No more slow and clunky CMA transfers.
+> **Note:** Unfortunately, the actual PSP apps and homebrew cannot be transferred using FTP, since the eCFW has to convert them to FBOOT format.
+
+One of the most useful mods for the eCFW is the FTP Transfer app. This makes it easy to transfer emulator games, generic files, and PSP ISO/CSO games. No more slow and clunky CMA transfers.
 
 [Follow this guide to install it.](http://www.guidingtech.com/33450/transfer-emulator-games-ps-vita/)
 
