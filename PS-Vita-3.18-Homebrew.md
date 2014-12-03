@@ -86,6 +86,14 @@ After you have the PSP game installed, [follow these instructions to install TN-
 
 * [Reddit /r/VitaHacks - How to install 3.18 TN-V](http://www.reddit.com/r/vitahacks/comments/2it11z/damn_totally_overwhelmed_by_the_process_of/cl5j547)
 
+## eCFW Usage
+
+### Vita FTP
+
+One of the most useful mods for the eCFW is the FTP Transfer app. No more slow and clunky CMA transfers.
+
+[Follow this guide to install it.](http://www.guidingtech.com/33450/transfer-emulator-games-ps-vita/)
+
 ## Other Tips
 
 ### PSP Emulator Special Features
