@@ -95,6 +95,7 @@ The PS Vita's PSP Emulator can use Bilinear Filtering to reduce the pixellated f
 2. Hold the **PS Button** for two seconds. A menu will appear.
 3. Tap **Settings**.
 4. Enable **Bilinear Filtering**.
+  * You can also enable the **Color Space** option to make the colors more vivid on the Vita's OLED screen.
 5. You can also assign buttons to the unused right analog stick, or even the touchscreen, if need be.
 
 ### Using the 3.18 Package Installer
