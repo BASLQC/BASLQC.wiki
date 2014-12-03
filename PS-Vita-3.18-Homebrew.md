@@ -87,6 +87,15 @@ After you have the PSP game installed, [follow these instructions to install TN-
 
 ## Other Tips
 
+### PSP Emulator Upscaling
+
+The PS Vita's PSP Emulator can use Bilinear Filtering to reduce the pixellated fuzziness that appears on the upscaled PSP.
+
+1. Open a PSP game on the Vita.
+2. Hold the **PS Button** for two seconds. A menu will appear.
+3. Tap **Settings**.
+4. Enable **Bilinear Filtering**.
+
 ### Using the 3.18 Package Installer
 
 Apparently, in 3.18 there is a [secret `.PKG` installer](http://wololo.net/2014/09/12/skfu-releases-%E2%98%85-package-installer-unlock-on-the-retail-ps-vita/) hidden in the email to install [unencrypted PS Vita demos and apps.](http://hackinformer.com/forum/showthread.php?tid=142) However, this will not work for PSP demos or full PS Vita or PSP games, since those are encrypted.
