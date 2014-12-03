@@ -1,6 +1,6 @@
-## Buying a PS Vita with 3.18
+> **Note:** If you're only using the PS Vita for eCFW, you might as well buy a PSP: it's just $50 and all PSP units can run custom firmware, are compatible with the majority of PSP games and homebrew, and have significantly longer battery life. The PS Vita's PSP emulator only gives 32MB of RAM anyway, perhaps to deter modders (unlike the PSP-2000, which has 64MB).
 
-> **Note:** If you're only using the PS Vita for eCFW, you've got a difficult road ahead of you. You might as well buy a PSP: all PSP units can run custom firmware, are compatible with the majority of PSP games and homebrew, and have significantly longer battery life.
+## Buying a PS Vita with 3.18
 
 Unfortunately, there is no known method of downgrading a PS Vita. Once it's upgraded, there's no turning back. This means that PS Vita systems on a lower firmware are a precious and dwindling commodity. 
 
@@ -79,18 +79,11 @@ This method connects the PS Vita to a PC using the modded OpenCMA/QCMA, and then
 * [Wololo](http://wololo.net/talk/viewtopic.php?f=52&t=40544)
 * [Wololo - PS Vita 3.18 PS3 Transfer](http://wololo.net/talk/viewtopic.php?f=23&t=40113) 
 
-### Installing PS Vita hacks on 3.18
+### Installing TN-V Custom Firmware on 3.18
 
-After you have the PSP game installed, [the installation process is easy street from here.](http://www.1998adam8991.com/blog/2014/tn-v10writteninstallation)
+After you have the PSP game installed, [follow these instructions to install TN-V Custom Firmware.](http://www.1998adam8991.com/blog/2014/tn-v10writteninstallation)
 
 * [Reddit /r/VitaHacks - How to install 3.18 TN-V](http://www.reddit.com/r/vitahacks/comments/2it11z/damn_totally_overwhelmed_by_the_process_of/cl5j547)
-
-### PS Vita TV: Activating with PSN and Downloading Games
-
-Activating the PS Vita TV can be difficult, so here's a method:
-
-* [Using Vitaupdateblocker (For PS Vita TV box, but should also work fine with Vita)](http://wololo.net/talk/viewtopic.php?f=65&t=40302)
-  * [YouTube Video](https://www.youtube.com/watch?v=y-2gs8_z5lE)
 
 ## Other Tips
 
@@ -99,6 +92,12 @@ Activating the PS Vita TV can be difficult, so here's a method:
 Apparently, in 3.18 there is a [secret `.PKG` installer](http://wololo.net/2014/09/12/skfu-releases-%E2%98%85-package-installer-unlock-on-the-retail-ps-vita/) hidden in the email to install [unencrypted PS Vita demos and apps.](http://hackinformer.com/forum/showthread.php?tid=142) However, this will not work for PSP demos or full PS Vita or PSP games, since those are encrypted.
 
 Here's [a long list of demos](http://wololo.net/talk/viewtopic.php?f=50&t=38342) (mostly rare exclusives to the Japanese PSN Store) that you can install. Just use QCMA to transfer them.
+
+### 3.18 PS1 Exploit
+
+The PS Vita has an extra PSOne emulator that you can use to play most PSOne games at full speed. You will need to buy a certain PSOne game from the Playstation Network, and transfer it to your Vita.
+
+* [Wololo - How to use the 3.18 PS1 Exploit](http://wololo.net/2014/09/14/how-to-using-the-ps1-exploit/)
 
 ## Native Exploits
 
