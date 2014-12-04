@@ -7,7 +7,7 @@ Unfortunately, there is no known method of downgrading a PS Vita. Once it's upgr
 
 The best method of finding a PS Vita with firmware 3.18 is to go on eBay or Craigslist and ask sellers about it. Generally, if the PS Vita is on sale, you can probably bet that they haven't been touched in a while.
 
-Alternatively, you could try and purchase a PS Vita TV box. It's not portable, but it costs only $100. The PS Vita TV shipped with an exploitable firmware, 3.20, though newer production releases are probably updated.
+Alternatively, you could try and purchase a PS Vita TV box. It's not portable, but it costs only $100. The PS Vita TV shipped with an exploitable firmware, 3.20, though newer production releases have probably since been updated.
 
 ## Step 1: Linking the PS Vita to a PSN account
 
