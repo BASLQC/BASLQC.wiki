@@ -14,13 +14,48 @@ The SSH server provides a secure, easy-to-use alternative to FTP transfer. Just 
 
 Then, on [a FTP Client such as Filezilla](https://it.unh.edu/sftp/filezilla.html), just set SFTP and connect, and you're done.
 
-Of course, encrypted data will be transferred slightly slower than a basic FTP connection, so a good ol' FTP connection might be worth the trouble for unclassified files.
+Of course, since encrypted data is sent a bit slower, good ol' FTP connection might be worth the trouble for unclassified files.
 
-## FTP
+* [Raspberry Pi Documentation - SFTP](http://www.raspberrypi.org/documentation/remote-access/ssh/sftp.md)
 
-After downloading with your torrent server, you can use FTP to obtain the actual files. This is the fastest way to download files, but not the safest or most straightforward way (SFTP is recommended instead).
+## Read-Only FTP
+
+You can use FTP, the fastest way to download files. However, it can be a bit difficult to set up, so it's only necessary if download speed is a high priority (such as with video streaming).
+
+> **Note:** Make sure your FTP server is read-only. It is not recommended to use FTP to write files (use SFTP instead).
+
+You have the option of either making the FTP anonymous (anybody in the world can download), or login required (using a special FTP user with a password).
 
 [VSFTP Setup Guide](http://www.techrapid.co.uk/raspberry-pi/setup-ftp-server-raspberry-pi-vsftpd/)
+
+### Streaming Video from FTP Server
+
+First, open the FTP server in a browser using `ftp://` . Next, copy the URL of the video to play. Finally, follow these instructions to stream them in your favorite media player.
+
+* VLC or Media Player Classic 
+  * First, open the FTP server in a browser. You can do this using `ftp://` .
+  * Next, copy the URL of the video to play. 
+  * Finally, click **Open Network Stream** (or Open File?), and paste the video URL.
+* [Android + MX Player](http://www.techlife.net/2014/05/how-to-stream-movies-from-your-pc-to-your-phone-or-tablet.html)
+
+### Anonymous FTP Server
+
+In an Anonymous FTP Server, anyone in the world can access and download from the FTP server (but cannot upload).
+
+http://www.g-loaded.eu/2008/12/02/set-up-an-anonymous-ftp-server-with-vsftpd-in-less-than-a-minute/
+
+### Create FTP User
+
+Alternatively, if you don't want public access, you can create a read-only FTP account (with no SSH privileges). Create such a user with this command:
+
+    sudo useradd -m -G ftp -s /sbin/nologin -d /home/ftpuser ftpuser
+
+VSFTP's most famous security feature is the user chroot, which ensures that FTP users can only access their own home directory. This is absolutely critical if your server is exposed to the outside internet, functioning as a second line of defense in case your user password is compromised.
+
+Add these lines to the end of `/etc/vsftpd.conf` .
+
+    chroot_local_user=YES
+    allow_writeable_chroot=YES
 
 ### Dynamic DNS Address
 
