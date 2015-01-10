@@ -1,6 +1,6 @@
 ## Guides
 
-* [NASpberry Pi](http://www.naspberrypi.com/transmission.html) - Designed for the Raspberry Pi and PogoPlug, but it can work on anything that runs Debian Linux.
+* [NASpberry Pi](http://www.naspberrypi.com) - Designed for the Raspberry Pi and PogoPlug, but it can work on anything that runs Debian Linux.
 * [Headless Deluge for Debian](https://docs.google.com/document/d/1cARrPUryp-X37QZy29hCMA3zVddDCg4NmBCIZEflel8/edit?pli=1)
 * [Lifehacker - Turn an Old Computer into a Networked Backup Streaming or Torrenting Machine with Ubuntu](http://lifehacker.com/5919558/turn-an-old-computer-into-a-networked-backup-streaming-or-torrenting-machine-with-ubuntu)
 
@@ -13,6 +13,8 @@ Since all Linux torrent clients use `libtorrent` at their core, base performance
 [From this performance chart](http://www.raspberrypi.org/forums/viewtopic.php?f=7&t=881), most torrent clients will consume less than 80MBs of RAM.
 
 * **Transmission** - Best lightweight torrent client, ideal for the Raspberry Pi. A bit lightweight on features, but good enough for the basics and easy to install.
+  * [Install](http://www.naspberrypi.com/transmission.html)
+  * [Change Username/Password](http://superuser.com/a/113652)
 * **rtorrent** + rutorrent - `rtorrent` is a command-line based torrent client with a huge load of features. `rutorrent` is a Web interface for `rtorrent`, which presents all options in a charming GUI. However, it can be very difficult to install and configure, and consumes slightly more processing power than Transmission.
 * **Deluge** - A good balance of features and weight over Tranmission. If you can definitely spare 50MBs of RAM, this is what you want. Easy to install.
 * **QBittorrent** - A uTorrent-style client for Linux.
