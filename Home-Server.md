@@ -4,6 +4,36 @@
 * [Headless Deluge for Debian](https://docs.google.com/document/d/1cARrPUryp-X37QZy29hCMA3zVddDCg4NmBCIZEflel8/edit?pli=1)
 * [Lifehacker - Turn an Old Computer into a Networked Backup Streaming or Torrenting Machine with Ubuntu](http://lifehacker.com/5919558/turn-an-old-computer-into-a-networked-backup-streaming-or-torrenting-machine-with-ubuntu)
 
+## Torrent Server
+
+### Torrent Client
+
+Since all Linux torrent clients use `libtorrent` at their core, base performance will be similar. However, each client brings with it special features that can increase CPU or memory usage, so choose the client that fits the strength of your seedbox.
+
+[From this performance chart](http://www.raspberrypi.org/forums/viewtopic.php?f=7&t=881), most torrent clients will consume less than 80MBs of RAM.
+
+* **Transmission** - Best lightweight torrent client, ideal for the Raspberry Pi. A bit lightweight on features, but good enough for the basics and easy to install.
+* **rtorrent** + rutorrent - `rtorrent` is a command-line based torrent client with a huge load of features. `rutorrent` is a Web interface for `rtorrent`, which presents all options in a charming GUI. However, it can be very difficult to install and configure, and consumes slightly more processing power than Transmission.
+* **Deluge** - A good balance of features and weight over Tranmission. If you can definitely spare 50MBs of RAM, this is what you want. Easy to install.
+* **QBittorrent** - A uTorrent-style client for Linux.
+
+### Blacklists
+
+Usually, the only way DMCAs can be issued against torrent peers is by connecting to the network and recording every single IP address.
+
+One way to combat this is to install a public blacklist, which refuses to connect to peers associated with DMCA-issuing activity. 
+
+* [iBlocklist](https://www.iblocklist.com/) - Best free blocklist directory. 
+* Tranmission Blacklist - https://giuliomac.wordpress.com/2014/02/19/best-blocklist-for-transmission/
+
+### Torrent Encryption
+
+If your ISP is deliberately slowing down, scanning, or blocking torrents, you can obfuscate torrent data by enabling encryption. It takes up more CPU power, and needs a bit more time, but that's nothing compared to throttling.
+
+Transmission generally prefers peers with encryption enabled, but you can require peers to have it. 
+
+> **Note:** This does not anonymize or hide your IP Address! If that is necessary, [you will need a good VPN](http://www.naspberrypi.com/openvpn.html) that allows torrents.
+
 ## Port Forwarding Guide
 
 (need to write about this critical router admin skill)
