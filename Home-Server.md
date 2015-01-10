@@ -18,7 +18,7 @@ Of course, encrypted data will be transferred slightly slower than a basic FTP c
 
 ## FTP
 
-After downloading with your torrent server, you can use FTP to obtain the actual files. This is the fastest way to download files, but not the safest or most straightforward way.
+After downloading with your torrent server, you can use FTP to obtain the actual files. This is the fastest way to download files, but not the safest or most straightforward way (SFTP is recommended instead).
 
 [VSFTP Setup Guide](http://www.techrapid.co.uk/raspberry-pi/setup-ftp-server-raspberry-pi-vsftpd/)
 
