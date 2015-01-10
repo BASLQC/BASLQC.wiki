@@ -6,9 +6,37 @@
 
 ## FTP
 
-After downloading with your torrent server, use FTP to obtain the actual files.
+After downloading with your torrent server, you can use FTP to obtain the actual files. This is the fastest way to download files, but not the safest or most straightforward way.
 
-[FTP Setup Guide](http://www.techrapid.co.uk/raspberry-pi/setup-ftp-server-raspberry-pi-vsftpd/)
+[VSFTP Setup Guide](http://www.techrapid.co.uk/raspberry-pi/setup-ftp-server-raspberry-pi-vsftpd/)
+
+### Dynamic DNS Address
+
+If you are using a Dynamic DNS address instead of an IP, make sure to specify it in `/etc/vsftpd.conf` :
+ 
+    # Dynamic DNS Address
+    pasv_addr_resolve=YES
+    pasv_address=yourserver.com
+
+### Enable FTP Passive Mode
+
+FTP Passive Mode uses multiple ports (for [various reasons](http://slacksite.com/other/ftp.html)) instead of just TCP Port 21, and it is strongly recommended to enable it.
+
+However, you will need to port forward a large port range to make this possible.
+
+First, edit `/etc/vsftpd.conf`, and add these settings to set a specific port range for FTP Passive Mode.
+
+    port_enable=YES
+    pasv_min_port=65400
+    pasv_max_port=65534
+
+Next, if you are using a router (if it can transmit WiFi, it is a router), make sure to port forward TCP Port 21 and the port range selected (in this case, TCP `65400-65534`).
+
+### SFTP
+
+The SSH server provides a
+
+Of course, encrypted data will be transferred slightly slower than a basic FTP connection, so you will have to balance out the pros and cons.
 
 ## Dynamic DNS with DuckDNS
 
