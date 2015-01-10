@@ -30,7 +30,7 @@ First, edit `/etc/vsftpd.conf`, and add these settings to set a specific port ra
     pasv_min_port=65400
     pasv_max_port=65534
 
-Next, if you are using a router (if it can transmit WiFi, it is a router), make sure to port forward TCP Port 21 and the port range selected (in this case, TCP `65400-65534`).
+Next, if you are using a router (if it can transmit WiFi, it is a router), make sure to port forward TCP Port 21 and the port range selected (in this case, TCP `65400-65534`). After you restart VSFTP, FTP Passive Mode will work.
 
 ### SFTP
 
