@@ -4,6 +4,18 @@
 * [Headless Deluge for Debian](https://docs.google.com/document/d/1cARrPUryp-X37QZy29hCMA3zVddDCg4NmBCIZEflel8/edit?pli=1)
 * [Lifehacker - Turn an Old Computer into a Networked Backup Streaming or Torrenting Machine with Ubuntu](http://lifehacker.com/5919558/turn-an-old-computer-into-a-networked-backup-streaming-or-torrenting-machine-with-ubuntu)
 
+## Port Forwarding Guide
+
+(need to write about this critical router admin skill)
+
+## SFTP
+
+The SSH server provides a secure, easy-to-use alternative to FTP transfer. Just install SSH, and the server works out of the box, through the SSH port.
+
+Then, on [a FTP Client such as Filezilla](https://it.unh.edu/sftp/filezilla.html), just set SFTP and connect, and you're done.
+
+Of course, encrypted data will be transferred slightly slower than a basic FTP connection, so a good ol' FTP connection might be worth the trouble for unclassified files.
+
 ## FTP
 
 After downloading with your torrent server, you can use FTP to obtain the actual files. This is the fastest way to download files, but not the safest or most straightforward way.
@@ -31,12 +43,6 @@ First, edit `/etc/vsftpd.conf`, and add these settings to set a specific port ra
     pasv_max_port=65534
 
 Next, if you are using a router (if it can transmit WiFi, it is a router), make sure to port forward TCP Port 21 and the port range selected (in this case, TCP `65400-65534`). After you restart VSFTP, FTP Passive Mode will work.
-
-### SFTP
-
-The SSH server provides a
-
-Of course, encrypted data will be transferred slightly slower than a basic FTP connection, so you will have to balance out the pros and cons.
 
 ## Dynamic DNS with DuckDNS
 
