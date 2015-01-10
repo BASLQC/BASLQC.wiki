@@ -34,7 +34,7 @@ Run this command in a Linux terminal to start SSH Tunneling (add your own userna
 
 Login to the SSH session, and a terminal session will begin. SSH Tunneling has also been enabled.
 
-To use SSH Tunneling, point your browser's SOCKS proxy settings at `127.0.0.1:9999`. For example:
+To use SSH Tunneling, point your browser's SOCKS proxy settings at `127.0.0.1:9999`. On Firefox, for example:
 
 ![](http://i.kinja-img.com/gawker-media/image/upload/s--_iCqi1I---/c_fit,fl_progressive,q_80,w_320/18s04c2psx9lkpng.png)
 
