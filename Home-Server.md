@@ -93,7 +93,7 @@ SSH Tunneling makes it possible to use your home network as a secure proxy serve
 
 This way, you can use it to bypass network restrictions (such as anti-torrent policies), or access the internet in a safe, encrypted manner (to keep your browsing packets secret at Starbucks unsecured WiFi).
 
-Once your server is set up with SSH, edit the `/etc/ssh/sshd_config` and add this line at the end to enable SSH Tunneling:
+On the SSH Server, edit the `/etc/ssh/sshd_config` and add this line at the end to enable SSH Tunneling:
 
     AllowTcpForwarding  yes
 
@@ -108,3 +108,9 @@ To use SSH Tunneling, point your browser's SOCKS proxy settings at `127.0.0.1:99
 ![](http://i.kinja-img.com/gawker-media/image/upload/s--_iCqi1I---/c_fit,fl_progressive,q_80,w_320/18s04c2psx9lkpng.png)
 
 To tunnel other programs (torrent clients, Skype, etc.) you can also set their SOCKS proxy settings to `127.0.0.1:9999`.
+
+## OpenVPN Server
+
+SSH Tunneling can be a hassle to work with, especially on Windows and Android. A VPN has better cross-platform support, so try OpenVPN.
+
+* [OpenVPN Install Script](https://github.com/Nyr/openvpn-install)
