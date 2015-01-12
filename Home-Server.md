@@ -131,7 +131,7 @@ On the SSH Server, edit the `/etc/ssh/sshd_config` and add this line at the end 
 
 Run this command in a Linux terminal to start SSH Tunneling (add your own username and server address):
 
-    ssh -D 9999 YourUsername@YourServerOrIP.org` 
+    ssh -D 9999 YourUsername@YourServerOrIP.domain' 
 
 Login to the SSH session, and a terminal session will begin. SSH Tunneling has also been enabled.
 
