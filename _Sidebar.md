@@ -15,7 +15,8 @@
 * [[Game Consoles]] - Homebrew development scenes have made it possible to unlock the full power of your game console's computer chip.
 * [[Graphing Calculators]] - This is the last vestige of the age of 80's Home Computers; where programs were simple and graphics were minimal.
 * [[Home Server]] - Why buy cloud storage when you can build your own cloud? For media streaming, torrenting, and VPN access (to bypass blocked internet).
-* [[Routers]] - Amazingly, your ordinary router probably runs Linux on it's little embedded CPU. Install custom firmware such as Tomato, DD-WRT, or OpenWRT to increase it's abilities.
+* [[Routers]] - Amazingly, your ordinary router probably runs Linux on it's little embedded CPU.
+* [[Authentication Wallets]] - Manage your plethora of accounts, passwords, and RSA public keys using a GPG-encrypted wallet.
 * [[LEGO Mindstorms]] - The easiest way to build functional robots and machines; using good ol' LEGO and Technic bricks.
 
 ### Content Guidelines
