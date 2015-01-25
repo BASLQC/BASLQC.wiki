@@ -6,7 +6,7 @@
 
 * [[Introduction]] - A quick intro to the rationale and ideals of this guide, and modding in general.
 * [[Essential Maker Skills]] - Essential Skills that every maker should have.
-* [[Archivist Tools]] - All the tools an internet archivist needs under their belt.
+* [Archivist Tools](https://github.com/bibanon/bibanon/wiki/Useful-Tools) - All the tools an internet archivist needs under their belt.
 
 ### General Guides
 
