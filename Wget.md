@@ -14,9 +14,11 @@ All links will be converted into internal links, for viewing on a computer or re
         --waitretry 5 \
         --timeout 60 \
         --tries 5 \
-        --wait 1 \
+        --wait 5 \
         --user-agent "Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/533.20.25 (KHTML, like Gecko) Version/5.0.4 Safari/533.20.27"
 
+* `--wait` - (Important) Set how many seconds to wait before grabbing the next file. Good etiquette is 20 seconds between each file, otherwise you might get added to a blacklist!
+* `--limit-rate=20K` - (Important) Set a limit on how much bandwidth to consume from the site, just in case the server might block you if you consume too much.
 * `-k` or `-K` - keep original file as `*.orig` after `--adjust-extension`. Otherwise, when remirroring with wget, each page will be redownloaded.
 
 ## Wget WARC
@@ -28,7 +30,7 @@ This example will create a nice WARC file, that the Internet Archive can import.
         --waitretry 5 \
         --timeout 60 \
             --tries 5 \
-        --wait 1 \
+        --wait 5 \
         --warc-file=aya.shii.org \
         --warc-cdx \
         --warc-max-size=1G \
