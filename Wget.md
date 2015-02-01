@@ -26,6 +26,8 @@ All links will be converted into internal links, for viewing on a computer or re
 
 ## Wget WARC
 
+> **Note:** The WARC Option was added in Wget 1.14. If you are using Debian Wheezy, you must upgrade to Debian Jessie to be able to use it.
+
 This example will create a nice WARC file, that the Internet Archive can import.
 
     wget -mbc -np "http://aya.shii.org" \
