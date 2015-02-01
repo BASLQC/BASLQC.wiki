@@ -15,7 +15,9 @@ All links will be converted into internal links, for viewing on a computer or re
         --waitretry 5 \
         --timeout 60 \
         --tries 5 \
-        --wait 5 \
+        --wait 2 \
+        ––limit-rate=500k \
+        ––backup-converted \
         --user-agent "Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/533.20.25 (KHTML, like Gecko) Version/5.0.4 Safari/533.20.27"
 
 * `--wait` - (Important) Set how many seconds to wait before grabbing the next file. Good etiquette is 20 seconds between each file, otherwise you might get added to a blacklist!
@@ -32,8 +34,13 @@ This example will create a nice WARC file, that the Internet Archive can import.
         --waitretry 5 \
         --timeout 60 \
             --tries 5 \
-        --wait 5 \
+        --wait 2 \
+        ––limit-rate=500k \
         --warc-file=aya.shii.org \
         --warc-cdx \
         --warc-max-size=1G \
         --user-agent "Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/533.20.25 (KHTML, like Gecko) Version/5.0.4 Safari/533.20.27"
+
+## Sources
+
+http://bogdan.org.ua/2011/01/09/my-favourite-command-line-for-mirroring-with-wget.html
