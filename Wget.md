@@ -7,6 +7,7 @@ This example will download everything on http://aya.shii.org, and save it to a f
 All links will be converted into internal links, for viewing on a computer or rehosting.
 
     wget -mbc -np "http://aya.shii.org" \
+        --continue \
         --convert-links \
         --adjust-extension \
         --page-requisites --no-check-certificate --restrict-file-names=nocontrol \
@@ -26,6 +27,7 @@ All links will be converted into internal links, for viewing on a computer or re
 This example will create a nice WARC file, that the Internet Archive can import.
 
     wget -mbc -np "http://aya.shii.org" \
+        --continue \
         --page-requisites --no-check-certificate --restrict-file-names=nocontrol   -e robots=off \
         --waitretry 5 \
         --timeout 60 \
