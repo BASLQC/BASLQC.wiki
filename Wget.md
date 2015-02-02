@@ -1,6 +1,10 @@
 Wget is far from a command-line file downloader. It can download entire websites and all content. Never lose a site again.
 
-## Download an entire website
+The proper usage is to download an entire website with wget, and then download it again (or at the same time) with WARC option enabled. 
+
+This way, you will have a copy that you can view locally, as well as a WARC copy that can be imported into the Internet Archive Wayback Machine.
+
+## Wget: Download an entire website
 
 This example will download everything on http://aya.shii.org, and save it to a folder. 
 
