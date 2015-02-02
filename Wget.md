@@ -6,7 +6,7 @@ This way, you will have a copy that you can view locally, as well as a WARC copy
 
 ## Wget: Download an entire website
 
-This example will download everything on http://aya.shii.org, and save it to a folder. 
+This example will download everything on `http://aya.shii.org` (change it to the website you want), and save it to a folder. 
 
 All links will be converted into internal links, for viewing on a computer or rehosting.
 
@@ -38,7 +38,7 @@ The progress bars and list of downloaded links will be logged in `wget-log`, or 
 
 > **Note:** The WARC Option was added in Wget 1.14. If you are using Debian Wheezy, you must upgrade to Debian Jessie to be able to use it.
 
-This example will create a nice WARC file, that the Internet Archive can import.
+This example will download from `http://aya.shii.org` and create a nice WARC file named `aya.shii.org`, that the Internet Archive can import.
 
     wget -mbc -np "http://aya.shii.org" \
         --continue \
