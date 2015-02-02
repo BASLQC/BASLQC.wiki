@@ -28,11 +28,13 @@ The progress bars and list of downloaded links will be logged in `wget-log`, or 
 
     cat wget-log | tail
 
+If wget ever gets interrupted for any reason, just run the command again, since it has the `--continue` option on it and can start from where you left off.
+
 ### Option Explanation
 
 * `--wait` - (Important) Set how many seconds to wait before grabbing the next file. Good etiquette is 20 seconds between each file, otherwise you might get added to a blacklist!
 * `--limit-rate=20K` - (Important) Set a limit on how much bandwidth to consume from the site, just in case the server might block you if you consume too much.
-* `-k` or `-K` - keep original file as `*.orig` after `--adjust-extension`. Otherwise, when remirroring with wget, each page will be redownloaded.
+* `-k` or `-K` or `--backup-converted` - keep original file as `*.orig` after `--adjust-extension`. Otherwise, when remirroring with wget, each page will be redownloaded.
 
 ## Wget WARC
 
