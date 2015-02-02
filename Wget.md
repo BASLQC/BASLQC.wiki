@@ -2,7 +2,7 @@ Wget is far from a command-line file downloader. It can download entire websites
 
 ## Download an entire website
 
-This example will download everything on http://aya.shii.org, and save it to a folder.
+This example will download everything on http://aya.shii.org, and save it to a folder. 
 
 All links will be converted into internal links, for viewing on a computer or rehosting.
 
@@ -19,6 +19,12 @@ All links will be converted into internal links, for viewing on a computer or re
         ––limit-rate=500k \
         ––backup-converted \
         --user-agent "Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/533.20.25 (KHTML, like Gecko) Version/5.0.4 Safari/533.20.27"
+
+The progress bars and list of downloaded links will be logged in `wget-log`, or `wget-log.1` or 2, or etc. Use the following command to show the very end of the wget-log file (since it can get long):
+
+    cat wget-log | tail
+
+### Option Explanation
 
 * `--wait` - (Important) Set how many seconds to wait before grabbing the next file. Good etiquette is 20 seconds between each file, otherwise you might get added to a blacklist!
 * `--limit-rate=20K` - (Important) Set a limit on how much bandwidth to consume from the site, just in case the server might block you if you consume too much.
