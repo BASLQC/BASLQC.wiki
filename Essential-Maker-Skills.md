@@ -129,5 +129,6 @@ It's almost like the car industry with laptops and smartphones these days.
 ## Electronics
 
 * **Solderless Breadboard** - Easily build and learn the basics of prototype electronics, without the hassles of soldering.
+* **AgIC Circuit Board Marker** - An interesting, easy PCB prototype solution. You either draw a circuit with marker, or print one out with an inkjet printer. Now on sale.
 * **Soldering** - The fundamental skill for building or hacking production silicon chips.
 * **Arduino** - Significantly simplifies electronic projects, by simulating much of the logic in software.
