@@ -24,7 +24,7 @@ All links will be converted into internal links, for viewing on a computer or re
         ––backup-converted \
         --user-agent "Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/533.20.25 (KHTML, like Gecko) Version/5.0.4 Safari/533.20.27"
 
-The progress bars and list of downloaded links will be logged in `wget-log`, or `wget-log.1` or 2, or etc. Use the following command to show the very end of the wget-log file (since it can get long):
+The progress bars and list of downloaded links will be logged in `wget-log`, or `wget-log.1` or 2, or etc. **Use the following command to check Wget's progress**:
 
     cat wget-log | tail
 
