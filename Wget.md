@@ -1,9 +1,11 @@
-Wget is far from a mere command-line file downloader. It can download entire websites and all content. Never lose a site again. 
+Wget is far from a mere command-line file downloader. It can download entire websites and all content. Never lose a site again. It comes with Mac OS X and Linux. Windows users [can download it here.](https://eternallybored.org/misc/wget/)
 
-1. Download an entire website with wget, with links converted.
-2. Download the entire website, this time with WARC option enabled.
+1. Download an entire website [[with wget, links converted.|wget#wget-download-an-entire-website-for-local-view]]
+2. Download the entire website, [[this time with WARC option enabled.|wget#wget-warc]]
+3. Compress the folder with [7zip.](http://www.7-zip.org/)
+4. Upload the `7z`, the `WARC.gz`, and the `WARC.xml.gz` to the [Internet Archive.](http://archive.org) They'll take files of any size.
 
-This way, you will have a copy that you can view locally, as well as a WARC copy that can be imported into the Internet Archive Wayback Machine.
+That way, you will have a copy that you can view locally, as well as a WARC copy that can be imported into the Internet Archive Wayback Machine.
 
 ## Wget: Download an entire website for local view
 
