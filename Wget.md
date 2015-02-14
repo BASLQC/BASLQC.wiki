@@ -1,10 +1,11 @@
-Wget is far from a command-line file downloader. It can download entire websites and all content. Never lose a site again.
+Wget is far from a mere command-line file downloader. It can download entire websites and all content. Never lose a site again. 
 
-The proper usage is to download an entire website with wget, and then download it again (or at the same time) with WARC option enabled. 
+1. Download an entire website with wget, with links converted.
+2. Download the entire website, this time with WARC option enabled.
 
 This way, you will have a copy that you can view locally, as well as a WARC copy that can be imported into the Internet Archive Wayback Machine.
 
-## Wget: Download an entire website
+## Wget: Download an entire website for local view
 
 This example will download everything on `http://aya.shii.org` (change it to the website you want), and save it to a folder. 
 
@@ -54,6 +55,12 @@ This example will download from `http://aya.shii.org` and create a nice WARC fil
         --warc-cdx \
         --warc-max-size=1G \
         --user-agent "Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/533.20.25 (KHTML, like Gecko) Version/5.0.4 Safari/533.20.27"
+
+The progress bars and list of downloaded links will be logged in `wget-log`, or `wget-log.1` or 2, or etc. **Use the following command to check Wget's progress**:
+
+    cat wget-log | tail
+
+If wget ever gets interrupted for any reason, just run the command again, since it has the `--continue` option on it and can start from where you left off.
 
 ## Sources
 
