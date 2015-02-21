@@ -23,8 +23,8 @@ All links will be converted into internal links, for viewing on a computer or re
         --timeout 60 \
         --tries 5 \
         --wait 2 \
-        ––limit-rate=500k \
-        ––backup-converted \
+        --limit-rate=500k \
+        --backup-converted \
         --user-agent "Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/533.20.25 (KHTML, like Gecko) Version/5.0.4 Safari/533.20.27"
 
 The progress bars and list of downloaded links will be logged in `wget-log`, or `wget-log.1` or 2, or etc. **Use the following command to check Wget's progress**:
@@ -52,7 +52,7 @@ This example will download from `http://aya.shii.org` and create a nice WARC fil
         --timeout 60 \
             --tries 5 \
         --wait 2 \
-        ––limit-rate=500k \
+        --limit-rate=500k \
         --warc-file=aya.shii.org \
         --warc-cdx \
         --warc-max-size=1G \
