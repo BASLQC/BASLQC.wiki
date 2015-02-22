@@ -145,4 +145,14 @@ To tunnel other programs (torrent clients, Skype, etc.) you can also set their S
 
 SSH Tunneling can be a hassle to work with, especially on Windows and Android. A VPN has better cross-platform support, so try OpenVPN.
 
-* [OpenVPN Install Script](https://github.com/Nyr/openvpn-install)
+* [OpenVPN Install Script](https://github.com/Nyr/openvpn-instline
+
+Run the OpenVPN install script on your home server's command line with `./openvpn-install.sh` as the root user.
+
+Press Enter to everything until it asks you for a client name. Choose a name for your first OpenVPN username.
+
+This command will run for quite a long time. 
+
+When it is done generating  RSA public key primes, it may ask you for an IP address if your server is NATed. This typically means you have a modern/router. Just enter your router/modems IP address. You can figure out this address by searching "what is my IP address" on Google.
+
+Now you need to copy the .ovpn file to the device you plan to use the OpenVPN client on. Make sure your device has the OpenVPN client installed. Then import the .ovpn file and then you're ready to rumble!
