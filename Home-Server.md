@@ -147,7 +147,9 @@ SSH Tunneling can be a hassle to work with, especially on Windows and Android. A
 
 * [OpenVPN Install Script](https://github.com/Nyr/openvpn-instline
 
-Run the OpenVPN install script on your home server's command line with `./openvpn-install.sh` as the root user.
+Run the OpenVPN install script on your home server's command line as root.
+
+     ./openvpn-install.sh
 
 Press Enter to everything until it asks you for a client name. Choose a name for your first OpenVPN username.
 
