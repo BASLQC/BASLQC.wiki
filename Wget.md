@@ -62,7 +62,7 @@ The progress bars and list of downloaded links will be logged in `wget-log`, or 
 
     tail -f wget-log
 
-If wget ever gets interrupted for any reason, just run the command again, since it has the `--continue` option on it and can start from where you left off.
+Unfortunately, WARC dumps cannot be continued, so make sure to run this on a computer/home server/VPS that you won't turn off.
 
 ## Sources
 
