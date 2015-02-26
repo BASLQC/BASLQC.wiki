@@ -27,9 +27,9 @@ All links will be converted into internal links, for viewing on a computer or re
         --backup-converted \
         --user-agent "Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/533.20.25 (KHTML, like Gecko) Version/5.0.4 Safari/533.20.27"
 
-The progress bars and list of downloaded links will be logged in `wget-log`, or `wget-log.1` or 2, or etc. **Use the following command to check Wget's progress**:
+The progress bars and list of downloaded links will be logged in `wget-log`, or `wget-log.1` or 2, or etc. **Use the following command to check Wget's progress** (press Ctrl-C to stop):
 
-    cat wget-log | tail
+    tail -f wget-log
 
 If wget ever gets interrupted for any reason, just run the command again, since it has the `--continue` option on it and can start from where you left off.
 
@@ -58,9 +58,9 @@ This example will download from `http://aya.shii.org` and create a nice WARC fil
         --warc-max-size=1G \
         --user-agent "Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/533.20.25 (KHTML, like Gecko) Version/5.0.4 Safari/533.20.27"
 
-The progress bars and list of downloaded links will be logged in `wget-log`, or `wget-log.1` or 2, or etc. **Use the following command to check Wget's progress**:
+The progress bars and list of downloaded links will be logged in `wget-log`, or `wget-log.1` or 2, or etc. **Use the following command to check Wget's progress** (press Ctrl-C to stop):
 
-    cat wget-log | tail
+    tail -f wget-log
 
 If wget ever gets interrupted for any reason, just run the command again, since it has the `--continue` option on it and can start from where you left off.
 
