@@ -7,6 +7,8 @@ Wget is far from a mere command-line file downloader. It can download entire web
 
 That way, you will have a copy that you can view locally, as well as a WARC copy that can be imported into the Internet Archive Wayback Machine.
 
+Wget is only meant as a quick and easy solution for small sites, however. For larger websites, it is a better idea to send a URL, or even make a project for the [ArchiveTeam's ArchiveBot](http://archiveteam.org/index.php?title=ArchiveBot) (just hop on IRC, they won't bite).
+
 ## Wget: Download an entire website for local view
 
 This example will download everything on `http://aya.shii.org` (change it to the website you want), and save it to a folder. 
@@ -62,6 +64,18 @@ The progress bars and list of downloaded links will be logged in `wget-log`, or 
     tail -f wget-log
 
 Unfortunately, WARC dumps cannot be continued, so make sure to run this on a computer/home server/VPS that you won't turn off.
+
+### Killing a Process
+
+Once you have a lot of wget processes going, you might have forgotten their PIDs, which you need to kill the process (in case it goes haywire or something).
+
+Not to worry, though. There's a command for that:
+
+```
+ps- eaf | grep [w]get
+```
+
+Then just find the PID that matches the command you used, and use `kill 1234`, replacing `1234` with the PID.
 
 ## Sources
 
