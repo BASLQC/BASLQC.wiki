@@ -46,7 +46,6 @@ If wget ever gets interrupted for any reason, just run the command again, since 
 This example will download from `http://aya.shii.org` and create a nice WARC file named `aya.shii.org`, that the Internet Archive can import.
 
     wget -mbc -np "http://aya.shii.org" \
-        --continue \
         --page-requisites --no-check-certificate --restrict-file-names=nocontrol   -e robots=off \
         --waitretry 5 \
         --timeout 60 \
