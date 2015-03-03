@@ -8,6 +8,82 @@
 
 If you're using a Raspberry Pi or other ARM board for your server, you will want an external hard drive for larger data storage. Here's how you mount it to a specific directory at every boot.
 
+First, make sure you have all the necessary parts.
+
+* If your hard drive comes straight out of a desktop or laptop, you will need to buy a USB enclosure. These USB 3.0 enclosures are backwards compatible with USB 2.0: [2.5-inch](http://smile.amazon.com/Sabrent-2-5-Inch-External-Enclosure-EC-UM30/dp/B00MQ97QGE/), [3.5-inch](http://smile.amazon.com/Sabrent-3-5-Inch-Aluminum-Enclosure-EC-3US35/dp/B003CJQ69A/)
+  * If your board supports SATA, obviously you can just connect it directly. You need a $10 [external power source](http://smile.amazon.com/AGT-External-Power-Supply-Adapter/dp/B00B42UTFO/) though.
+* If the external hard drive has it's own power supply, just plug it in, you're good to go.
+  * If not, you will need to use [a Powered USB hub](http://smile.amazon.com/Rosewill-4-Port-Power-Adapter-RHUB-210/dp/B00552PMN8), since the Raspberry Pi probably can't supply enough power to keep a hard drive running.
+
+Before setting up the hard drive with the server, make sure to format it to EXT4 filesystem format, using GParted on Linux. If you really need to, you [could try NTFS](http://www.techjawab.com/2013/06/how-to-setup-mount-auto-mount-usb-hard.html), but EXT4 is native to Linux and has significantly higher performance.
+
+Next, plug in the drive and make sure it is detected by the server. Check the `dmesg` command for any new drives:
+
+    dmesg | tail
+
+After that, look for the drive's UUID number. Usually, the hard drive will be named `/dev/sda` (drive letter will vary).
+
+    ls -l /dev/disk/by-uuid/
+
+This output will appear. In this example, the first entry is `sda1`, so grab the UUID from that.
+
+lrwxrwxrwx 1 root root 10 Mar  2 23:38 23919178-13ca-4e46-b183-39da935b3383 -> ../../sda1
+lrwxrwxrwx 1 root root 15 Mar  2 23:28 936C-7154 -> ../../mmcblk0p1
+lrwxrwxrwx 1 root root 15 Mar  2 23:28 c1398422-7a7c-4863-8a8f-45a1db26b4f2 -> ../../mmcblk0p2
+
+Now, as root, create a folder (we'll call it `/media/usbhdd`) to automatically mount the hard drive into at boot:
+
+    sudo mkdir /media/usbdisk
+
+Next, edit the `/etc/fstab` file as root.
+
+    sudo nano /etc/fstab
+
+Add this entry to the bottom of the `fstab` to mount the drive at boot every time at `/media/usbhdd`. (Replace the UUID with your drive's UUID):
+
+    UUID=23919178-13ca-4e46-b183-39da935b3383 /media/usbdisk ext4 noatime,relatime 0 0
+
+> **Note:** If your drive uses a different filesystem from ext4, you can replace it with `ntfs-3g` for NTFS, `vfat` for FAT16/FAT32, or others.
+
+Notice that you will need permissions to write to the usb disk. If you're not security conscious, you can give the `pi` user ownership of the entire disk.
+
+    sudo chown pi:pi /media/usbdisk
+    sudo chmod 777 /media/usbdisk
+
+But for forward-facing internet servers, it's much safer to create bind-mounted folders, where ownership is explicitly given to the user that runs a program (such as a torrent server or FTP user). See the following section for instructions.
+
+* Source: [K. Wilson - Force your Raspberry Pi to mount an external USB drive every time it starts up](http://kwilson.me.uk/blog/force-your-raspberry-pi-to-mount-an-external-usb-drive-every-time-it-starts-up/)
+* Source: [TechJawab - How to Setup Mount/Auto-Mount USB Hard Drives at Boot](http://www.techjawab.com/2013/06/how-to-setup-mount-auto-mount-usb-hard.html)
+
+### Bind-mounting Folders
+
+Bind-mounts are more robust than symlinks, especially when dealing with directories on removable storage: they use time-tested failsafe mounting techniques. Bind-mounted directories can also provide special permissions to users that differ from the source directory.
+
+For example, let's say that you want to link a folder on the external USB hard drive to vsftpd's `/var/ftp/pub` folder.
+
+1. First, create the source folder on the external hard drive:
+
+    sudo mkdir /media/usbdisk/ftp
+
+2. Next, (if necessary), create the destination folder on the system:
+
+    sudo mkdir /var/ftp/pub
+
+3. After that, (if necessary) give the target user permissions over this specific directory. In this example, the target user is `ftp`, in group `ftp`. If you don't need to run programs from this folder, use `644`. If you do, use `755`.
+
+    sudo chown ftp:ftp /media/usbdisk
+    sudo chmod 644 /media/usbdisk
+
+3. Finally, add this bind mount entry to the `/etc/fstab`, so it will be mounted on boot every time.
+
+    /media/usbdisk/ftp           /var/ftp/pub                 none    bind    0 0
+
+* Source: [Backdrift - How to use Bind-Mounts in Linux](http://backdrift.org/how-to-use-bind-mounts-in-linux)
+* Source: [Ducea - Allowing FTP Access to files outside the home directory chroot](http://www.ducea.com/2006/07/27/allowing-ftp-access-to-files-outside-the-home-directory-chroot/)
+* Source: [G-Loaded.eu - Set up an anonymous FTP server with vsftpd in less than a minute](http://www.g-loaded.eu/2008/12/02/set-up-an-anonymous-ftp-server-with-vsftpd-in-less-than-a-minute/)
+http://www.g-loaded.eu/2008/12/02/set-up-an-anonymous-ftp-server-with-vsftpd-in-less-than-a-minute/)
+* Source: [Man and Keyboard - Owncloud and an External Hard Drive](https://manandkeyboard.wordpress.com/2014/09/15/owncloud-and-an-external-hard-drive/)
+
 ## Torrent Server
 
 ### Torrent Client
@@ -50,13 +126,15 @@ The SSH server provides a secure, easy-to-use alternative to FTP transfer. Just 
 
 Then, on [a FTP Client such as Filezilla](https://it.unh.edu/sftp/filezilla.html), just set SFTP and connect, and you're done.
 
-Of course, since encrypted data is sent a bit slower, good ol' FTP connection might be worth the trouble for unclassified files.
+Of course, since encrypted data is sent a bit slower, good ol' FTP connection might be worth the trouble for unclassified files. Or you can try [Barracuda Drive WebDAV.](https://barracudadrive.com/RaspberryPi.lsp)
 
 * [Raspberry Pi Documentation - SFTP](http://www.raspberrypi.org/documentation/remote-access/ssh/sftp.md)
 
 ## Read-Only FTP
 
 You can use FTP, the fastest way to download files. However, it can be a bit difficult to set up, so it's only necessary if download speed is a high priority (such as with video streaming).
+
+An easier, safer, more accessible alternative would be WebDAV (such as [BarracudaDrive](https://barracudadrive.com/RaspberryPi.lsp)).
 
 > **Note:** Make sure your FTP server is read-only. It is not recommended to use FTP to write files (use SFTP instead).
 
