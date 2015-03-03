@@ -25,6 +25,7 @@ Here are three operating systems that are designed to run on older machines.
 
 * Windows 7 - Make sure you have at minimum 1GB of RAM.
 * [[Linux with LXDE]] - LXDE is the lightest traditional desktop UI, great for old computers.
+* [[Windows XP Removing IE]] - Rid yourself of the rotting, terrible Internet Explorer from Windows XP.
 * [[Windows XP FLP]] - A secret version of Windows XP that is fully compatible, significantly improved, and designed to run on Windows 95/98/2000 computers.
 
 ## Vintage PC
