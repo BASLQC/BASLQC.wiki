@@ -41,3 +41,9 @@ These keyboards are the last 7-row keyboards ever fitted to a ThinkPad; and have
 ## Pages
 
 * [[Middleton BIOS]]
+
+## Vintage ThinkPads
+
+These ThinkPads aren't as useful for modern day tasks, but they are still solid, collectible workstations.
+
+* [[ThinkPad T22]]
