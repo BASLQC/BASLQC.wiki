@@ -47,7 +47,7 @@ http://www.thinkwiki.org/wiki/Installation_on_ThinkPads_without_CD-ROM_drive#Boo
 
 ### LiveUSB Windows
 
-> **Note:** Only computers made after the 2000s can boot from USB, so this is only useful for Core Duo 32-bit systems. Also, most modern 64-bit systems won't boot it.
+> **Note:** If your BIOS doesn't have support for USB boot, you can just make a CD or floppy with [PLOP Boot Manager](http://www.plop.at/en/bootmanager/full.html), and use that to boot from USB.
 
 Here are some LiveUSB Windows OS systems. These systems aren't just installers: they are full operating systems that boot right off of USB Drives. 
 
