@@ -1,8 +1,8 @@
-[quick list of features](http://www-pc.uni-regensburg.de/systemsw/info/SAB_WindowsFundamentals_for_Legacy_PCs.pdf)
-
 A leaner, significantly improved version of Windows XP designed to run on computers made for Win 95/98. It only requires 700MB of storage for the system, and at least 64MB of RAM.
 
 Unlike other hacked lightweight version of Windows, WinFLP is fully compatible with all Windows XP applications, giving your old PCs new life. It even works with 16-bit applications from Windows 3.11.
+
+Here's a [quick list of features.](http://www-pc.uni-regensburg.de/systemsw/info/SAB_WindowsFundamentals_for_Legacy_PCs.pdf)
 
 ## Installation
 
