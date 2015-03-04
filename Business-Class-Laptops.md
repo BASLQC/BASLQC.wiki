@@ -23,10 +23,11 @@ These laptops are built for Serious Business. They're the ThinkPad, the HP Elite
 
 Here are three operating systems that are designed to run on older machines.
 
-* Windows 7 - Make sure you have at minimum 1GB of RAM.
+* Windows 7 - The Windows OS with the largest range of compatibility. Make sure you have at minimum 1GB of RAM.
 * [[Linux with LXDE]] - LXDE is the lightest traditional desktop UI, great for old computers.
-* [[Windows XP Removing IE]] - Rid yourself of the rotting, terrible Internet Explorer from Windows XP.
 * [[Windows XP FLP]] - A secret version of Windows XP that is fully compatible, significantly improved, and designed to run on Windows 95/98/2000 computers.
+  * [[Windows XP Removing IE]] - Rid yourself of the rotting, terrible Internet Explorer from Windows XP.
+* [[Windows 98SE]] - The last MS-DOS based Windows OS. You will need this for maximum compatibility with good ol' DOS games or Win9x games.
 
 ## Vintage PC
 
@@ -71,19 +72,25 @@ They are basically the modern equivalent of floppy disks.
 
 * **286** - Used in the first IBM PC computers, and their clones.
   * MS-DOS
-* **386** - Use
+* **386** - A processor that defined the IBM PS/2 and many other ISA PC Clones.
   * MS-DOS 6.1
   * Windows 3.1
   * IBM OS/2 Warp
-* 486/Pentium
-* Pentium II
+* **486/Pentium**
+  * Windows 95
+* **Pentium II**
+  * Windows 95
+  * Windows 98SE
 * Pentium III
+  * Windows XP
   * Windows 2000
+  * Windows 98SE
   * Windows ME
 * Pentium 4 / Core Duo
   * Windows XP
 * Core 2 Duo
-  * Windows XP
-  * Windows Vista
   * Windows 7 - Has great compatibility.
-* 
+  * Windows XP - What most of them came with.
+  * Windows Vista
+
+The rest of the CPUs after C2D are modern and work with Windows 7/8/10.
