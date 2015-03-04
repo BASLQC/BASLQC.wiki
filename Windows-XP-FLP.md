@@ -15,6 +15,16 @@ You probably want to choose Custom Installation, enable Windows XP SP2 drivers, 
 
 You should install [Service Pack 3 for WinFLP](http://support.microsoft.com/kb/958255), for maximum security.
 
+## Apps 
+
+### Web Browser
+
+Do not use Internet Explorer with Windows XP: It is abandoned by Microsoft and is chock full of exploits. Newer version of IE do not install on Windows XP. 
+
+Use a modern web browser such as Chrome or Firefox instead.
+
+If your computer has a very small amount of RAM, you should use a lighter web browser, such as [Midori.](http://midori-browser.org) This browser uses the cutting-edge WebKit engine to keep up with the latest HTML5 features, but uses significantly fewer resources.
+
 ## Theming
 
 [Royale Noir](http://www.istartedsomething.com/20061029/royale-noir) is a significantly improved version of Luna (the Windows XP theme). This is strongly recommended to give your XP install a more modern feel, and a darker wallpaper goes great with it.
