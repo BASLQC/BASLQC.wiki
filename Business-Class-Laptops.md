@@ -24,9 +24,8 @@ These laptops are built for Serious Business. They're the ThinkPad, the HP Elite
 Here are three operating systems that are designed to run on older machines.
 
 * Windows 7 - The Windows OS with the largest range of compatibility. Make sure you have at minimum 1GB of RAM.
-* [[Linux with LXDE]] - LXDE is the lightest traditional desktop UI, great for old computers.
+* [[Linux with LXDE]] - LXDE is the lightest traditional desktop UI, great for old computers. Linux also works out of the box for most old computers.
 * [[Windows XP FLP]] - A secret version of Windows XP that is fully compatible, significantly improved, and designed to run on Windows 95/98/2000 computers.
-  * [[Windows XP Removing IE]] - Rid yourself of the rotting, terrible Internet Explorer from Windows XP.
 * [[Windows 98SE]] - The last stable MS-DOS based Windows OS. You will need this for maximum compatibility with good ol' DOS games or Win9x games.
 
 ## Vintage PC
