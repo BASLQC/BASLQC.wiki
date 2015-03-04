@@ -19,6 +19,12 @@ You should install [Service Pack 3 for WinFLP](http://support.microsoft.com/kb/9
 
 [Royale Noir](http://www.istartedsomething.com/20061029/royale-noir) is a significantly improved version of Luna (the Windows XP theme). This is strongly recommended to give your XP install a more modern feel, and a darker wallpaper goes great with it.
 
+### ClearType
+
+Microsoft created this font-smoothing system for LCD devices (which were becoming ever more popular). In the past, the slight blurriness of CRT screens would smooth out the font. But now, with pixel-perfect LCD screens, the jagged fonts can be distracting.
+
+Install the [ClearType PowerToy](http://www.microsoft.com/typography/ClearTypePowerToy.mspx) and enable it in settings to make it work in Windows XP.
+
 ## Sources
 
 * [TPB - Windows XP Fundamentals for Legacy PCs](http://thepiratebay.se/torrent/4918360/Windows_Fundamentals_for_Legacy_PCs)
