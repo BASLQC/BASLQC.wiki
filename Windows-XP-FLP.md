@@ -6,7 +6,7 @@ Unlike other hacked lightweight version of Windows, WinFLP is fully compatible w
 
 ## Installation
 
-You probably want to choose Custom Installation, enable Windows XP SP2 drivers, and deselect Internet Explorer 6 (totally out of date, bring a USB Drive with Firefox instead).
+You probably want to choose Custom Installation, enable Windows XP SP2 drivers, and deselect Internet Explorer 6 (totally out of date, bring a USB Drive with Firefox instead). You can also select East Asian Language support (Chinese, Japanese, Korean) here if you need it.
 
 * [Zeblog.co - Choosing the right Virtual OS: Windows XP vs. Windows FLP](http://zeblog.co/?p=258)
 * [MicroPCTalk - Set up Sony VGN-UX with WinFLP SP3](http://micropctalk.com/forums/showthread.php?p=61667)
@@ -15,9 +15,9 @@ You probably want to choose Custom Installation, enable Windows XP SP2 drivers, 
 
 You should install [Service Pack 3 for WinFLP](http://support.microsoft.com/kb/958255), for maximum security.
 
-## Multilingual User Interface
+## Theming
 
-Needed for CJK and German UI.
+[Royale Noir](http://www.istartedsomething.com/20061029/royale-noir) is a significantly improved version of Luna (the Windows XP theme). This is strongly recommended to give your XP install a more modern feel, and a darker wallpaper goes great with it.
 
 ## Sources
 
