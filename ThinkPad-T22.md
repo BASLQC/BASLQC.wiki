@@ -24,6 +24,10 @@ This computer is well supported out-of-the-box by Linux and Windows, but a few e
   * [Hotkey Drivers](https://support.lenovo.com/us/en/downloads/migr-38953)
   * [PC Card Drivers (DOS)](http://support.lenovo.com/us/en/downloads/ds013565) - Specifically meant for the X-Series, which use PCMCIA CD Drives.
 
+## Coreboot/LinuxBIOS
+
+Interestingly, the LinuxBIOS team (now known as Coreboot) managed to install their open source BIOS on Richard Stallman's [ThinkPad T22.](http://www.coreboot.org/data/misc/t22/index.html) However, [they didn't leave many instructions](http://comments.gmane.org/gmane.linux.bios/6752) on how to replicate their efforts.
+
 ## Sources
 
 * [ThinkWiki - ThinkPad T22](http://www.thinkwiki.org/wiki/Category:T22)
