@@ -23,7 +23,7 @@ Do not use Internet Explorer with Windows XP: It is abandoned by Microsoft and i
 
 Use a modern web browser such as Chrome or Firefox instead.
 
-If your computer has a very small amount of RAM, you should use a lighter web browser, such as [Midori.](http://midori-browser.org) This browser uses the cutting-edge WebKit engine to keep up with the latest HTML5 features, but uses significantly fewer resources.
+If your computer has a very small amount of RAM, you should use a lightweight web browser.
 
 ## Theming
 
