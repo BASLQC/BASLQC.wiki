@@ -1,3 +1,5 @@
+![](http://i.imgur.com/EJor9z1.jpg)
+
 The [ThinkPad T22](http://www.thinkwiki.org/wiki/Category:T22) is a Pentium III, 256MB RAM laptop released in 2002.
 
 It's a luxurious 14" workstation, with some models holding an insane display resolution at 1400x1050. Although it's not an IPS Flexview display, this was one of the best TN panels around in the 2000s, and is still a pleasure to look at today. 
