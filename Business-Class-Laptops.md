@@ -27,7 +27,7 @@ Here are three operating systems that are designed to run on older machines.
 * [[Linux with LXDE]] - LXDE is the lightest traditional desktop UI, great for old computers.
 * [[Windows XP FLP]] - A secret version of Windows XP that is fully compatible, significantly improved, and designed to run on Windows 95/98/2000 computers.
   * [[Windows XP Removing IE]] - Rid yourself of the rotting, terrible Internet Explorer from Windows XP.
-* [[Windows 98SE]] - The last MS-DOS based Windows OS. You will need this for maximum compatibility with good ol' DOS games or Win9x games.
+* [[Windows 98SE]] - The last stable MS-DOS based Windows OS. You will need this for maximum compatibility with good ol' DOS games or Win9x games.
 
 ## Vintage PC
 
