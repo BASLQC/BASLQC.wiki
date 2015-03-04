@@ -26,7 +26,7 @@ This computer is well supported out-of-the-box by Linux and Windows, but a few e
 
 ## Coreboot/LinuxBIOS
 
-Interestingly, the LinuxBIOS team (now known as Coreboot) managed to install their open source BIOS on Richard Stallman's [ThinkPad T22.](http://www.coreboot.org/data/misc/t22/index.html) However, [they didn't leave many instructions](http://comments.gmane.org/gmane.linux.bios/6752) on [how to replicate their efforts.](https://www.mail-archive.com/linuxbios@listman.lanl.gov/msg02576.html)
+Interestingly, the LinuxBIOS team (now known as Coreboot) managed [to install their open source BIOS](http://marc.info/?l=linux-laptop&m=108256743324298&w=2) on Richard Stallman's [ThinkPad T22.](http://www.coreboot.org/data/misc/t22/index.html) However, [they didn't leave many instructions](http://comments.gmane.org/gmane.linux.bios/6752) on [how to replicate their efforts.](https://www.mail-archive.com/linuxbios@listman.lanl.gov/msg02576.html)
 
 ## Sources
 
