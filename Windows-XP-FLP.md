@@ -6,14 +6,14 @@ Unlike other hacked lightweight version of Windows, WinFLP is fully compatible w
 
 ## Installation
 
-You probably want to choose Custom Installation, and don't install Internet Explorer 6 (totally out of date, bring a USB Drive with Firefox instead).
+You probably want to choose Custom Installation, enable Windows XP SP2 drivers, and deselect Internet Explorer 6 (totally out of date, bring a USB Drive with Firefox instead).
 
 * [Zeblog.co - Choosing the right Virtual OS: Windows XP vs. Windows FLP](http://zeblog.co/?p=258)
 * [MicroPCTalk - Set up Sony VGN-UX with WinFLP SP3](http://micropctalk.com/forums/showthread.php?p=61667)
 
 ### Service Pack 3
 
-[Service Pack 3 for WinFLP](http://support.microsoft.com/kb/958255)
+You should install [Service Pack 3 for WinFLP](http://support.microsoft.com/kb/958255), for maximum security.
 
 ## Multilingual User Interface
 
