@@ -1,4 +1,4 @@
-![](http://i.imgur.com/EJor9z1.jpg)
+<img src="http://i.imgur.com/EJor9zT.jpg" alt="ThinkPad T22" height="350" width="300"> 
 
 The [ThinkPad T22](http://www.thinkwiki.org/wiki/Category:T22) is a Pentium III, 256MB RAM laptop released in 2002.
 
