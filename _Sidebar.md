@@ -19,6 +19,7 @@
 * [[Routers]] - Amazingly, your ordinary router probably runs Linux on it's little embedded CPU.
 * [[Authentication Wallets]] - Manage your plethora of accounts, passwords, and RSA public keys using a GPG-encrypted wallet.
 * [[LEGO Mindstorms]] - The easiest way to build functional robots and machines; using good ol' LEGO and Technic bricks.
+* [[Vintage Computers]] - Amiga, Apple ][, and all the other random home computers that defined the 1980s.
 
 ### Content Guidelines
 
