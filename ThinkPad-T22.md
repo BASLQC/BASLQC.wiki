@@ -2,9 +2,9 @@
 
 The [ThinkPad T22](http://www.thinkwiki.org/wiki/Category:T22) is a Pentium III, 256MB RAM laptop released in 2002.
 
-It's a luxurious 14" workstation, with some models holding an insane display resolution at 1400x1050. Although it's not an IPS Flexview display, this was one of the best TN panels around in the 2000s, and is still a pleasure to look at today. 
+It's a luxurious 14" workstation, with some lucky models holding an insane display resolution at 1400x1050. Although it's not an IPS Flexview display, this was one of the best TN panels around in the 2000s, and is still a pleasure to look at today. Though the 1024x768 is just like any generic TN panel.
 
-If you're looking to play good ol' Windows games or DOS games in their original environment, this laptop offers a great graphics card for the era (S3 Savage IX8), an amazing 1400x1050 screen unrivaled by anything until the Flexview ThinkPads, and great driver support.
+If you're looking to play good ol' Windows games or DOS games in their original environment, this laptop offers a great graphics card for the era (S3 Savage IX8), an amazing 1400x1050 screen (if equipped) unrivaled by anything until the Flexview ThinkPads, and great driver support.
 
 ## Tips
 
