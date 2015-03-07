@@ -4,6 +4,14 @@
 * [Headless Deluge for Debian](https://docs.google.com/document/d/1cARrPUryp-X37QZy29hCMA3zVddDCg4NmBCIZEflel8/edit?pli=1)
 * [Lifehacker - Turn an Old Computer into a Networked Backup Streaming or Torrenting Machine with Ubuntu](http://lifehacker.com/5919558/turn-an-old-computer-into-a-networked-backup-streaming-or-torrenting-machine-with-ubuntu)
 
+## SSH Access
+
+If you're using Raspbian on the RPi, the SSH server is automatically set up. Otherwise, you must install it.
+
+Make sure [to install `ufw`](https://help.ubuntu.com/community/UFW) as the primary firewall and allow it with this command:
+
+    sudo ufw allow ssh
+
 ## External Hard Drive Storage
 
 If you're using a Raspberry Pi or other ARM board for your server, you will want an external hard drive for larger data storage. Here's how you mount it to a specific directory at every boot.
