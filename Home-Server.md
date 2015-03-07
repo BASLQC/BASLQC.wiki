@@ -120,6 +120,12 @@ Transmission generally prefers peers with encryption enabled, but you can requir
 
 (need to write about this critical router admin skill)
 
+## WebDAV
+
+**WebDAV**: easier, safer, faster, and more accessible alternative to FTP and SFTP. 
+
+The most popular one is [BarracudaDrive](https://barracudadrive.com/RaspberryPi.lsp), and it has [a nice and easy setup guide for Debian/Raspberry Pi.](https://barracudadrive.com/RaspberryPi.lsp)
+
 ## SFTP
 
 The SSH server provides a secure, easy-to-use alternative to FTP transfer. Just install SSH, and the server works out of the box, through the SSH port.
