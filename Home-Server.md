@@ -96,7 +96,7 @@ Since all Linux torrent clients use `libtorrent` at their core, base performance
   * [Install](http://www.naspberrypi.com/transmission.html)
   * [Change Username/Password](http://superuser.com/a/113652)
 * **rtorrent** + rutorrent - `rtorrent` is a command-line based torrent client with a huge load of features. `rutorrent` is a Web interface for `rtorrent`, which presents all options in a charming GUI. However, it can be very difficult to install and configure, and consumes slightly more processing power than Transmission.
-* **Deluge** - A good balance of features and weight over Tranmission. If you can definitely spare 50MBs of RAM, this is what you want. Easy to install.
+* [**Deluge**](http://geeks.noeit.com/use-your-raspberry-pi-as-an-always-on-bittorrent-box/) - A good balance of features and weight over Tranmission. If you can definitely spare 50MBs of RAM, this is what you want. Easy to install.
 * **QBittorrent** - A uTorrent-style client for Linux.
 
 ### Blacklists
