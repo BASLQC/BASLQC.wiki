@@ -78,6 +78,8 @@ You should receive output stating something like `localhost:10.0`. If not, check
 
 You can now send a command to run any X11 application and it will appear on your computer. Such as `xclock`. Though it might not be feasible to transmit gigantic applications, such as Firefox, so try lighter browsers such as Midori.
 
+I usually do SSH X11 Forwarding to access the local network's router administration console, which is not accessible to the public internet. However, this can be horrifically slow if you are far away from the router, so SSH Tunneling is strongly recommended instead.
+
 * [ITG Indiana - Configuring OpenSSH with X11 Support](http://itg.chem.indiana.edu/inc/wiki/software/openssh/200.html)
 
 ## External Hard Drive Storage
