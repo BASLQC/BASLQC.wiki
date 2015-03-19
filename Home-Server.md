@@ -25,6 +25,9 @@ iface eth0 inet static
 
 Now restart the server, and the server should now be using the static IP in question (unless there was a conflict, if the address was already in use).
 
+* [eLinux - RPi: Setting up a Static IP in Debian](http://elinux.org/RPi_Setting_up_a_static_IP_in_Debian)
+* [Debian Wiki - Configuring the interface manually](https://wiki.debian.org/NetworkConfiguration#Configuring_the_interface_manually)
+
 ## SSH Access
 
 If you're using Raspbian on the RPi, the SSH server is automatically set up. Otherwise, you must install it.
@@ -32,6 +35,22 @@ If you're using Raspbian on the RPi, the SSH server is automatically set up. Oth
 Make sure [to install `ufw`](https://help.ubuntu.com/community/UFW) as the primary firewall and allow it with this command:
 
     sudo ufw allow ssh
+
+### X11 Forwarding
+
+SSH has a little known feature that allows it to transmit a graphical X11 session over SSH as well, so you can run graphical applications (only if you're using Linux or Mac).
+
+First, on your SSH server, edit the `/etc/ssh/sshd_config` file, and uncomment the following line:
+
+       X11Forwarding Yes
+
+Now, as a client session, add the `-X` argument to the SSH command to access the server with X11 privileges.
+
+       ssh -X user@example.org
+
+You can now send a command to run any X11 application and it will appear on your computer. Such as `firefox`.
+
+* [ITG Indiana - Configuring OpenSSH with X11 Support](http://itg.chem.indiana.edu/inc/wiki/software/openssh/200.html)
 
 ## External Hard Drive Storage
 
