@@ -76,7 +76,7 @@ Check that the X11 transmission is actually working by looking at the `$DISPLAY`
 
 You should receive output stating something like `localhost:10.0`. If not, check your server's configuration.
 
-You can now send a command to run any X11 application and it will appear on your computer. Such as `xclock`. Though it might not be feasible to transmit gigantic applications, such as Firefox.
+You can now send a command to run any X11 application and it will appear on your computer. Such as `xclock`. Though it might not be feasible to transmit gigantic applications, such as Firefox, so try lighter browsers such as Midori.
 
 * [ITG Indiana - Configuring OpenSSH with X11 Support](http://itg.chem.indiana.edu/inc/wiki/software/openssh/200.html)
 
