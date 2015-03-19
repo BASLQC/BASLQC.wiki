@@ -36,6 +36,28 @@ Make sure [to install `ufw`](https://help.ubuntu.com/community/UFW) as the prima
 
     sudo ufw allow ssh
 
+### SSH Tunneling
+
+SSH Tunneling makes it possible to use your home network as a secure proxy server. 
+
+This way, you can use it to bypass network restrictions (such as anti-torrent policies), or access the internet in a safe, encrypted manner (to keep your browsing packets secret at Starbucks unsecured WiFi).
+
+On the SSH Server, edit the `/etc/ssh/sshd_config` and add this line at the end to enable SSH Tunneling:
+
+    AllowTcpForwarding  yes
+
+Run this command in a Linux terminal to start SSH Tunneling (add your own username and server address):
+
+    ssh -D 9999 YourUsername@YourServerOrIP.domain 
+
+Login to the SSH session, and a terminal session will begin. SSH Tunneling has also been enabled.
+
+To use SSH Tunneling, point your browser's SOCKS proxy settings at `127.0.0.1:9999`. On Firefox, for example:
+
+![](http://i.kinja-img.com/gawker-media/image/upload/s--_iCqi1I---/c_fit,fl_progressive,q_80,w_320/18s04c2psx9lkpng.png)
+
+To tunnel other programs (torrent clients, Skype, etc.) you can also set their SOCKS proxy settings to `127.0.0.1:9999`.
+
 ### X11 Forwarding
 
 SSH has a little known feature that allows it to transmit a graphical X11 session over SSH as well, so you can run graphical applications (only if you're using Linux or Mac).
@@ -48,7 +70,13 @@ Now, as a client session, add the `-X` argument to the SSH command to access the
 
        ssh -X user@example.org
 
-You can now send a command to run any X11 application and it will appear on your computer. Such as `firefox`.
+Check that the X11 transmission is actually working by looking at the `$DISPLAY` variable
+
+       echo $DISPLAY
+
+You should receive output stating something like `localhost:10.0`. If not, check your server's configuration.
+
+You can now send a command to run any X11 application and it will appear on your computer. Such as `xclock`. Though it might not be feasible to transmit gigantic applications, such as Firefox.
 
 * [ITG Indiana - Configuring OpenSSH with X11 Support](http://itg.chem.indiana.edu/inc/wiki/software/openssh/200.html)
 
@@ -254,28 +282,6 @@ Since IP Addresses are difficult to remember, and often change weekly, it is str
 We chose DuckDNS because it was well documented, easy to use, and free. But any other Dynamic DNS service could work. You can even host a basic website this way (though too much traffic might be in violation of your home broadband policy).
 
 [Follow the installation guide here.](https://www.duckdns.org/install.jsp)
-
-### SSH Tunneling
-
-SSH Tunneling makes it possible to use your home network as a secure proxy server. 
-
-This way, you can use it to bypass network restrictions (such as anti-torrent policies), or access the internet in a safe, encrypted manner (to keep your browsing packets secret at Starbucks unsecured WiFi).
-
-On the SSH Server, edit the `/etc/ssh/sshd_config` and add this line at the end to enable SSH Tunneling:
-
-    AllowTcpForwarding  yes
-
-Run this command in a Linux terminal to start SSH Tunneling (add your own username and server address):
-
-    ssh -D 9999 YourUsername@YourServerOrIP.domain 
-
-Login to the SSH session, and a terminal session will begin. SSH Tunneling has also been enabled.
-
-To use SSH Tunneling, point your browser's SOCKS proxy settings at `127.0.0.1:9999`. On Firefox, for example:
-
-![](http://i.kinja-img.com/gawker-media/image/upload/s--_iCqi1I---/c_fit,fl_progressive,q_80,w_320/18s04c2psx9lkpng.png)
-
-To tunnel other programs (torrent clients, Skype, etc.) you can also set their SOCKS proxy settings to `127.0.0.1:9999`.
 
 ## OpenVPN Server
 
