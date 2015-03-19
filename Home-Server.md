@@ -6,7 +6,9 @@
 
 ## Enable Static IP
 
-The first thing you are strongly recommended to do for a server is to give it a static IP address. This IP is only used with the router, and is not related to the global IP address actually used to access the server from afar.
+The first thing you are strongly recommended to do for a server is to give it a static IP address. This IP is only used with the router, and is not related to the global IP address actually used to access the server from afar. 
+
+Without a static IP, you would be forced to change the router port forward settings every single time the computer was disconnected, so it is very useful.
 
 In Debian, edit `/etc/network/interfaces` and add the following:
 
