@@ -4,6 +4,25 @@
 * [Headless Deluge for Debian](https://docs.google.com/document/d/1cARrPUryp-X37QZy29hCMA3zVddDCg4NmBCIZEflel8/edit?pli=1)
 * [Lifehacker - Turn an Old Computer into a Networked Backup Streaming or Torrenting Machine with Ubuntu](http://lifehacker.com/5919558/turn-an-old-computer-into-a-networked-backup-streaming-or-torrenting-machine-with-ubuntu)
 
+## Enable Static IP
+
+The first thing you are strongly recommended to do for a server is to give it a static IP address. This IP is only used with the router, and is not related to the global IP address actually used to access the server from afar.
+
+In Debian, edit `/etc/network/interfaces` and add the following:
+
+> **Note:** Make sure to change `address` to the IP address that you want (since this is a router subnet, it must be `192.168.1.x`, and must not be in use).   
+> Make sure that `gateway` points to the router's IP address, which is usually `192.168.1.1`, but may differ.
+
+```
+# static IP settings
+auto eth0
+allow-hotplug eth0
+iface eth0 inet static
+    address 192.168.1.11
+    netmask 255.255.255.0
+    gateway 192.168.1.1
+```
+
 ## SSH Access
 
 If you're using Raspbian on the RPi, the SSH server is automatically set up. Otherwise, you must install it.
