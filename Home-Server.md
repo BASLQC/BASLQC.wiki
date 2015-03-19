@@ -23,6 +23,8 @@ iface eth0 inet static
     gateway 192.168.1.1
 ```
 
+Now restart the server, and the server should now be using the static IP in question (unless there was a conflict, if the address was already in use).
+
 ## SSH Access
 
 If you're using Raspbian on the RPi, the SSH server is automatically set up. Otherwise, you must install it.
