@@ -21,6 +21,10 @@
 * [[LEGO Mindstorms]] - The easiest way to build functional robots and machines; using good ol' LEGO and Technic bricks.
 * [[Vintage Computers]] - Amiga, Apple ][, and all the other random home computers that defined the 1980s.
 
+### Research
+
+* [[Genetic Programming]] - Programs that mutate and evolve by themselves, like Genes. It's a very difficult concept to grasp, but a very powerful method that transcends math or algorithms.
+
 ### Content Guidelines
 
 * [[General Guidelines|Guidelines]] - The ideals that you should uphold while working with and editing this guide.
