@@ -11,6 +11,8 @@ However, the Kindle 3 has it's limitations. For one, the web browser is terrible
 1. Patch libwebkit to fix the root cause of the issue.
 2. Patch Readability to convert all "New Tab" links to ordinary links when Article Mode is enabled.
 
+We've archived download links [to these files at the Internet Archive.](https://ia601507.us.archive.org/18/items/readabilitymod_KUAL)
+
 ### Readability Mod
 
 This mod modifies Article Mode to function significantly better.
