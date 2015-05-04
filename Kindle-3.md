@@ -18,6 +18,9 @@ This mod modifies Article Mode to function significantly better.
 Most of all, it also converts all "New Tab/New Window" links into normal links that your Kindle can open. This is a killer feature
 
 * [kindle3zeng's Readability Mod for KUAL](http://www.mobileread.com/forums/showpost.php?p=2593037&postcount=62) Based on Neftaly's Readability Mod, it retains all features and adds some improvements. This adds the ability to install using KUAL (no more mucking around with USB Networking). We recommend it.
+  * To install, you must have Jailbreak and KUAL on your Kindle.
+  * Extract the entire contents of [the Readability Mod](http://www.mobileread.com/forums/attachment.php?attachmentid=109337&d=1376386010) to your Kindle. `article_mode` should be in the extensions folder.
+  * Then, enter KUAL, click "Article Mode", and click "Enable New Tab open".
 * (Lost) [Neftaly's Readability Mod 0.1](http://www.mobileread.com/forums/archive/index.php/t-101705.html) - Neftaly originally conceived the idea of extending the Readability Mod to fix issues with new tab links. However, all links to his version are dead. Use kindle3zeng's version instead.
 
 ### libWebkit Mod
