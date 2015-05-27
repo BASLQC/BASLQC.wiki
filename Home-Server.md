@@ -202,9 +202,9 @@ Transmission generally prefers peers with encryption enabled, but you can requir
 
 ## WebDAV
 
-**WebDAV**: easier, safer, faster, and more accessible alternative to FTP and SFTP. 
+**WebDAV**: easier, safer, faster, and more accessible alternative to FTP and SFTP, using HTTP with Apache for speed and convenience.
 
-The most popular one is [BarracudaDrive](https://barracudadrive.com/RaspberryPi.lsp), and it has [a nice and easy setup guide for Debian/Raspberry Pi.](https://barracudadrive.com/RaspberryPi.lsp)
+* [DigitalOcean - Setting up WebDAV access on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-configure-webdav-access-with-apache-on-ubuntu-14-04)
 
 ## SFTP
 
