@@ -204,6 +204,8 @@ Transmission generally prefers peers with encryption enabled, but you can requir
 
 **WebDAV**: easier, safer, faster, and more accessible alternative to FTP and SFTP, using HTTP with Apache for speed and convenience.
 
+Since WebDAV runs on an HTTP server, the port is naturally Port 80 by default.
+
 * [DigitalOcean - Setting up WebDAV access on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-configure-webdav-access-with-apache-on-ubuntu-14-04)
 
 ## SFTP
