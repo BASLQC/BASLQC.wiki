@@ -31,13 +31,19 @@ Now restart the server, and the server should now be using the static IP in ques
 * [Debian Wiki - Configuring the interface manually](https://wiki.debian.org/NetworkConfiguration#Configuring_the_interface_manually)
 
 ## SSH Access
-
 If you're using Raspbian on the RPi, the SSH server is automatically set up. Otherwise, you must install it.
 
 Make sure [to install `ufw`](https://help.ubuntu.com/community/UFW) as the primary firewall and allow it with this command:
 
     sudo ufw allow ssh
 
+Next, install openssh:
+    sudo apt-get install openssh-server 
+Configure SSH by editing the SSH config file:
+    sudo nano /etc/ssh/sshd_config (use CTRL + x to save and exit)
+
+
+* [Ubuntu - SSH/OpenSSH/Configuring](https://help.ubuntu.com/community/SSH/OpenSSH/Configuring)
 ### SSH Tunneling
 
 SSH Tunneling makes it possible to use your home network as a secure proxy server. 
@@ -101,15 +107,15 @@ Next, plug in the drive and make sure it is detected by the server. Check the `d
 
     dmesg | tail
 
-After that, look for the drive's UUID number. Usually, the hard drive will be named `/dev/sda` (drive letter will vary).
+After that, look for the drive's UUID number. Usually, the hard drive will be named `/dev/sda` (drive letter will vary).-
 
-    ls -l /dev/disk/by-uuid/
+    sudo blkid
 
 This output will appear. In this example, the first entry is `sda1`, so grab the UUID from that.
 
-lrwxrwxrwx 1 root root 10 Mar  2 23:38 23919178-13ca-4e46-b183-39da935b3383 -> ../../sda1
-lrwxrwxrwx 1 root root 15 Mar  2 23:28 936C-7154 -> ../../mmcblk0p1
-lrwxrwxrwx 1 root root 15 Mar  2 23:28 c1398422-7a7c-4863-8a8f-45a1db26b4f2 -> ../../mmcblk0p2
+/dev/sda1: UUID="13d368bf-6dbf-4751-8ba1-88bed06bef77" TYPE="ext4"
+/dev/sda2: SEC_TYPE="msdos" LABEL="boot" UUID="15CD-3B79" TYPE="vfat"  
+/dev/sdb1: LABEL="Sandisk Cruzer" UUID="8B22-130D" TYPE="vfat" 
 
 Now, as root, create a folder (we'll call it `/media/usbhdd`) to automatically mount the hard drive into at boot:
 
@@ -121,11 +127,11 @@ Next, edit the `/etc/fstab` file as root.
 
 Add this entry to the bottom of the `fstab` to mount the drive at boot every time at `/media/usbhdd`. (Replace the UUID with your drive's UUID):
 
-    UUID=23919178-13ca-4e46-b183-39da935b3383 /media/usbdisk ext4 noatime,relatime 0 0
+    UUID=13d368bf-6dbf-4751-8ba1-88bed06bef77 /media/usbdisk ext4 noatime,relatime 0 0
 
 > **Note:** If your drive uses a different filesystem from ext4, you can replace it with `ntfs-3g` for NTFS, `vfat` for FAT16/FAT32, or others.
 
-Notice that you will need permissions to write to the usb disk. If you're not security conscious, you can give the `pi` user ownership of the entire disk.
+Notice that you will need permissions to write to the usb disk. If you're not security conscious, you can give the `pi` user ownership of the entire disk. If you are, skip this step.
 
     sudo chown pi:pi /media/usbdisk
     sudo chmod 777 /media/usbdisk
@@ -197,8 +203,7 @@ Transmission generally prefers peers with encryption enabled, but you can requir
 > **Note:** This does not anonymize or hide your IP Address! If that is necessary, [you will need a good VPN](http://www.naspberrypi.com/openvpn.html) that allows torrents.
 
 ## Port Forwarding Guide
-
-(need to write about this critical router admin skill)
+Due to the many variations in router software, port forwarding is different for each router, therefore we recommend you use [http://portforward.com/](portforward.com) to help port forward your router.
 
 ## WebDAV
 
@@ -301,7 +306,7 @@ Run the OpenVPN install script on your home server's command line as root.
 
 Press Enter to everything until it asks you for a client name. Choose a name for your first OpenVPN username.
 
-This command will run for quite a long time. 
+This command will run for quite a long time. Don't worry if you come back from making a sandwich or something and seeing (-) and (+) filled on your screen, it's generating the RSA primes.
 
 When it is done generating  RSA public key primes, it may ask you for an IP address if your server is NATed. This typically means you have a modern/router. Just enter your router/modems IP address. You can figure out this address by searching "what is my IP address" on Google.
 
