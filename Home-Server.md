@@ -38,12 +38,16 @@ Make sure [to install `ufw`](https://help.ubuntu.com/community/UFW) as the prima
     sudo ufw allow ssh
 
 Next, install openssh:
+
     sudo apt-get install openssh-server 
+
 Configure SSH by editing the SSH config file:
+
     sudo nano /etc/ssh/sshd_config (use CTRL + x to save and exit)
 
 
 * [Ubuntu - SSH/OpenSSH/Configuring](https://help.ubuntu.com/community/SSH/OpenSSH/Configuring)
+
 ### SSH Tunneling
 
 SSH Tunneling makes it possible to use your home network as a secure proxy server. 
