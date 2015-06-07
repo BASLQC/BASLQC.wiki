@@ -117,9 +117,11 @@ After that, look for the drive's UUID number. Usually, the hard drive will be na
 
 This output will appear. In this example, the first entry is `sda1`, so grab the UUID from that.
 
+```
 /dev/sda1: UUID="13d368bf-6dbf-4751-8ba1-88bed06bef77" TYPE="ext4"
 /dev/sda2: SEC_TYPE="msdos" LABEL="boot" UUID="15CD-3B79" TYPE="vfat"  
 /dev/sdb1: LABEL="Sandisk Cruzer" UUID="8B22-130D" TYPE="vfat" 
+```
 
 Now, as root, create a folder (we'll call it `/media/usbhdd`) to automatically mount the hard drive into at boot:
 
