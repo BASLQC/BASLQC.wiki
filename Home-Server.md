@@ -289,6 +289,8 @@ Your file should now look like this:
 
 Now restart the server using `sudo service apache2 restart`.
 
+You probably want to bind mount your hard drive or your downloads folder to the webdav folder, so check [this](https://github.com/BASLQC/BASLQC/wiki/Home-Server#bind-mounting-folders) out.
+
 * [DigitalOcean - Setting up WebDAV access on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-configure-webdav-access-with-apache-on-ubuntu-14-04)
 
 ## SFTP
