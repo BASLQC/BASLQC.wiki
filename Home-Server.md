@@ -123,7 +123,7 @@ This output will appear. In this example, the first entry is `sda1`, so grab the
 /dev/sdb1: LABEL="Sandisk Cruzer" UUID="8B22-130D" TYPE="vfat" 
 ```
 
-Now, as root, create a folder (we'll call it `/media/usbhdd`) to automatically mount the hard drive into at boot:
+Now, as root, create a folder (we'll call it `/media/usbdisk`) to automatically mount the hard drive into at boot:
 
     sudo mkdir /media/usbdisk
 
@@ -131,7 +131,7 @@ Next, edit the `/etc/fstab` file as root.
 
     sudo nano /etc/fstab
 
-Add this entry to the bottom of the `fstab` to mount the drive at boot every time at `/media/usbhdd`. (Replace the UUID with your drive's UUID):
+Add this entry to the bottom of the `fstab` to mount the drive at boot every time at `/media/usbdisk`. (Replace the UUID with your drive's UUID):
 
     UUID=13d368bf-6dbf-4751-8ba1-88bed06bef77 /media/usbdisk ext4 noatime,relatime 0 0
 
