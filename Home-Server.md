@@ -289,6 +289,39 @@ Your file should now look like this:
 
 Now restart the server using `sudo service apache2 restart`.
 
+### Adding Authentication
+
+To start, generate a file called `users.password` to store the passwords for users.
+But first, make sure to install apache utils
+
+    sudo apt-get install apache2-utils
+
+Assuming that your username is `antonizoon` put in a password and make the password file.
+
+    sudo htdigest -c /etc/apache2/users.password webdav antonizoon
+
+* If you want to add more users, just remove the `-c` from the command above and replace the username to the user you are adding.
+
+Give Apache access to the password file.
+
+    sudo chown www-data:www-data /etc/apache2/users.password
+
+Edit the apache configuration
+
+    sudo nano /etc/apache2/sites-available/000-default.conf
+
+Add these lines between `<Directory /var/www/webdav>` and `</Directory>` **without** deleting `DAV on`
+
+    AuthType Digest
+    AuthName "webdav"
+    AuthUserFile /etc/apache2/users.password
+    Require valid-user
+
+Now enable digest mode and restart apache
+
+    sudo a2enmod auth_digest
+    sudo service apache2 restart
+
 You probably want to bind mount your hard drive or your downloads folder to the webdav folder, so check [this](https://github.com/BASLQC/BASLQC/wiki/Home-Server#bind-mounting-folders) out.
 
 * [DigitalOcean - Setting up WebDAV access on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-configure-webdav-access-with-apache-on-ubuntu-14-04)
