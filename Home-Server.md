@@ -426,3 +426,15 @@ When it is done generating  RSA public key primes, it may ask you for an IP addr
 Now you need to copy the .ovpn file to the device you plan to use the OpenVPN client on. Make sure your device has the OpenVPN client installed. Then import the .ovpn file and then you're ready to rumble!
 
 You can run the script again if you ever want to generate another account.
+
+## Disabling auto suspend with laptop lid down
+
+Most laptops suspend when the lid is down and in order to solve this problem for a laptop server, it's better to fix this problem on the init.d level.
+ 
+Edit `/etc/systemd/logind.conf` 
+
+    sudo nano /etc/systemd/logind.conf
+
+Set `HandleLidSwitch=ignore`
+
+* [How to disable auto suspend when I close laptop lid? - Unix & Linux Stack Exchange](http://unix.stackexchange.com/questions/52643/how-to-disable-auto-suspend-when-i-close-laptop-lid)
