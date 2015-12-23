@@ -437,4 +437,8 @@ Edit `/etc/systemd/logind.conf`
 
 Set `HandleLidSwitch=ignore`
 
+Restart systemd-logind
+
+    sudo systemctl restart systemd-logind
+
 * [How to disable auto suspend when I close laptop lid? - Unix & Linux Stack Exchange](http://unix.stackexchange.com/questions/52643/how-to-disable-auto-suspend-when-i-close-laptop-lid)
