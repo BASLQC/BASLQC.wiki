@@ -127,6 +127,8 @@ Now, as root, create a folder (we'll call it `/media/usbdisk`) to automatically 
 
     sudo mkdir /media/usbdisk
 
+### fstab mount
+
 Next, edit the `/etc/fstab` file as root.
 
     sudo nano /etc/fstab
@@ -146,6 +148,21 @@ But for forward-facing internet servers, it's much safer to create bind-mounted 
 
 * Source: [K. Wilson - Force your Raspberry Pi to mount an external USB drive every time it starts up](http://kwilson.me.uk/blog/force-your-raspberry-pi-to-mount-an-external-usb-drive-every-time-it-starts-up/)
 * Source: [TechJawab - How to Setup Mount/Auto-Mount USB Hard Drives at Boot](http://www.techjawab.com/2013/06/how-to-setup-mount-auto-mount-usb-hard.html)
+
+### Mounting External Drives
+
+Fstab mount is the most straightforward method to automount devices at boot. Unfortunately, a major downside is that if even a single listed storage device is offline or disconnected, the computer simply won't boot. This is a major problem for external drives on a server that you may be unable to service while away from home. 
+
+A new safer cross-platform mounting method for external drives is to use the `nofail` option and systemd's new unit mount system. If the drive is disconnected or has failed, systemd will log the error, but let the server continue running.
+
+The following fstab line adds the `nofail` option and the `x-systemd.device-timeout=1` option (which is necessary because as of Systemd 219 the default timeout if unavailable is 90 seconds).
+```
+/dev/sdg1        /media/backup    jfs    defaults,nofail,x-systemd.device-timeout=1    0  2
+```
+
+* [Freedesktop - Systemd.mount](http://www.freedesktop.org/software/systemd/man/systemd.mount.html)
+* [Stackexchange Superuser - Systemd Unit Mount](http://superuser.com/a/827886)
+* [Arch Linux Wiki - Fstab: Automount with Systemd](https://wiki.archlinux.org/index.php/Fstab#Automount_with_systemd)
 
 ### Bind-mounting Folders
 
