@@ -216,6 +216,8 @@ http://dev.deluge-torrent.org/wiki/UserGuide/ThinClient#EnableRemoteConnection
 
 Also, if you want to have the core Deluge daemon run on a different port, edit `~/.config/deluge/core.conf` (for the user running the daemon, usually `deluge`) and change as necessary. You will also have to set this port on the WebUI's Connection Manager next time you access it.
 
+Quick and easy setup script: http://www.sonicboxes.com/scripts/deluge_webui.sh
+
 ### Blacklists
 
 Usually, the only way DMCAs can be issued against torrent peers is by connecting to the network and recording every single IP address.
