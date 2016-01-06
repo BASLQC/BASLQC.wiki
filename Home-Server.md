@@ -208,6 +208,12 @@ Since all Linux torrent clients use `libtorrent` at their core, base performance
 * [**Deluge**](http://geeks.noeit.com/use-your-raspberry-pi-as-an-always-on-bittorrent-box/) - A good balance of features and weight over Tranmission. If you can definitely spare 50MBs of RAM, this is what you want. Easy to install.
 * **QBittorrent** - A uTorrent-style client for Linux.
 
+### Deluge Configuration
+
+For Deluge, you should provide two means of access: the WebUI, and the Deluge Thin Client. The WebUI can be accessed in the web browser, while the Thin Client uses a deluge program on the client for more effective configuration.
+
+http://dev.deluge-torrent.org/wiki/UserGuide/ThinClient#EnableRemoteConnection
+
 ### Blacklists
 
 Usually, the only way DMCAs can be issued against torrent peers is by connecting to the network and recording every single IP address.
