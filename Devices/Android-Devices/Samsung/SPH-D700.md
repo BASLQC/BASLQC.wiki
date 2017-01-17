@@ -13,6 +13,14 @@ You may want to revert your phone to stock to solve any configuration issues, or
 
 https://forum.xda-developers.com/showthread.php?p=24694921
 
+### Alternate: if you have CWM
+
+If you already have clockworkmod, you can use these ota zips instead of having to flash with Odin.
+
+https://forum.xda-developers.com/showthread.php?p=24419155#post24419155
+
+In fact, even if you have a BML (stock proprietary) partition map, using an MTD zip will instantly swap to the new open source partition map.
+
 See final post for mirror links.
 
 ## Install Custom Recovery
