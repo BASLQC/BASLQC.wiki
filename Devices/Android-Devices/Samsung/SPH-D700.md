@@ -7,6 +7,14 @@
 3. Install Custom ROMs
 4. Install Wolfson Audio Mod
 
+## Install Final OTA
+
+You may want to revert your phone to stock to solve any configuration issues, or to use the Sprint utilities again.
+
+https://forum.xda-developers.com/showthread.php?p=24694921
+
+See final post for mirror links.
+
 ## Install Custom Recovery
 
 First, use Odin or Heimdall to install a custom recovery on the phone. This custom recovery makes it possible to install superuser software and custom ROMs.
