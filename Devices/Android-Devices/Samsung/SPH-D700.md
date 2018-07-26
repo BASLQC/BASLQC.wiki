@@ -93,7 +93,7 @@ Currently, the best custom ROM is the official CyanogenMod 11 (Android 4.4.2) re
 
 The Samsung Epic 4G SPH-D700 is an officially supported platform for CyanogenMod, with a dedicated team of developers, the latest Android 4.4.2 version, and nightly builds.
 
-Download [one of the update zips from the official site](http://download.cyanogenmod.org/?device=epicmtd), and install it the same way as the SuperSU update zip. However, make sure to **Wipe data/factory reset** before your first installation.
+Download <s>[one of the update zips from the official site (nope, cyanogenmod is dead)](http://download.cyanogenmod.org/?device=epicmtd)</s> from [an XDA user who kept the last copy](https://forum.xda-developers.com/showpost.php?p=74034514&postcount=1023), and install it the same way as the SuperSU update zip. However, make sure to **Wipe data/factory reset** before your first installation.
 
 As of June 19th, 2014, the M7 snapshot is known to be stable. [Since the Epic 4G is low on internal storage](http://forum.xda-developers.com/showthread.php?t=2524262&page=81), you will need to use a [smaller GAPPS package](https://drive.google.com/file/d/0ByecW84ankN7ZU1mUjB1ZDJkU0U/edit?usp=sharing), which contains the Play Store only (Gmail, Youtube and such will need to be installed on your own).
 
@@ -108,6 +108,8 @@ One of the very special features of the Galaxy S series is the use of a Wolfson 
 The Wolfson DAC also has special EQ features. To unlock the full power of the Wolfson DAC, and customize all of it's features, install the [Voodoo Sound app.](https://play.google.com/store/apps/details?id=org.projectvoodoo.controlapp)
 
 The Voodoo Sound app requires special kernel patches in order to work. For the CM11 4.4.2 ROM, you will need to use [Notest kernel](http://forum.xda-developers.com/showthread.php?t=2654688). Unfortunately, the developer's computer failed, so he is unable to continue development; but it seems stable enough for now, and [the source code is still available on Github](https://github.com/didhiy/android_kernel_samsung_epicmtd) for anyone who wants to keep it updated.
+
+The last download was lost when goo.im went down, but [luckily in 2017 a user reuploaded it to XDA.](https://forum.xda-developers.com/showpost.php?p=72548205&postcount=44)
 
 ## Sources
 
